@@ -6,10 +6,55 @@ import { createApp } from '../server/app.js';
 import { buildGeminiRequest, createGeminiClient, createGeminiRecommender, DEFAULT_MODEL, validateGeminiResult } from '../server/gemini.js';
 import { perfumes } from '../server/catalog.js';
 
-const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'], selectionNote: '등록된 향수에서 입력 분위기에 가까운 후보를 골랐습니다.' }, signals: { photo: ['floral','fruity'], text: ['floral','fruity'], family: ['floral'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
+const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'], selectionNote: '싱그러운 향과 차분한 잔향이 부드럽게 어우러집니다.' }, signals: { photo: ['floral','fruity'], text: ['floral','fruity'], family: ['floral'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: '싱그럽고 부드러운 향이 차분한 분위기와 어울립니다.' })) };
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
 
 describe('입력부터 Gemini 요청까지', () => {
+  it('영어 분석을 한국어로 교정한 뒤 추천하고 내부 코드는 유지한다', async () => {
+    const english = { ...aiData, analysis: { summary: 'The photograph has a cool and polished atmosphere.', keywords: ['cool-toned', 'minimalist'], selectionNote: 'Clean and fresh notes suit the atmosphere.' } };
+    const create = vi.fn()
+      .mockResolvedValueOnce({ output_text: JSON.stringify(english) })
+      .mockResolvedValueOnce({ output_text: JSON.stringify(aiData) })
+      .mockResolvedValueOnce({ output_text: JSON.stringify(aiData) });
+    const result = await createGeminiRecommender({ client: { interactions: { create } } })({ image: { buffer: png, mimetype: 'image/png' }, candidates: perfumes.slice(0,8) });
+    expect(result.analysis.summary).toBe(aiData.analysis.summary);
+    expect(result.analysis.keywords).toEqual(['차분함', '싱그러움']);
+    expect(create).toHaveBeenCalledTimes(3);
+    expect(create.mock.calls[1][0].input).toHaveLength(1);
+    expect(create.mock.calls[1][0].input[0].text).toContain('perfumeId, signals 및 배열의 순서는 바꾸지 마세요');
+  });
+  it('최우선·이미지 집중 안내와 영어 추천 이유를 교정한다', async () => {
+    const invalid = structuredClone(aiData);
+    invalid.analysis.selectionNote = '텍스트가 없어 이미지에 집중했습니다. 비누향을 최우선으로 선정했습니다.';
+    invalid.recommendations[0].reason = 'Fresh and clean notes match the photograph.';
+    const create = vi.fn()
+      .mockResolvedValueOnce({ output_text: JSON.stringify(aiData) })
+      .mockResolvedValueOnce({ output_text: JSON.stringify(invalid) })
+      .mockResolvedValueOnce({ output_text: JSON.stringify(aiData) });
+    const result = await createGeminiRecommender({ client: { interactions: { create } } })({ moodText: '차분한 향', candidates: perfumes.slice(0,8) });
+    expect(result.analysis.selectionNote).toBe(aiData.analysis.selectionNote);
+    expect(result.recommendations[0].reason).toBe(aiData.recommendations[0].reason);
+    expect(create).toHaveBeenCalledTimes(3);
+  });
+  it('교정해도 영어가 남으면 영어 결과를 반환하지 않고 한국어 오류를 보낸다', async () => {
+    const invalid = { ...aiData, analysis: { ...aiData.analysis, keywords: ['minimalist'] } };
+    const create = vi.fn(async () => ({ output_text: JSON.stringify(invalid) }));
+    await expect(createGeminiRecommender({ client: { interactions: { create } } })({ moodText: '차분한 향', candidates: perfumes })).rejects.toMatchObject({ code: 'INVALID_AI_LANGUAGE', message: expect.stringContaining('한국어') });
+    expect(create).toHaveBeenCalledTimes(2);
+  });
+  it('한국어 교정 중 향 계열이 달라지면 바뀐 분석을 사용하지 않는다', async () => {
+    const invalid = { ...aiData, analysis: { ...aiData.analysis, keywords: ['minimalist'] } };
+    const changed = { ...aiData, signals: { ...aiData.signals, photo: ['woody'] } };
+    const create = vi.fn().mockResolvedValueOnce({ output_text: JSON.stringify(invalid) }).mockResolvedValueOnce({ output_text: JSON.stringify(changed) });
+    await expect(createGeminiRecommender({ client: { interactions: { create } } })({ image: { buffer: png, mimetype: 'image/png' }, candidates: perfumes })).rejects.toMatchObject({ code: 'INVALID_AI_LANGUAGE' });
+  });
+  it.each(['summary', 'keywords', 'reason'])('최종 결과의 영어 %s도 화면으로 보내지 않는다', (field) => {
+    const invalid = structuredClone(aiData);
+    if (field === 'summary') invalid.analysis.summary = 'The photograph has a cool and polished atmosphere.';
+    if (field === 'keywords') invalid.analysis.keywords = ['clean'];
+    if (field === 'reason') invalid.recommendations[0].reason = 'The clean fragrance matches the mood.';
+    expect(() => validateGeminiResult(invalid, perfumes)).toThrow();
+  });
   it('실제 SDK가 멀티모달 요청을 v1beta로 직렬화하고 무료 등급 지원 모델을 사용한다', async () => {
     const fetch = vi.fn(async () => new Response(JSON.stringify({ id: 'offline-interaction', object: 'interaction', status: 'completed', model: DEFAULT_MODEL, steps: [{ type: 'model_output', content: [{ type: 'text', text: JSON.stringify(aiData) }] }] }), { status: 200, headers: { 'content-type': 'application/json' } }));
     vi.stubGlobal('fetch', fetch);

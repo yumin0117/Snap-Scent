@@ -81,7 +81,7 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
   }
 
   return <main className="page-shell recommend-page">
-    <div className="page-heading"><p className="eyebrow">YOUR MOOD, YOUR SCENT</p><h1>당신이 원하는 느낌을<br /><em>향기로 찾아보세요</em></h1>
+    <div className="page-heading"><p className="eyebrow">나의 분위기, 나의 향</p><h1>당신이 원하는 느낌을<br /><em>향기로 찾아보세요</em></h1>
       <p>사진 한 장이나 짧은 문장으로 시작하세요.<br className="mobile-only" /> 여러 향수를 한곳에서 추천받고 비교할 수 있어요.</p></div>
     <p className={`request-status request-status-${status}`} role="status" aria-label="추천 요청 상태" aria-live="polite" aria-atomic="true"><span>요청 상태</span><strong>{statusLabels[status]}</strong></p>
     <form className="recommend-form" onSubmit={submit} aria-busy={status === 'loading'}>
@@ -112,10 +112,10 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
     </form>
     {status === 'loading' && <div className="loading-state" role="status"><span className="loading-orbit" aria-hidden="true" /><h2>당신의 분위기와 어울리는 향을 찾고 있어요</h2><p>사진과 글을 함께 살피고, 등록된 향수에서 후보를 고르고 있습니다.</p></div>}
     {status === 'success' && result && <section className="result-section" ref={resultRef} tabIndex={-1} aria-labelledby="result-title">
-      <div className="analysis-panel"><p className="eyebrow">YOUR MOOD & SCENT</p><h2 id="result-title">이런 분위기를 찾고 계시는군요</h2><p>{result.analysis.summary}</p><div className="keyword-list">{result.analysis.keywords.map((k, i) => <span key={`${k}-${i}`}>{k}</span>)}</div></div>
+      <div className="analysis-panel"><p className="eyebrow">분위기와 향</p><h2 id="result-title">이런 분위기를 찾고 계시는군요</h2><p>{result.analysis.summary}</p><div className="keyword-list">{result.analysis.keywords.map((k, i) => <span key={`${k}-${i}`}>{k}</span>)}</div></div>
       <div className="selection-note"><h3>향수 선택 안내</h3><p>{result.analysis.selectionNote}</p><span>{result.catalogSize ?? result.candidateCount}개 향수에서 입력을 함께 반영한 {result.candidateCount}개 후보를 살펴봤어요. 개수를 채우기 위한 추천은 하지 않습니다.</span>{result.noveltyNote && <p className="novelty-note">{result.noveltyNote}</p>}</div>
       {result.recommendations.length > 0 ? <>
-        <div className="result-heading"><div><p className="eyebrow">YOUR SCENT SELECTION</p><h2>분위기에 가까운 {result.recommendations.length}가지 향</h2></div><p>주요 향과 추천 이유를 비교하고<br />마음에 드는 향수를 골라보세요.</p></div>
+        <div className="result-heading"><div><p className="eyebrow">추천 향수</p><h2>분위기에 가까운 {result.recommendations.length}가지 향</h2></div><p>주요 향과 추천 이유를 비교하고<br />마음에 드는 향수를 골라보세요.</p></div>
         <div className="perfume-grid recommendation-grid">{result.recommendations.map((p) => <PerfumeCard key={p.id} perfume={p} onDetail={onDetail} onCompare={onCompare} compared={comparedIds.includes(p.id)} />)}</div>
       </> : <div className="empty-recommendations"><h2>분위기는 분석했지만, 맞는 향수 후보가 없어요</h2><p>현재 등록된 향수에 어울리는 제품이 없어 추천을 비워 두었어요.</p><a className="button button-outline" href="#season">등록된 향수 둘러보기</a></div>}
       <p className="fine-print">입력한 분위기를 바탕으로 고른 향수입니다. 실제 향은 피부와 환경에 따라 다를 수 있어요.</p>

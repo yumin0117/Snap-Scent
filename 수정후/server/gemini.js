@@ -1,6 +1,7 @@
 import { GoogleGenAI } from '@google/genai';
 import { familyLabel } from '../src/data/fragranceFamilies.js';
 import { buildFusionRequest, rankCandidates, validateFusionAnalysis } from './inputFusion.js';
+import { KOREAN_OUTPUT_RULES, KoreanOutputError, buildKoreanCorrectionRequest, validateCorrectionIdentity, validateKoreanAnalysis, validateKoreanReason } from './responseLanguage.js';
 
 export const DEFAULT_MODEL = 'gemini-3.1-flash-lite';
 
@@ -30,8 +31,8 @@ export function buildGeminiRequest({ moodText, image, family, candidates, model,
         type: 'object', required: ['summary', 'keywords', 'selectionNote'],
         properties: {
           summary: { type: 'string', description: '입력한 이미지와 글의 분위기를 설명하는 쉬운 한국어 2~3문장' },
-          keywords: { type: 'array', items: { type: 'string' }, maxItems: 6 },
-          selectionNote: { type: 'string', description: '사진에서 추론한 향의 방향과 후보의 일치 정도. 핵심 향이 없으면 그 점과 대체 후보의 차이를 쉬운 한국어로 명시' },
+          keywords: { type: 'array', items: { type: 'string', description: '한국어 분위기 키워드' }, maxItems: 6 },
+          selectionNote: { type: 'string', description: '추천 향의 특징과 조합, 요청한 향과의 유사점·차이를 쉬운 한국어로 설명. 입력 처리 과정이나 우선순위 언급 금지' },
         },
       },
       recommendations: {
@@ -42,13 +43,14 @@ export function buildGeminiRequest({ moodText, image, family, candidates, model,
             // 수백 개의 긴 ID를 enum에 넣으면 모델의 구조화 응답 한도를 넘습니다.
             // 선택한 ID는 validateGeminiResult에서 실제 후보 목록과 엄격하게 대조합니다.
             perfumeId: { type: 'string', description: '제공된 후보 목록에 실제 존재하는 제품 ID' },
-            reason: { type: 'string', description: '이 향수가 사용자의 입력에 어울리는 구체적인 이유' },
+            reason: { type: 'string', description: '이 향수가 어울리는 구체적인 이유를 한국어로 설명' },
           },
         },
       },
     },
   };
   const prompt = `당신은 사진의 분위기를 실제 향수의 향 특성과 연결하는 Snap & Scent의 추천 도우미입니다.
+${KOREAN_OUTPUT_RULES}
 사용자는 향수 용어를 몰라도 되고, 사진만 올려도 됩니다. 설명을 더 써야 한다고 요구하지 말고 제공된 입력으로 판단하세요.
 다음 순서로 분석하되 응답에는 결과만 작성하세요.
 1. 사진에 실제로 보이는 주된 대상(과일, 꽃, 숲, 바다, 옷감 등), 질감, 색감과 분위기를 읽으세요. 인물의 민감한 특성은 추측하지 마세요.
@@ -67,7 +69,7 @@ export function buildGeminiRequest({ moodText, image, family, candidates, model,
 핵심 노트의 존재 여부는 반드시 아래 실제 notes를 대조하세요. 예시를 근거로 어떤 향이 없다고 단정하지 마세요. 전체 등록 목록이 아닌 이번 비교 후보의 범위만 설명하세요.
 없는 제품, 노트, 성분, 가격, 구매 링크, 정확도 점수를 만들지 마세요.
 완벽하게 일치한다, 정확히 보장한다 같은 표현은 쓰지 말고 향의 유사점과 차이를 설명하세요.
-summary에는 제공된 사진·글·종류 각각에서 읽은 단서를 함께 요약하고, selectionNote에는 그 단서들을 어떻게 섞어 제품을 골랐는지 한국어로 설명하세요.
+summary에는 제공된 사진·글·종류 각각에서 읽은 단서를 함께 요약하고, selectionNote에는 추천 향의 특징과 조합, 요청한 향과의 유사점과 차이를 한국어로 설명하세요.
 추천 reason도 제공된 여러 입력의 공통점을 실제 향수 노트와 연결하세요. 한 입력만 반복하는 이유를 쓰지 마세요. 제품 설명이 없거나 notes가 확인되지 않은 경우 그 노트를 지어내지 마세요.
 사용자가 명시하지 않은 사진 해석은 추론임을 자연스럽게 표현하세요.
 이미지가 없다면 사진을 보았다고 말하지 말고, 글이 없다면 입력한 문장을 지어내지 마세요.
@@ -98,6 +100,7 @@ export function validateGeminiResult(raw, candidates) {
       !Array.isArray(data?.recommendations) || data.recommendations.length > 3) {
     throw new AppError(502, 'INVALID_AI_RESPONSE', '분석 결과 형식이 올바르지 않아요. 다시 추천받아 주세요.');
   }
+  validateKoreanAnalysis({ summary, selectionNote, keywords });
   const seen = new Set();
   const recommendations = data.recommendations.map((item) => {
     const perfume = candidates.find((p) => p.id === item?.perfumeId);
@@ -105,11 +108,29 @@ export function validateGeminiResult(raw, candidates) {
     if (!perfume || !reason || seen.has(perfume.id)) {
       throw new AppError(502, 'INVALID_AI_RESPONSE', '등록된 향수와 일치하지 않는 결과가 왔어요. 다시 시도해 주세요.');
     }
+    validateKoreanReason(reason, perfume);
     seen.add(perfume.id);
     // AI가 보낸 이름, 사진, URL은 사용하지 않고 기존 카탈로그의 정보만 표시합니다.
     return { ...perfume, reason };
   });
   return { analysis: { summary, keywords: keywords.map((v) => v.trim()), selectionNote }, recommendations, candidateCount: candidates.length, source: 'gemini' };
+}
+
+async function requestValidated(ai, request, options, validate) {
+  const read = async (payload) => {
+    const result = await ai.interactions.create(payload, options);
+    if (result.status && result.status !== 'completed') throw new AppError(502, 'ANALYSIS_INCOMPLETE', '분석을 완료하지 못했어요. 다시 시도해 주세요.');
+    return result.output_text ?? result.outputs?.filter(part => part.type === 'text').map(part => part.text).join('');
+  };
+  const output = await read(request);
+  try { return validate(output); }
+  catch (error) {
+    if (!(error instanceof KoreanOutputError)) throw error;
+    // 언어·안내 문구 오류만 한 번 교정합니다. 한도 초과나 통신 오류는 재요청하지 않습니다.
+    const corrected = await read(buildKoreanCorrectionRequest(request, output));
+    validateCorrectionIdentity(output, corrected);
+    return validate(corrected);
+  }
 }
 
 export function createGeminiRecommender({ apiKey, model = DEFAULT_MODEL, client } = {}) {
@@ -122,18 +143,18 @@ export function createGeminiRecommender({ apiKey, model = DEFAULT_MODEL, client 
     const timer = setTimeout(() => controller.abort(), 45_000);
     try {
       const options = { signal: controller.signal, timeout_ms: 45_000, maxRetries: 0 };
-      const analyzed = await ai.interactions.create(buildFusionRequest({ moodText, image, family, model }), options);
       let plan;
-      try { plan = validateFusionAnalysis(analyzed.output_text ?? analyzed.outputs?.filter(p=>p.type==='text').map(p=>p.text).join(''), { moodText, image, family }); }
-      catch { throw new AppError(502, 'INVALID_INPUT_ANALYSIS', '입력한 분위기를 함께 분석하지 못했어요. 다시 시도해 주세요.'); }
+      try { plan = await requestValidated(ai, buildFusionRequest({ moodText, image, family, model }), options, output => validateFusionAnalysis(output, { moodText, image, family })); }
+      catch (error) {
+        if (error instanceof KoreanOutputError || error instanceof AppError || error.status || error.statusCode || controller.signal.aborted) throw error;
+        throw new AppError(502, 'INVALID_INPUT_ANALYSIS', '입력한 분위기를 함께 분석하지 못했어요. 다시 시도해 주세요.');
+      }
       const shortlist = rankCandidates(candidates, plan.signals);
-      const result = await ai.interactions.create(buildGeminiRequest({ moodText, image, family, candidates: shortlist, model, inputPlan: plan }), options);
-      if (result.status && result.status !== 'completed') throw new AppError(502, 'ANALYSIS_INCOMPLETE', '분석을 완료하지 못했어요. 다른 설명을 더하거나 다시 시도해 주세요.');
-      const output = result.output_text ?? result.outputs?.filter((p) => p.type === 'text').map((p) => p.text).join('');
-      const validated = validateGeminiResult(output, shortlist);
+      const validated = await requestValidated(ai, buildGeminiRequest({ moodText, image, family, candidates: shortlist, model, inputPlan: plan }), options, output => validateGeminiResult(output, shortlist));
       return { ...validated, analysis: { ...validated.analysis, summary: plan.analysis.summary, keywords: plan.analysis.keywords }, catalogSize: candidates.length };
     } catch (error) {
       if (error instanceof AppError) throw error;
+      if (error instanceof KoreanOutputError) throw new AppError(502, 'INVALID_AI_LANGUAGE', '추천 설명을 한국어로 정리하지 못했어요. 다시 시도해 주세요.');
       if (controller.signal.aborted || error.name === 'AbortError') throw new AppError(504, 'AI_TIMEOUT', '분석 시간이 길어지고 있어요. 잠시 후 다시 시도해 주세요.');
       const status = error.status || error.statusCode;
       if (status === 429) throw new AppError(429, 'AI_BUSY', '추천 요청 한도에 도달했어요. 잠시 후 다시 시도해 주세요.');
