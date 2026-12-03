@@ -86,6 +86,13 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
 .loading-orbit { display:inline-block;border:1px solid #b89b6a30;border-top-color:var(--gold);width:48px;height:48px;border-radius:50%;animation:loading-spin 1.3s linear infinite; }
 @keyframes loading-spin { to {transform:rotate(360deg);} }
 .result-section { margin-top:58px;outline:none; }
+.selection-note { margin-top:20px;padding:24px;border:1px solid #b89b6a45;background:#24201b; }
+.selection-note h3 { color:var(--gold-light);font-size:17px;font-weight:500;margin-bottom:10px; }
+.selection-note p { color:#dfd2be;line-height:1.9; }
+.selection-note span { display:block;margin-top:12px;color:#b7ac9b;font-size:13px;line-height:1.8; }
+.empty-recommendations { padding:45px 24px;text-align:center; }
+.empty-recommendations h2 { font-size:24px;font-weight:400;line-height:1.6; }
+.empty-recommendations p { color:#b7ac9b;line-height:1.9;margin:16px 0 24px; }
 .analysis-panel { padding:32px;border-left:2px solid var(--gold);background:#2b251e; }
 .analysis-panel h2 { font-size:26px;font-weight:400;margin-bottom:18px; }
 .analysis-panel>p:not(.eyebrow) { color:#d5c9b4;line-height:1.9; }
@@ -145,6 +152,7 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
 .perfume-detail>p { color:#d1c3ad;margin-bottom:22px; }.reason-box { padding:18px;border-left:2px solid var(--gold);margin:25px 0;background:#1a161266; }.reason-box h4 { color:var(--gold-light);margin-bottom:8px;font-weight:500; }
 .campaign-detail p { line-height:1.9;margin-bottom:30px;color:#d1c3ad; }
 .comparison-scroll { overflow-x:auto; }.comparison-table { width:100%;border-collapse:collapse;font-size:15px; }.comparison-table caption { text-align:left;color:#b7ac9b;font-size:13px;margin-bottom:20px; }
+.comparison-table tr>th:first-child { position:sticky;left:0;background:var(--charcoal);z-index:1; }
 .comparison-table th,.comparison-table td { padding:18px 15px;vertical-align:top;text-align:left;border-bottom:1px solid #b89b6a33;min-width:180px; }.comparison-table th { color:var(--gold-light);font-weight:400; }.comparison-table tbody>tr>th { min-width:95px; }.comparison-table a { color:var(--gold-light); }
 .compare-bar { position:fixed;z-index:90;bottom:0;left:0;right:0;background:#272119f5;backdrop-filter:blur(12px);border-top:1px solid var(--gold);display:flex;justify-content:space-between;gap:24px;align-items:center;padding:18px max(4vw,20px); }.compare-bar strong { color:var(--gold-light);font-weight:500;font-size:15px; }.compare-bar p { font-size:13px;color:#c9b99f;max-width:50vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }.compare-bar-actions { display:flex;gap:12px; }.compare-bar .button { min-height:42px;font-size:14px; }
 .global-notice { position:fixed;right:20px;bottom:120px;max-width:460px;z-index:120;background:#493b27;color:#f5e5cb;padding:18px 45px 18px 20px;border:1px solid var(--gold);font-size:14px; }.global-notice button { position:absolute;right:9px;top:9px;background:none;border:0;color:inherit;font-size:24px; }

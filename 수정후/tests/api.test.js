@@ -6,7 +6,7 @@ import { createApp } from '../server/app.js';
 import { buildGeminiRequest, createGeminiClient, createGeminiRecommender, DEFAULT_MODEL, validateGeminiResult } from '../server/gemini.js';
 import { perfumes } from '../server/catalog.js';
 
-const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
+const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'], selectionNote: '등록된 향수에서 입력 분위기에 가까운 후보를 골랐습니다.' }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
 
 describe('입력부터 Gemini 요청까지', () => {
@@ -96,6 +96,21 @@ describe('입력부터 Gemini 요청까지', () => {
     const result = validateGeminiResult(data, perfumes);
     expect(result.recommendations[0].name).toBe(perfumes[0].name);
     expect(result.recommendations[0].detailUrl).toBe(perfumes[0].detailUrl);
+  });
+  it('맞는 향수가 없다는 정상 분석은 임의의 제품으로 채우지 않는다', async () => {
+    const analysis = { summary: '달콤한 복숭아의 분위기입니다.', keywords: ['복숭아', '프루티'], selectionNote: '등록된 후보에 요청한 향이 없어 추천할 제품이 없습니다.' };
+    const client = { interactions: { create: async () => ({ status: 'completed', output_text: JSON.stringify({ analysis, recommendations: [] }) }) } };
+    const app = createApp({ recommend: createGeminiRecommender({ client }) });
+    const response = await request(app).post('/api/recommend').field('moodText', '복숭아향만');
+    expect(response.status).toBe(200);
+    expect(response.body.analysis.selectionNote).toBe(analysis.selectionNote);
+    expect(response.body.recommendations).toEqual([]);
+    expect(response.body.candidateCount).toBe(perfumes.length);
+  });
+  it('선택 안내가 없는 응답은 적합성 설명 없이 표시하지 않는다', () => {
+    const data = structuredClone(aiData);
+    delete data.analysis.selectionNote;
+    expect(() => validateGeminiResult(data, perfumes)).toThrow();
   });
   it.each(['unknown', 'duplicate', 'broken'])('잘못된 AI 응답(%s)을 결과 화면으로 보내지 않는다', (kind) => {
     const data = structuredClone(aiData);

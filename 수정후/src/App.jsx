@@ -8,6 +8,8 @@ import GuidePage from './pages/GuidePage.jsx';
 import SeasonPage from './pages/SeasonPage.jsx';
 import RecommendPage from './pages/RecommendPage.jsx';
 
+const MAX_COMPARE = 6;
+
 function readPage() {
   const hash = window.location.hash.replace('#', '');
   return ['home', 'guide', 'season', 'recommend'].includes(hash) ? hash : 'home';
@@ -27,7 +29,7 @@ export default function App() {
   function toggleCompare(perfume) {
     setNotice('');
     if (compared.some((p) => p.id === perfume.id)) setCompared(compared.filter((p) => p.id !== perfume.id));
-    else if (compared.length === 3) setNotice('한 번에 최대 3개까지 비교할 수 있어요. 먼저 선택한 향수를 하나 해제해 주세요.');
+    else if (compared.length === MAX_COMPARE) setNotice(`한 번에 최대 ${MAX_COMPARE}개까지 비교할 수 있어요. 먼저 선택한 향수를 하나 해제해 주세요.`);
     else setCompared([...compared, perfume]);
   }
   const cardProps = { onDetail: (perfume) => setModal({ type: 'perfume', perfume }), onCompare: toggleCompare, comparedIds: compared.map((p) => p.id) };
@@ -42,7 +44,7 @@ export default function App() {
     </div>
     <footer className="app-footer"><a href="#home" className="logo">Snap &amp; <span>Scent</span></a><p>당신의 순간을 향기로 발견하는 여정</p><span>React · Gemini API</span></footer>
     {notice && <p className="global-notice" role="status">{notice}<button type="button" aria-label="안내 닫기" onClick={() => setNotice('')}>×</button></p>}
-    {compared.length > 0 && <aside className="compare-bar" aria-label="선택한 향수 비교"><div><strong>비교할 향수 {compared.length} / 3</strong><p>{compared.map((p) => p.name).join(', ')}</p></div><div className="compare-bar-actions"><button type="button" className="button button-quiet" onClick={() => { setCompared([]); setNotice(''); }}>선택 비우기</button><button type="button" className="button button-gold" disabled={compared.length < 2} onClick={() => setModal({ type: 'compare' })}>{compared.length < 2 ? '하나 더 선택해 주세요' : '선택한 향수 비교하기'}</button></div></aside>}
+    {compared.length > 0 && <aside className="compare-bar" aria-label="선택한 향수 비교"><div><strong>비교할 향수 {compared.length} / {MAX_COMPARE}</strong><p>{compared.map((p) => p.name).join(', ')}</p></div><div className="compare-bar-actions"><button type="button" className="button button-quiet" onClick={() => { setCompared([]); setNotice(''); }}>선택 비우기</button><button type="button" className="button button-gold" disabled={compared.length < 2} onClick={() => setModal({ type: 'compare' })}>{compared.length < 2 ? '하나 더 선택해 주세요' : '선택한 향수 비교하기'}</button></div></aside>}
     {modal && <Modal title={modal.type === 'perfume' ? '향수 자세히 보기' : modal.type === 'compare' ? '나의 향수 후보 비교' : modal.campaign.title} onClose={() => setModal(null)} wide={modal.type === 'compare'}>
       {modal.type === 'perfume' && <PerfumeDetail perfume={modal.perfume} />}
       {modal.type === 'compare' && <Comparison perfumes={compared} />}

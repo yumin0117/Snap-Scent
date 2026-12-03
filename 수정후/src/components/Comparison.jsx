@@ -1,5 +1,5 @@
 export default function Comparison({ perfumes }) {
-  return <div className="comparison-scroll"><table className="comparison-table"><caption>선택한 향수의 정보를 같은 항목으로 비교</caption>
+  return <div className="comparison-scroll"><table className="comparison-table"><caption>선택한 향수의 정보를 같은 항목으로 비교 · 가로로 스크롤하면 모든 향수를 볼 수 있어요.</caption>
     <thead><tr><th scope="col">비교 항목</th>{perfumes.map((p) => <th key={p.id} scope="col">{p.brand}<br /><strong>{p.name}</strong></th>)}</tr></thead>
     <tbody>{[
       ['향의 분위기', (p) => p.label], ['주요 향', (p) => p.notes], ['소개', (p) => p.description], ['추천 이유', (p) => p.reason || '계절별 향수 목록에서 선택한 제품입니다.'],
