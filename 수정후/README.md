@@ -1,5 +1,7 @@
 # Snap & Scent React 버전
 
+**[웹사이트 바로가기](https://yumin0117.github.io/Snap-Scent/)**
+
 실행은 상위 [README](../README.md)의 IntelliJ 안내를 따릅니다. API 키를 입력하는 파일은 이 폴더의 `.env`이며, 배포용 예시는 `.env.example`입니다.
 
 ## 구현한 화면
@@ -47,6 +49,8 @@ server/
   catalog.js              서버에서도 사용하는 동일 카탈로그
   gemini.js               Gemini 요청, 응답 검사, 오류 변환
 tests/                    API와 React 동작 검사
+worker/index.js           공개 추천 서버: 업로드 검사, 출처·접속 제한, Gemini 연결
+scripts/build-worker.mjs  공개 서버용 Worker ESM 빌드
 ```
 
 배포 키 노출을 막기 위해 Gemini 호출은 Express 서버로 분리했습니다. React 화면은 수업에서 다룬 함수 컴포넌트, Props, Hook, 이벤트, 조건부 렌더링, map, 제어 폼을 중심으로 작성했습니다. TypeScript, 상태 관리 라이브러리, 라우터는 사용하지 않았습니다. Vite는 개발 서버와 빌드 도구로 사용합니다.
@@ -66,3 +70,9 @@ tests/                    API와 React 동작 검사
 `npm test`는 네트워크 대신 모의 Gemini 응답을 사용해 사진·텍스트 전달, 향 종류 필터, 잘못된 입력과 응답, 키 미입력, 결과 렌더링, 비교 표, 요청 취소를 검사합니다. 실제 SDK의 HTTP 요청도 모의 전송으로 확인해 `v1beta` 경로를 검증합니다. `npm run build`로 실제 배포 파일을 생성합니다. 실제 키로 호출하는 테스트는 자동 테스트에 포함하지 않습니다.
 
 공식 문서: [Gemini 시작하기](https://aistudio.google.com/docs/get-started), [이미지 입력](https://aistudio.google.com/docs/image-understanding), [구조화된 응답](https://aistudio.google.com/docs/structured-output).
+
+## 공개 접속
+
+GitHub Actions가 `GITHUB_PAGES=true`로 빌드하여 `/Snap-Scent/` 경로에서 실행합니다. 공개해도 되는 추천 서버 주소만 `VITE_API_BASE_URL`로 설정하며, 로컬 `.env`나 Gemini 키를 배포 파일에 복사하지 않습니다. 브라우저에는 Gemini API 키를 입력하거나 저장하는 기능이 없습니다.
+
+공개 서버의 비밀 환경변수: `GEMINI_API_KEY`, 선택 사항인 `CLASS_ACCESS_CODE`. 비밀이 아닌 환경변수: `GEMINI_MODEL`, `ALLOWED_ORIGIN`. 공개 요청의 사진·글은 저장하지 않으며, 오류 응답에는 원본 SDK 오류와 키를 넣지 않습니다. 출처 제한과 서버 인스턴스별 짧은 시간의 요청 횟수 제한을 적용합니다. API 사용 한도는 Google 프로젝트의 무료 등급 설정에 따릅니다.

@@ -56,6 +56,10 @@ fieldset { border:0; min-width:0; }
 .request-status strong::before { content:'';width:6px;height:6px;background:currentColor;border-radius:50%; }
 .request-status-error strong { color:#ffd4c6;border-color:#d7937c80; }
 .request-status-success strong { color:#c2d1a6;border-color:#c2d1a670; }
+.class-access { margin:22px 0;padding:20px;border:1px solid #b89b6a55; }
+.class-access label { display:block;margin-bottom:12px;color:var(--gold-light); }
+.class-access input { display:block;width:100%;max-width:400px;padding:12px;color:var(--ivory);background:#302a22;border:1px solid #b89b6a60; }
+.class-access p { color:#b7ac9b;font-size:14px;line-height:1.8;margin-top:10px; }
 .recommend-again { display:flex;align-items:center;justify-content:space-between;gap:22px;padding:26px;margin-top:28px;background:#24201b;border:1px solid #b89b6a38; }
 .recommend-again h3 { font-size:20px;font-weight:400;color:var(--gold-light);margin-bottom:8px; }
 .recommend-again p { color:#b7ac9b;font-size:14px;line-height:1.8; }

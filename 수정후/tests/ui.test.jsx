@@ -8,9 +8,26 @@ import perfumes from '../src/data/perfumes.json';
 const props = { onDetail: vi.fn(), onCompare: vi.fn(), comparedIds: [] };
 const result = { source: 'gemini', candidateCount: perfumes.length, analysis: { summary: '입력한 사진과 글은 차분한 숲의 분위기입니다.', keywords: ['차분함', '나무'], selectionNote: '등록된 후보에서 나무의 느낌에 가까운 향을 골랐습니다.' }, recommendations: perfumes.slice(0, 3).map((p) => ({ ...p, reason: '등록된 주요 향이 입력한 느낌과 어울려요.' })) };
 const json = (data, ok = true) => ({ ok, json: async () => data });
-function mockFetch(post) { const fn = vi.fn((url, options) => url === '/api/health' ? Promise.resolve(json({ keyConfigured: true })) : post(options)); vi.stubGlobal('fetch', fn); return fn; }
+function mockFetch(post, health = { keyConfigured: true }) { const fn = vi.fn((url, options) => url === '/api/health' ? Promise.resolve(json(health)) : post(options)); vi.stubGlobal('fetch', fn); return fn; }
 
 describe('추천 입력과 결과', () => {
+  it('서버가 수업 접속 비밀번호를 요구하면 API 키 대신 별도 비밀번호를 보낸다', async () => {
+    const fetch = mockFetch(async () => json(result), { keyConfigured: true, accessCodeRequired: true });
+    const user = userEvent.setup();
+    render(<RecommendPage {...props} />);
+    const code = await screen.findByLabelText('수업 접속 비밀번호');
+    expect(code).toHaveAttribute('type', 'password');
+    await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'), '나무 향');
+    await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
+    expect(screen.getByRole('alert')).toHaveTextContent('수업 접속 비밀번호');
+    expect(fetch).toHaveBeenCalledTimes(1);
+    await user.type(code, 'offline-code');
+    await user.click(screen.getByRole('button', { name: '다시 시도', exact: true }));
+    await screen.findByText(result.analysis.summary);
+    const [, options] = fetch.mock.calls.find(([url]) => url === '/api/recommend');
+    expect(options.headers).toEqual({ 'X-Class-Code': 'offline-code' });
+    expect(options.body.has('apiKey')).toBe(false);
+  });
   it('빈 입력을 안내하고, 서버에 보내지 않는다', async () => {
     const fetch = mockFetch(vi.fn());
     render(<RecommendPage {...props} />);

@@ -1,5 +1,9 @@
 # Snap & Scent
 
+**[웹사이트 바로가기 — Snap & Scent](https://yumin0117.github.io/Snap-Scent/)**
+
+별도 설치 없이 위 주소에서 React 화면과 AI 향수 추천을 사용할 수 있습니다. 교수님과 수강생에게 이 링크를 공유하세요.
+
 기존 HTML 향수 웹사이트를 React로 전환한 학교 과제입니다. 사진이나 원하는 느낌을 Gemini에 보내 분위기 분석과 여러 향수의 추천 이유를 받고, 최대 6개 제품을 한 화면에서 비교합니다.
 
 ## 폴더
@@ -42,6 +46,8 @@ npm start
 
 위 명령은 `수정후`에서 실행합니다. 빌드 후 `npm start`는 API와 빌드된 React 화면을 함께 **http://127.0.0.1:3001**에서 제공합니다. `npm run preview`는 정적 화면 미리보기 전용이며 API 서버를 포함하지 않습니다.
 
-GitHub에는 키가 없는 상태의 소스를 올립니다. Node 서버가 필요한 프로젝트이므로 GitHub Pages만으로 Gemini 기능이 실행되지는 않습니다. 루트의 `index.html`은 기존 Pages 링크를 유지하기 위해 보관된 HTML 화면으로 연결합니다.
+GitHub Pages는 React 화면을 제공하고, 별도 Sites 서버가 Gemini API를 호출합니다. `.github/workflows/pages.yml`에서 main 변경 시 테스트·빌드 후 React 화면을 자동 배포합니다. Vite 빌드에 들어가는 값은 공개 서버 주소인 `VITE_API_BASE_URL`뿐입니다. Gemini API 키는 공개 서버의 비밀 환경변수에 보관하며 GitHub 소스·Actions 설정·브라우저 번들에 넣지 않습니다.
+
+`수정후/worker/index.js`가 공개 서버의 요청 검증과 Gemini 연결을 담당하고, 로컬 IntelliJ 개발에서는 기존 Express 서버를 사용합니다. 양쪽 서버는 같은 `server/gemini.js`의 프롬프트와 결과 검사를 재사용합니다. 수업 접속 비밀번호가 설정된 경우 AI 추천에만 별도 비밀번호가 필요하며, 비밀번호는 README나 소스에 게시하지 않습니다.
 
 상세 구조·사용자 편의성은 [수정후 README](수정후/README.md), 수업 개념 적용은 [수업개념적용](수정후/수업개념적용.md)을 참고하세요.

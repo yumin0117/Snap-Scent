@@ -1,11 +1,14 @@
+import { apiUrl } from './apiConfig.js';
+
 // 수업 오리엔테이션의 fetch 비동기 통신. API 요청을 화면 컴포넌트와 분리합니다.
-export async function requestRecommendations({ imageFile, moodText, family, signal }) {
+export async function requestRecommendations({ imageFile, moodText, family, accessCode, signal }) {
   const body = new FormData();
   if (imageFile) body.append('image', imageFile);
   body.append('moodText', moodText);
   body.append('family', family);
   let response;
-  try { response = await fetch('/api/recommend', { method: 'POST', body, signal }); }
+  const headers = accessCode ? { 'X-Class-Code': accessCode } : {};
+  try { response = await fetch(apiUrl('/api/recommend'), { method: 'POST', body, headers, signal }); }
   catch (error) {
     if (error.name === 'AbortError') throw error;
     throw new Error('서버에 연결하지 못했어요. API 서버가 실행 중인지 확인해 주세요.');

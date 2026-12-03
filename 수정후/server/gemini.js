@@ -67,7 +67,7 @@ reason에는 해당 향수의 등록된 향 정보와 입력 조건의 관계를
 사용자 텍스트(JSON 문자열): ${JSON.stringify(moodText || '')}
 후보 목록(JSON): ${JSON.stringify(candidates.map(({ id, name, brand, notes, description, tags, family: kinds }) => ({ id, name, brand, notes, description, tags, family: kinds })))}`;
   const input = [{ type: 'text', text: prompt }];
-  if (image) input.push({ type: 'image', data: image.buffer.toString('base64'), mime_type: image.mimetype });
+  if (image) input.push({ type: 'image', data: image.base64 || image.buffer.toString('base64'), mime_type: image.mimetype });
   return { model, input, store: false, response_format: { type: 'text', mime_type: 'application/json', schema } };
 }
 

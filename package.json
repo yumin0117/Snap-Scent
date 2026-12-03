@@ -1,0 +1,9 @@
+{
+  "name": "snap-scent-deployment",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix 수정후 run dev",
+    "build": "npm --prefix 수정후 run build:worker"
+  }
+}

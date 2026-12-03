@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import PerfumeCard from '../components/PerfumeCard.jsx';
 import { requestRecommendations } from '../services/recommendService.js';
+import { apiUrl } from '../services/apiConfig.js';
 
 const kinds = [['', '종류를 정하지 않았어요'], ['woody', '우디'], ['floral', '플로럴'], ['citrus', '시트러스'], ['musk', '머스크'], ['fresh', '프레시'], ['clean', '클린 / 비누향'], ['smoky', '스모키'], ['amber', '앰버'], ['fruity', '프루티']];
 const examples = ['포근한 우디향, 너무 달지 않게', '깨끗한 흰 셔츠와 어울리는 비누향', '여름 바다처럼 시원한 향'];
@@ -16,13 +17,15 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
   const [error, setError] = useState('');
   const [result, setResult] = useState(null);
   const [configured, setConfigured] = useState(null);
+  const [accessCodeRequired, setAccessCodeRequired] = useState(false);
+  const [accessCode, setAccessCode] = useState('');
   const fileRef = useRef(null);
   const requestRef = useRef(null);
   const resultRef = useRef(null);
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch('/api/health', { signal: controller.signal }).then((r) => r.json()).then((data) => setConfigured(data.keyConfigured)).catch(() => {});
+    fetch(apiUrl('/api/health'), { signal: controller.signal }).then((r) => r.json()).then((data) => { setConfigured(data.keyConfigured); setAccessCodeRequired(Boolean(data.accessCodeRequired)); }).catch(() => {});
     return () => { controller.abort(); requestRef.current?.abort(); };
   }, []);
   // 7장 useEffect: 사진 변경 시 미리보기를 만들고, 이전 임시 URL을 정리합니다.
@@ -58,11 +61,12 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
     event?.preventDefault();
     if (requestRef.current) return;
     if (!imageFile && !moodText.trim()) { setError('사진이나 원하는 느낌을 하나 이상 입력해 주세요.'); setStatus('error'); setResult(null); return; }
+    if (accessCodeRequired && !accessCode.trim()) { setError('교수님과 수강생에게 공유된 수업 접속 비밀번호를 입력해 주세요.'); setStatus('error'); setResult(null); return; }
     const controller = new AbortController();
     requestRef.current = controller;
     setStatus('loading'); setError(''); setResult(null);
     try {
-      const data = await requestRecommendations({ imageFile, moodText: moodText.trim(), family, signal: controller.signal });
+      const data = await requestRecommendations({ imageFile, moodText: moodText.trim(), family, accessCode: accessCode.trim(), signal: controller.signal });
       if (controller.signal.aborted) return;
       setResult(data); setStatus('success');
     } catch (e) {
@@ -95,6 +99,7 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
         </div>
       </fieldset>
       <p className="privacy-note">추천받기를 누르면 선택한 사진과 입력한 글을 Gemini에 보내 분석합니다. 이 앱의 서버에는 사진을 저장하지 않습니다.</p>
+      {accessCodeRequired && <div className="class-access"><label htmlFor="class-code">수업 접속 비밀번호</label><input id="class-code" type="password" autoComplete="off" value={accessCode} onChange={(event) => setAccessCode(event.target.value)} disabled={status === 'loading'} /><p>교수님과 수강생에게 별도로 공유된 비밀번호를 입력하세요. Gemini API 키를 입력하는 칸이 아닙니다.</p></div>}
       {configured === false && <p className="setup-notice">Gemini API 키 입력 전입니다. 화면을 둘러볼 수 있으며, 키 설정 후 실제 분석을 사용할 수 있어요.</p>}
       {error && <p className="error-message" role="alert">{error}</p>}
       <div className="form-actions"><button className="button button-gold" type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Gemini가 분석하고 있어요…' : status === 'error' ? '다시 시도' : '내 분위기에 맞는 향수 추천받기'}</button><button className="button button-quiet" type="button" onClick={reset}>초기화</button></div>
