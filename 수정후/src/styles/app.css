@@ -51,6 +51,15 @@ fieldset { border:0; min-width:0; }
 .page-heading h1 em { color:var(--gold-light);font-weight:400; }
 .page-heading>p:last-child { color:#b7ac9b;margin-top:20px;line-height:1.85; }
 .recommend-form { padding:34px;background:#24201b;border:1px solid #b89b6a38; }
+.request-status { display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:14px;color:#b7ac9b; }
+.request-status strong { display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border:1px solid #b89b6a55;color:var(--gold-light);font-weight:500; }
+.request-status strong::before { content:'';width:6px;height:6px;background:currentColor;border-radius:50%; }
+.request-status-error strong { color:#ffd4c6;border-color:#d7937c80; }
+.request-status-success strong { color:#c2d1a6;border-color:#c2d1a670; }
+.recommend-again { display:flex;align-items:center;justify-content:space-between;gap:22px;padding:26px;margin-top:28px;background:#24201b;border:1px solid #b89b6a38; }
+.recommend-again h3 { font-size:20px;font-weight:400;color:var(--gold-light);margin-bottom:8px; }
+.recommend-again p { color:#b7ac9b;font-size:14px;line-height:1.8; }
+.recommend-again .button { flex-shrink:0; }
 .input-columns { display:grid;grid-template-columns:1fr 1.05fr;gap:36px; }
 .field-heading { display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:16px; }
 .field-heading label { font-size:18px;font-weight:500; }
@@ -118,7 +127,6 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
 .perfume-note { color:#dfc9a5;font-size:14px;line-height:1.8;padding-bottom:15px;border-bottom:1px solid #b89b6a30; }
 .perfume-note strong { display:block;font-size:13px; }
 .perfume-desc { color:#c9bfae;font-size:15px;line-height:1.9;margin:18px 0; }
-.ai-reason-label { color:#ac9b80;font-size:12px;margin-top:-9px;margin-bottom:15px; }
 .card-actions { display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:20px; }
 .compare-toggle { background:transparent;border:1px solid #b89b6a55;color:var(--gold-light);font-size:13px;padding:8px 11px; }
 .compare-toggle.selected { color:#1a1612;background:var(--gold);border-color:var(--gold); }
@@ -165,5 +173,6 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
  .recommendation-grid,.season-grid { grid-template-columns:1fr; }.perfume-img { height:330px; }.result-heading { display:block; }.result-heading>p { margin-top:17px; }.result-heading h2 { font-size:28px; }.analysis-panel { padding:25px; }.analysis-panel h2 { font-size:23px; }
  .season-tabs { gap:0; }.tabs button { padding:12px 13px;font-size:15px; }.concentration-box { padding:18px; }.guide-section>h2 { font-size:26px; }.concentration-content h3 { font-size:23px; }
  .modal-inner { padding:30px 22px; }.compare-bar { flex-direction:column;align-items:stretch;gap:12px;padding:12px 18px; }.compare-bar p { max-width:87vw; }.compare-bar-actions { justify-content:space-between; }.compare-bar .button { padding:10px 14px; }.global-notice { bottom:170px;left:15px;right:15px; }.app-footer { padding-bottom:180px; }.mobile-only { display:block; }
+ .recommend-again { flex-direction:column;align-items:stretch;padding:22px; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important;transition:none!important;scroll-behavior:auto!important; } }

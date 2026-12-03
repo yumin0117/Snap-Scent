@@ -14,8 +14,10 @@ describe('추천 입력과 결과', () => {
   it('빈 입력을 안내하고, 서버에 보내지 않는다', async () => {
     const fetch = mockFetch(vi.fn());
     render(<RecommendPage {...props} />);
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('대기');
     await userEvent.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
     expect(screen.getByRole('alert')).toHaveTextContent('하나 이상');
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('오류');
     expect(fetch).toHaveBeenCalledTimes(1);
   });
   it('사진과 글을 FormData로 보내고 실제 응답이 도착한 뒤 여러 결과를 표시한다', async () => {
@@ -30,6 +32,7 @@ describe('추천 입력과 결과', () => {
     await user.selectOptions(screen.getByLabelText(/원하는 향의 종류/), 'woody');
     await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
     expect(screen.getByRole('button', { name: /Gemini가 분석/ })).toBeDisabled();
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('요청 중');
     expect(screen.queryByText(result.analysis.summary)).not.toBeInTheDocument();
     const body = fetch.mock.calls.find(([url]) => url === '/api/recommend')[1].body;
     expect(body.get('image')).toBe(image);
@@ -37,7 +40,10 @@ describe('추천 입력과 결과', () => {
     expect(body.get('family')).toBe('woody');
     resolve(json(result));
     expect(await screen.findByText(result.analysis.summary)).toBeInTheDocument();
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('성공');
     expect(screen.getAllByRole('article')).toHaveLength(3);
+    expect(screen.queryByText('Gemini가 설명한 추천 이유')).not.toBeInTheDocument();
+    expect(screen.getAllByText(result.recommendations[0].reason)).toHaveLength(3);
     await user.click(screen.getAllByRole('button', { name: '비교에 담기' })[0]);
     expect(props.onCompare).toHaveBeenCalledWith(result.recommendations[0]);
   });
@@ -50,6 +56,62 @@ describe('추천 입력과 결과', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('API 키');
     expect(screen.getByLabelText('어떤 향을 찾고 있나요?')).toHaveValue('시원한 바다');
     expect(screen.queryByRole('article')).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: '다시 시도', exact: true })).toBeEnabled();
+  });
+  it('오류 후 같은 입력으로 다시 시도하고 성공 결과에서 다시 추천받을 수 있다', async () => {
+    let attempts = 0;
+    let resolveAgain;
+    const fetch = mockFetch(async () => {
+      attempts++;
+      if (attempts === 1) return json({ error: { message: '일시적인 연결 오류입니다.' } }, false);
+      if (attempts === 2) return json(result);
+      return new Promise((resolve) => { resolveAgain = resolve; });
+    });
+    const user = userEvent.setup();
+    render(<RecommendPage {...props} />);
+    const image = new File(['photo'], 'forest.jpg', { type: 'image/jpeg' });
+    await user.upload(screen.getByLabelText('분위기를 담은 사진'), image);
+    await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'), '편안한 숲');
+    await user.selectOptions(screen.getByLabelText(/원하는 향의 종류/), 'woody');
+    await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('일시적인 연결 오류');
+    await user.click(screen.getByRole('button', { name: '다시 시도', exact: true }));
+    expect(await screen.findByText(result.analysis.summary)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: '다시 추천받기', exact: true }));
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('요청 중');
+    expect(screen.queryByText(result.analysis.summary)).not.toBeInTheDocument();
+    const requests = fetch.mock.calls.filter(([url]) => url === '/api/recommend');
+    expect(requests).toHaveLength(3);
+    for (const [, options] of requests) {
+      expect(options.body.get('image')).toBe(image);
+      expect(options.body.get('moodText')).toBe('편안한 숲');
+      expect(options.body.get('family')).toBe('woody');
+    }
+    resolveAgain(json(result));
+    expect(await screen.findByText(result.analysis.summary)).toBeInTheDocument();
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
+  });
+  it('초기화는 결과·글·향 종류·실제 파일 입력을 비우고 같은 사진을 다시 받는다', async () => {
+    mockFetch(async () => json(result));
+    const user = userEvent.setup();
+    render(<RecommendPage {...props} />);
+    const input = screen.getByLabelText('분위기를 담은 사진');
+    const image = new File(['photo'], 'forest.jpg', { type: 'image/jpeg' });
+    await user.upload(input, image);
+    await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'), '나무 향');
+    await user.selectOptions(screen.getByLabelText(/원하는 향의 종류/), 'woody');
+    await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
+    await screen.findByText(result.analysis.summary);
+    await user.click(screen.getByRole('button', { name: '초기화', exact: true }));
+    expect(input.value).toBe(''); expect(input.files).toHaveLength(0);
+    expect(screen.getByLabelText('어떤 향을 찾고 있나요?')).toHaveValue('');
+    expect(screen.getByLabelText(/원하는 향의 종류/)).toHaveValue('');
+    expect(screen.queryByAltText('선택한 사진 미리보기')).not.toBeInTheDocument();
+    expect(screen.queryByText(result.analysis.summary)).not.toBeInTheDocument();
+    expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('대기');
+    await user.upload(input, image);
+    expect(input.files[0]).toBe(image);
+    expect(screen.getByAltText('선택한 사진 미리보기')).toBeInTheDocument();
   });
   it('사진만으로 분석하고 맞는 제품이 없으면 분석과 한계 안내만 보여준다', async () => {
     const data = { ...result, recommendations: [], analysis: { ...result.analysis, selectionNote: '현재 후보에는 복숭아 노트의 향수가 없습니다.' } };

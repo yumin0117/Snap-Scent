@@ -4,6 +4,7 @@ import { requestRecommendations } from '../services/recommendService.js';
 
 const kinds = [['', '종류를 정하지 않았어요'], ['woody', '우디'], ['floral', '플로럴'], ['citrus', '시트러스'], ['musk', '머스크'], ['fresh', '프레시'], ['clean', '클린 / 비누향'], ['smoky', '스모키'], ['amber', '앰버'], ['fruity', '프루티']];
 const examples = ['포근한 우디향, 너무 달지 않게', '깨끗한 흰 셔츠와 어울리는 비누향', '여름 바다처럼 시원한 향'];
+const statusLabels = { idle: '대기', loading: '요청 중', success: '성공', error: '오류' };
 
 export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
   // 6~7장: 함수 컴포넌트의 State. 11장: value/onChange를 사용하는 제어 폼.
@@ -38,12 +39,14 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
     if (!file) return;
     if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 5 * 1024 * 1024) {
       setError('5MB 이하의 JPG, PNG, WEBP 사진을 선택해 주세요.');
+      setStatus('error'); setResult(null);
       event.target.value = '';
       return;
     }
     setImageFile(file);
-    setError('');
+    setError(''); setStatus('idle'); setResult(null);
   }
+  // 7장 useRef: State뿐 아니라 브라우저의 실제 파일 입력 값도 함께 비웁니다.
   function removeImage() { setImageFile(null); if (fileRef.current) fileRef.current.value = ''; }
   function reset() {
     requestRef.current?.abort();
@@ -52,9 +55,9 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
   }
   // 8장 이벤트 + 9장 조건부 렌더링: 고정 결과가 아니라 실제 서버 응답으로 화면을 전환합니다.
   async function submit(event) {
-    event.preventDefault();
+    event?.preventDefault();
     if (requestRef.current) return;
-    if (!imageFile && !moodText.trim()) { setError('사진이나 원하는 느낌을 하나 이상 입력해 주세요.'); return; }
+    if (!imageFile && !moodText.trim()) { setError('사진이나 원하는 느낌을 하나 이상 입력해 주세요.'); setStatus('error'); setResult(null); return; }
     const controller = new AbortController();
     requestRef.current = controller;
     setStatus('loading'); setError(''); setResult(null);
@@ -63,13 +66,14 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
       if (controller.signal.aborted) return;
       setResult(data); setStatus('success');
     } catch (e) {
-      if (e.name !== 'AbortError') { setError(e.message || '서버에 연결하지 못했어요. 서버 실행 상태를 확인해 주세요.'); setStatus('error'); }
+      if (!controller.signal.aborted && e.name !== 'AbortError') { setError(e.message || '서버에 연결하지 못했어요. 서버 실행 상태를 확인해 주세요.'); setStatus('error'); }
     } finally { if (requestRef.current === controller) requestRef.current = null; }
   }
 
   return <main className="page-shell recommend-page">
     <div className="page-heading"><p className="eyebrow">YOUR MOOD, YOUR SCENT</p><h1>당신이 원하는 느낌을<br /><em>향기로 찾아보세요</em></h1>
       <p>사진 한 장이나 짧은 문장으로 시작하세요.<br className="mobile-only" /> 여러 향수를 한곳에서 추천받고 비교할 수 있어요.</p></div>
+    <p className={`request-status request-status-${status}`} role="status" aria-label="추천 요청 상태" aria-live="polite" aria-atomic="true"><span>요청 상태</span><strong>{statusLabels[status]}</strong></p>
     <form className="recommend-form" onSubmit={submit} aria-busy={status === 'loading'}>
       <fieldset disabled={status === 'loading'}><legend className="sr-only">사진과 원하는 향 입력</legend>
         <div className="input-columns">
@@ -93,7 +97,7 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
       <p className="privacy-note">추천받기를 누르면 선택한 사진과 입력한 글을 Gemini에 보내 분석합니다. 이 앱의 서버에는 사진을 저장하지 않습니다.</p>
       {configured === false && <p className="setup-notice">Gemini API 키 입력 전입니다. 화면을 둘러볼 수 있으며, 키 설정 후 실제 분석을 사용할 수 있어요.</p>}
       {error && <p className="error-message" role="alert">{error}</p>}
-      <div className="form-actions"><button className="button button-gold" type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Gemini가 분석하고 있어요…' : '내 분위기에 맞는 향수 추천받기'}</button><button className="button button-quiet" type="button" onClick={reset}>초기화</button></div>
+      <div className="form-actions"><button className="button button-gold" type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Gemini가 분석하고 있어요…' : status === 'error' ? '다시 시도' : '내 분위기에 맞는 향수 추천받기'}</button><button className="button button-quiet" type="button" onClick={reset}>초기화</button></div>
     </form>
     {status === 'loading' && <div className="loading-state" role="status"><span className="loading-orbit" aria-hidden="true" /><h2>당신의 분위기와 어울리는 향을 찾고 있어요</h2><p>사진과 글을 함께 살피고, 등록된 향수에서 후보를 고르고 있습니다.</p></div>}
     {status === 'success' && result && <section className="result-section" ref={resultRef} tabIndex={-1} aria-labelledby="result-title">
@@ -104,6 +108,7 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
         <div className="perfume-grid recommendation-grid">{result.recommendations.map((p) => <PerfumeCard key={p.id} perfume={p} onDetail={onDetail} onCompare={onCompare} compared={comparedIds.includes(p.id)} />)}</div>
       </> : <div className="empty-recommendations"><h2>분위기는 분석했지만, 맞는 향수 후보가 없어요</h2><p>현재 등록된 향수에 어울리는 제품이 없어 추천을 비워 두었어요.</p><a className="button button-outline" href="#season">등록된 향수 둘러보기</a></div>}
       <p className="fine-print">Gemini가 입력을 해석해 추천한 결과입니다. 실제 향을 맡는 경험을 대체하지 않으며, 다른 느낌을 적어 다시 추천받을 수 있어요.</p>
+      <div className="recommend-again"><div><h3>다른 추천도 받아볼까요?</h3><p>현재 사진과 글로 다시 요청해요. 원하는 느낌을 바꾸고 눌러도 좋아요.</p></div><button className="button button-gold" type="button" onClick={() => submit()}>다시 추천받기</button></div>
     </section>}
     {status !== 'loading' && !result && <div className="recommend-benefits"><p>사진만, 글만, 또는 함께</p><p>여러 제품의 향과 이유를 한눈에</p><p>입력을 조금 바꿔 다시 추천</p></div>}
   </main>;

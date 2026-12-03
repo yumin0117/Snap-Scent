@@ -14,7 +14,6 @@ export default function PerfumeCard({ perfume, onDetail, onCompare, compared }) 
       <h3>{perfume.name}</h3>
       <p className="perfume-note"><strong>주요 향</strong> {perfume.notes}</p>
       <p className="perfume-desc">{perfume.reason || perfume.description}</p>
-      {perfume.reason && <span className="ai-reason-label">Gemini가 설명한 추천 이유</span>}
       <div className="card-actions">
         <button type="button" className="text-button" onClick={() => onDetail(perfume)}>상세보기</button>
         <button type="button" className={`compare-toggle ${compared ? 'selected' : ''}`} aria-pressed={compared} onClick={() => onCompare(perfume)}>{compared ? '비교 선택됨' : '비교에 담기'}</button>
