@@ -36,7 +36,7 @@ describe('공개 추천 서버와 비밀키 보호', () => {
     expect((await worker.fetch(post(big), env)).status).toBe(400);
   });
   it('사진과 글은 Gemini로 보내고 응답에는 비밀키와 업로드 원문을 넣지 않는다', async () => {
-    const ai = { analysis: { summary: '차분한 숲의 분위기입니다.', keywords: ['나무'], selectionNote: '등록된 후보에서 우디향을 골랐습니다.' }, recommendations: [{ perfumeId: 'aesop-tacit', reason: '베티버의 차분한 향이 어울립니다.' }] };
+    const ai = { analysis: { summary: '차분한 숲의 분위기입니다.', keywords: ['나무'], selectionNote: '등록된 후보에서 우디향을 골랐습니다.' }, signals: {photo:['woody'],text:['woody'],family:['woody']}, recommendations: [{ perfumeId: 'aesop-tacit', reason: '베티버의 차분한 향이 어울립니다.' }] };
     const fetch = vi.fn(async () => new Response(JSON.stringify({ id: 'mock', object: 'interaction', status: 'completed', steps: [{ type: 'model_output', content: [{ type: 'text', text: JSON.stringify(ai) }] }] }), { status: 200, headers: { 'content-type': 'application/json' } }));
     vi.stubGlobal('fetch', fetch);
     const png = Uint8Array.from([137,80,78,71,13,10,26,10]);

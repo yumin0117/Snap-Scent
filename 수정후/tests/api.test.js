@@ -6,7 +6,7 @@ import { createApp } from '../server/app.js';
 import { buildGeminiRequest, createGeminiClient, createGeminiRecommender, DEFAULT_MODEL, validateGeminiResult } from '../server/gemini.js';
 import { perfumes } from '../server/catalog.js';
 
-const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'], selectionNote: '등록된 향수에서 입력 분위기에 가까운 후보를 골랐습니다.' }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
+const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'], selectionNote: '등록된 향수에서 입력 분위기에 가까운 후보를 골랐습니다.' }, signals: { photo: ['floral','fruity'], text: ['floral','fruity'], family: ['floral'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
 
 describe('입력부터 Gemini 요청까지', () => {
@@ -14,7 +14,7 @@ describe('입력부터 Gemini 요청까지', () => {
     const fetch = vi.fn(async () => new Response(JSON.stringify({ id: 'offline-interaction', object: 'interaction', status: 'completed', model: DEFAULT_MODEL, steps: [{ type: 'model_output', content: [{ type: 'text', text: JSON.stringify(aiData) }] }] }), { status: 200, headers: { 'content-type': 'application/json' } }));
     vi.stubGlobal('fetch', fetch);
     const recommend = createGeminiRecommender({ client: createGeminiClient('offline-test') });
-    const result = await recommend({ moodText: '숲', image: { buffer: png, mimetype: 'image/png' }, candidates: perfumes });
+    const result = await recommend({ moodText: '숲', image: { buffer: png, mimetype: 'image/png' }, candidates: perfumes.slice(0,8) });
     const [request, options] = fetch.mock.calls[0];
     expect(request.url || String(request)).toContain('/v1beta/interactions');
     const payload = request instanceof Request ? await request.json() : JSON.parse(options.body);
@@ -47,7 +47,7 @@ describe('입력부터 Gemini 요청까지', () => {
     expect(res.body.error.code).toBe(code);
     expect(recommend).not.toHaveBeenCalled();
   });
-  it('사진과 글을 함께 전달하고 향 종류에 맞는 카탈로그만 전달한다', async () => {
+  it('사진·글·향 종류를 함께 전달하고 종류 하나로 다른 후보를 제거하지 않는다', async () => {
     const recommend = vi.fn(async ({ candidates }) => validateGeminiResult({ ...aiData, recommendations: [{ perfumeId: candidates[0].id, reason: '등록된 꽃향이 화사한 분위기와 어울립니다.' }] }, candidates));
     const response = await request(createApp({ recommend })).post('/api/recommend')
       .field('moodText', '  화사한 봄날  ').field('family', 'floral').attach('image', png, { filename: 'mood.png', contentType: 'image/png' });
@@ -56,8 +56,27 @@ describe('입력부터 Gemini 요청까지', () => {
     const input = recommend.mock.calls[0][0];
     expect(input.moodText).toBe('화사한 봄날');
     expect(input.image.buffer.equals(png)).toBe(true);
-    expect(input.candidates.every((p) => p.family.includes('floral'))).toBe(true);
+    expect(input.family).toBe('floral');
+    expect(input.candidates).toHaveLength(perfumes.length);
+    expect(input.candidates.some((p) => p.family.includes('woody'))).toBe(true);
     expect(response.body.source).toBe('gemini');
+  });
+  it('재추천에서는 이전 향수를 제외하고 새 후보만 분석기에 전달한다', async () => {
+    const recommend = vi.fn(async ({ candidates }) => validateGeminiResult({ ...aiData, recommendations: [{ perfumeId: candidates[0].id, reason: '입력을 함께 반영한 새로운 후보입니다.' }] }, candidates));
+    const app = createApp({ recommend });
+    const prior = perfumes.slice(0, 3).map(p => p.id);
+    const response = await request(app).post('/api/recommend').field('moodText', '부드러운 나무 향').field('family', 'floral').field('previousIds', JSON.stringify(prior));
+    expect(response.status).toBe(200);
+    expect(recommend.mock.calls[0][0].candidates.every(p => !prior.includes(p.id))).toBe(true);
+    expect(prior).not.toContain(response.body.recommendations[0].id);
+    expect(response.body.noveltyNote).toContain('제외');
+  });
+  it('비정상적인 재추천 기록은 분석 전에 거절한다', async () => {
+    const recommend = vi.fn();
+    const res = await request(createApp({ recommend })).post('/api/recommend').field('moodText', '우디').field('previousIds', '["valid-id", 1]');
+    expect(res.status).toBe(400);
+    expect(res.body.error.code).toBe('INVALID_HISTORY');
+    expect(recommend).not.toHaveBeenCalled();
   });
   it('사진만으로도 요청할 수 있다', async () => {
     const recommend = vi.fn(async () => validateGeminiResult(aiData, perfumes));
@@ -78,9 +97,10 @@ describe('입력부터 Gemini 요청까지', () => {
     expect(typeof new GoogleGenAI({ apiKey: 'offline-test' }).interactions.create).toBe('function');
     const create = vi.fn(async () => ({ status: 'completed', output_text: JSON.stringify(aiData) }));
     const recommend = createGeminiRecommender({ client: { interactions: { create } } });
-    const result = await recommend({ moodText: '포근한 숲', image: { buffer: png, mimetype: 'image/png' }, family: '', candidates: perfumes });
+    const result = await recommend({ moodText: '포근한 숲', image: { buffer: png, mimetype: 'image/png' }, family: '', candidates: perfumes.slice(0,8) });
     const [payload, options] = create.mock.calls[0];
     expect(payload.input[0].text).toContain('포근한 숲');
+    expect(payload.input[0].text).toContain('동등한 재료로');
     expect(payload.input[1]).toEqual({ type: 'image', data: png.toString('base64'), mime_type: 'image/png' });
     expect(payload.store).toBe(false);
     expect(options.signal).toBeInstanceOf(AbortSignal);
@@ -99,13 +119,14 @@ describe('입력부터 Gemini 요청까지', () => {
   });
   it('맞는 향수가 없다는 정상 분석은 임의의 제품으로 채우지 않는다', async () => {
     const analysis = { summary: '달콤한 복숭아의 분위기입니다.', keywords: ['복숭아', '프루티'], selectionNote: '등록된 후보에 요청한 향이 없어 추천할 제품이 없습니다.' };
-    const client = { interactions: { create: async () => ({ status: 'completed', output_text: JSON.stringify({ analysis, recommendations: [] }) }) } };
+    const client = { interactions: { create: async () => ({ status: 'completed', output_text: JSON.stringify({ analysis, recommendations: [], signals: aiData.signals }) }) } };
     const app = createApp({ recommend: createGeminiRecommender({ client }) });
     const response = await request(app).post('/api/recommend').field('moodText', '복숭아향만');
     expect(response.status).toBe(200);
     expect(response.body.analysis.selectionNote).toBe(analysis.selectionNote);
     expect(response.body.recommendations).toEqual([]);
-    expect(response.body.candidateCount).toBe(perfumes.length);
+    expect(response.body.catalogSize).toBe(perfumes.length);
+    expect(response.body.candidateCount).toBeLessThanOrEqual(60);
   });
   it('선택 안내가 없는 응답은 적합성 설명 없이 표시하지 않는다', () => {
     const data = structuredClone(aiData);

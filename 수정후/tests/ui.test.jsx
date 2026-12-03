@@ -48,7 +48,7 @@ describe('추천 입력과 결과', () => {
     await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'), '포근한 숲');
     await user.selectOptions(screen.getByLabelText(/원하는 향의 종류/), 'woody');
     await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
-    expect(screen.getByRole('button', { name: /Gemini가 분석/ })).toBeDisabled();
+    expect(screen.getByRole('button', { name: '어울리는 향을 찾고 있어요…' })).toBeDisabled();
     expect(screen.getByRole('status', { name: '추천 요청 상태' })).toHaveTextContent('요청 중');
     expect(screen.queryByText(result.analysis.summary)).not.toBeInTheDocument();
     const body = fetch.mock.calls.find(([url]) => url === '/api/recommend')[1].body;
@@ -65,12 +65,12 @@ describe('추천 입력과 결과', () => {
     expect(props.onCompare).toHaveBeenCalledWith(result.recommendations[0]);
   });
   it('서버 오류가 나도 입력한 글을 보존하고 가짜 추천은 표시하지 않는다', async () => {
-    mockFetch(async () => json({ error: { message: 'Gemini API 키를 설정한 뒤 다시 시도해 주세요.' } }, false));
+    mockFetch(async () => json({ error: { message: '추천 서비스 연결 준비 중입니다.' } }, false));
     const user = userEvent.setup();
     render(<RecommendPage {...props} />);
     await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'), '시원한 바다');
     await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
-    expect(await screen.findByRole('alert')).toHaveTextContent('API 키');
+    expect(await screen.findByRole('alert')).toHaveTextContent('추천 서비스');
     expect(screen.getByLabelText('어떤 향을 찾고 있나요?')).toHaveValue('시원한 바다');
     expect(screen.queryByRole('article')).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: '다시 시도', exact: true })).toBeEnabled();
@@ -99,6 +99,8 @@ describe('추천 입력과 결과', () => {
     expect(screen.queryByText(result.analysis.summary)).not.toBeInTheDocument();
     const requests = fetch.mock.calls.filter(([url]) => url === '/api/recommend');
     expect(requests).toHaveLength(3);
+    expect(requests[0][1].body.has('previousIds')).toBe(false);
+    expect(JSON.parse(requests[2][1].body.get('previousIds'))).toEqual(result.recommendations.map(p => p.id));
     for (const [, options] of requests) {
       expect(options.body.get('image')).toBe(image);
       expect(options.body.get('moodText')).toBe('편안한 숲');

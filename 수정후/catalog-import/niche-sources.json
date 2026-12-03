@@ -1,0 +1,340 @@
+{
+  "verifiedAt": "2026-12-03",
+  "counts": {
+    "Aesop": 11,
+    "BDK Parfums": 10,
+    "Byredo": 37,
+    "Diptyque": 20,
+    "Le Labo": 20
+  },
+  "total": 98,
+  "sources": [
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 18
+    },
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume?page=2",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 18
+    },
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume?page=3",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 18
+    },
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume?page=4",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 18
+    },
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume?page=5",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 18
+    },
+    {
+      "brand": "Byredo",
+      "url": "https://www.byredo.com/us_en/c/perfume?page=6",
+      "method": "Official rendered Next.js public catalog records; top_note/heart_note/base_note, imageUrl, product type",
+      "records": 8
+    },
+    {
+      "brand": "Le Labo",
+      "url": "https://www.lelabofragrances.com/sitemap_en1.xml",
+      "method": "Official sitemap discovers PDPs; accept only JSON-LD ProductGroup with Eau de Parfum; body/home/sample/travel variants excluded",
+      "candidates": 210
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/entirely-aurner-eau-de-parfum/FR38.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/silently--hwyl-eau-de-parfum/FR43.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/eternal-karst-eau-de-parfum/FR45.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/evoking-eidesis-eau-de-parfum/FR37.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/tacit-truths-eau-de-parfum/FR41.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/marrakech-intense-eau-de-parfum/FR39.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/fresh/unforeseen-aer-eau-de-parfum/FR44.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/above-us--steorra-eau-de-parfum/FR34.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/rozu-arises-eau-de-parfum/FR40.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/seeking-virere-eau-de-parfum/FR42.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Aesop",
+      "url": "https://www.aesop.com/fragrance/journey-to-ouranon-eau-de-parfum/FR36.html",
+      "method": "2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/do-son-eau-de-parfum-dosonp75cv1",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/fleur-de-peau-eau-de-parfum-fleurp75cv1",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-eau-rose-75ml-rosep75c",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-philosykos-2",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-tam-dao-2",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/orpheon-eau-de-parfum-orphp75c",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-rihla-eau-de-parfum-meastp75c",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-des-sens-eau-de-toilette-sens100v2",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-toilette-eau-rose-102",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-toilette-philosykos-100ml-1",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/leau-papier-eau-de-toilette-papier100",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-eu/collections/eaux-de-parfum",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/lazulio-eau-de-parfum-prem06100",
+      "method": "2026-12-03 official collection refill list / linked product snapshot; note/image unavailable",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-toilette-do-son-doson100v2",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-toilette-do-son-doson100v2",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-toilette-ombre-dans-eau-ombre100v3",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-toilette-ombre-dans-eau-ombre100v3",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-toilette-tam-dao-tamdao100v2",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-toilette-tam-dao-tamdao100v2",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-parfum-lilyphea-lilyphea100",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-lilyphea-lilyphea100",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-parfum-corail-oscuro-corail100",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-corail-oscuro-corail100",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-parfum-lunamaris-lunamar100",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-lunamaris-lunamar100",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-parfum-rose-roche-roseroc100",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-rose-roche-roseroc100",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "Diptyque",
+      "url": "https://diptyqueparis.com/en-be/products/eau-de-parfum-bois-corse-boiscor100",
+      "detailUrl": "https://diptyqueparis.com/en-be/products/eau-de-parfum-bois-corse-boiscor100",
+      "method": "2026-12-03 official PDP and image-link verified snapshot",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/gris-charnel",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/pas-ce-soir",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/rouge-smoking",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/bouquet-de-hongrie",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/312-saint-honore",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/nuit-de-sable",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/silver-ceremony",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/velvet-tonka",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/tubereuse-imperiale",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "brand": "BDK Parfums",
+      "url": "https://bdkparfums.com/en/products/creme-de-cuir",
+      "method": "Official PDP JSON-LD ProductGroup name/type/image and Top/Heart/Base notes specification table",
+      "verifiedAt": "2026-12-03"
+    }
+  ],
+  "failures": [
+    {
+      "brand": "Diptyque",
+      "error": "HTTP 429: https://diptyqueparis.com/en-eu/collections/eaux-de-parfum"
+    }
+  ],
+  "exclusions": [
+    "candles",
+    "home fragrance",
+    "body/hair products",
+    "discovery sets",
+    "gift sets",
+    "samples",
+    "travel sets",
+    "refills",
+    "size-only duplicates",
+    "packaging-only holiday variants"
+  ],
+  "notesPolicy": "Only explicit official scent notes/description terms; blank if unavailable. Le Labo notes are terms mentioned in its official fragrance description after removing the product name. No inferred product names."
+}

@@ -1,7 +1,8 @@
 import { AppError, createGeminiRecommender, DEFAULT_MODEL, isKeyConfigured } from '../server/gemini.js';
-import perfumes from '../src/data/perfumes.json';
+import perfumes from '../src/data/perfumeCatalog.json';
+import { familyCodes as families } from '../src/data/fragranceFamilies.js';
+import { parsePreviousIds, selectCandidates } from '../server/candidatePool.js';
 
-const families = ['floral', 'fruity', 'citrus', 'fresh', 'musk', 'clean', 'woody', 'smoky', 'amber'];
 const MAX_IMAGE = 5 * 1024 * 1024;
 const MAX_REQUEST = MAX_IMAGE + 64 * 1024;
 const requests = new Map();
@@ -74,7 +75,7 @@ export default {
       let form;
       try { form = await new Response(raw, { headers: { 'Content-Type': request.headers.get('Content-Type') } }).formData(); }
       catch { throw new AppError(400, 'INVALID_INPUT', '입력 형식을 확인해 주세요.'); }
-      if ([...form.keys()].some(k => !['image','moodText','family'].includes(k)) || ['image','moodText','family'].some(k => form.getAll(k).length > 1)) throw new AppError(400, 'INVALID_INPUT', '사진은 한 장만, 올바른 입력 항목으로 보내 주세요.');
+      if ([...form.keys()].some(k => !['image','moodText','family','previousIds'].includes(k)) || ['image','moodText','family','previousIds'].some(k => form.getAll(k).length > 1)) throw new AppError(400, 'INVALID_INPUT', '사진은 한 장만, 올바른 입력 항목으로 보내 주세요.');
       const mood = form.get('moodText') || ''; const family = form.get('family') || '';
       if (typeof mood !== 'string' || typeof family !== 'string') throw new AppError(400, 'INVALID_INPUT', '입력 형식을 확인해 주세요.');
       const moodText = mood.trim();
@@ -89,11 +90,14 @@ export default {
         image = { base64: toBase64(bytes), mimetype: file.type };
       }
       if (inFlight >= 3) throw new AppError(429, 'SERVER_BUSY', '다른 추천을 처리 중이에요. 잠시 후 다시 시도해 주세요.');
-      const candidates = family ? perfumes.filter(p => p.family.includes(family)) : perfumes;
+      let previousIds;
+      try { previousIds = parsePreviousIds(form.get('previousIds') || ''); }
+      catch { throw new AppError(400, 'INVALID_HISTORY', '이전 추천 정보 형식을 확인해 주세요.'); }
+      const { candidates, noveltyNote } = selectCandidates(perfumes, previousIds);
       inFlight++;
       try {
         const recommend = createGeminiRecommender({ apiKey: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || DEFAULT_MODEL });
-        return response(await recommend({ moodText, image, family, candidates }), 200, corsOrigin);
+        return response({ ...await recommend({ moodText, image, family, candidates }), noveltyNote }, 200, corsOrigin);
       } finally { inFlight--; }
     } catch (error) {
       return response({ error: { code: error instanceof AppError ? error.code : 'SERVER_ERROR', message: error instanceof AppError ? error.message : '요청을 처리하지 못했어요. 잠시 후 다시 시도해 주세요.' } }, error instanceof AppError ? error.status : 500, corsOrigin);

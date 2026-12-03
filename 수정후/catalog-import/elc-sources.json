@@ -1,0 +1,1722 @@
+{
+  "verifiedAt": "2026-12-03",
+  "method": "Official public sitemaps and product JSON-LD; size variants deduplicated by brand and normalized fragrance+concentration name. Notes only from explicit official note fields; descriptions briefly paraphrased.",
+  "counts": {
+    "Jo Malone London": 53,
+    "Tom Ford": 57
+  },
+  "missing": [
+    "https://www.jomalone.com/product/25946/110768/colognes/vetiver-golden-vanilla-cologne-intense",
+    "https://www.jomalone.com/product/25946/127298/colognes/hinoki-cedarwood-cologne-intense",
+    "https://www.jomalone.com/product/25946/142658/colognes/brit-trio-cologne-set",
+    "https://www.jomalone.com/product/25946/143563/colognes/trio-cologne-discovery-set",
+    "https://www.jomalone.com/product/25946/79589/colognes/fig-lotus-flower-cologne",
+    "https://www.jomalone.com/product/25946/9907/colognes/white-jasmine-mint-cologne",
+    "https://www.jomalone.com/product/25946/9947/colognes/amber-lavender-cologne",
+    "https://www.jomalone.co.uk/product/25946/118078/colognes/cologne-intense-discovery-collection",
+    "https://www.jomalone.co.uk/product/25946/135866/colognes/english-pear-sweet-pea-scent-layering-collection"
+  ],
+  "sources": [
+    {
+      "url": "https://www.tomfordbeauty.com/sitemap.xml",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/sitemap_products_1.xml?from=9090492268757&to=14950377029827",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/sitemap.xml",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/colognes/view-all-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/colognes/100ml-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/online-archive-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/colognes/view-all-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/view-all-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/online-archive-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/view-all-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/azure-lime-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/cherry-smoke-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/noir-de-noir-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/rose-exposed-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/oud-wood-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/grey-vetiver-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/ombre-leather-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/neroli-portofino-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/grey-vetiver-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/rose-damalfi-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/soleil-de-feu-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/costa-azzurra-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/black-lacquer-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/black-orchid-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/black-orchid-eau-de-toilette",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/fougere-dargent-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/bois-marocain-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/velvet-orchid-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/santal-blush-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/amber-intrigue-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/eau-de-soleil-blanc-eau-de-toilette",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/myrrhe-mystere-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/black-orchid-reserve-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/noir-extreme-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/white-suede-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/costa-azzurra-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/mandarino-di-amalfi-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/eau-dombre-leather-eau-de-toilette",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/soleil-blanc-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/eau-de-grey-vetiver-eau-de-toilette",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/jasmin-rouge-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/tobacco-vanille-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/products/tobacco-chocolat-eau-de-parfum",
+      "status": 429,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25778/10066/new-products/red-roses-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10041/colognes/grapefruit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110444/colognes/cypress-grapevine-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110445/colognes/jasmine-sambac-marigold-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110449/colognes/oud-bergamot-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110452/colognes/velvet-rose-oud-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110453/colognes/dark-amber-ginger-lily-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110451/colognes/tuberose-angelica-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110775/colognes/scarlet-poppy-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/112145/colognes/sakura-cherry-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110768/colognes/vetiver-golden-vanilla-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127298/colognes/hinoki-cedarwood-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/126160/colognes/orange-marmalade-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127300/colognes/bronze-wood-leather-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/130772/colognes/taif-rose-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/132420/colognes/beach-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/137965/colognes/raspberry-ripple-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/138087/colognes/amber-labdanum-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139644/colognes/velvety-butternut-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139645/colognes/scarlet-beetroot-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139637/colognes/carrot-blossom-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/142658/colognes/brit-trio-cologne-set",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/143563/colognes/trio-cologne-discovery-set",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/15968/colognes/earl-grey-cucumber-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/145614/colognes/sea-salt-bergamot-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/23540/colognes/blackberry-bay-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/43297/colognes/basil-neroli-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/51345/colognes/english-oak-hazelnut-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/56494/colognes/jasmine-sambac-marigold-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/58474/colognes/rose-white-musk-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/62823/colognes/bronze-wood-leather-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63484/colognes/violet-amber-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71852/colognes/waterlily-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71841/colognes/gardenia-oud-absolu-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/79589/colognes/fig-lotus-flower-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/85777/colognes/red-hibiscus-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9737/colognes/nutmeg-ginger-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9900/colognes/pomegranate-noir-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9907/colognes/white-jasmine-mint-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9945/colognes/154-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9947/colognes/amber-lavender-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9938/colognes/vanilla-anise-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/107854/colognes/orange-bitters-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146652/colognes/vanilla-scotch-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146659/colognes/tangerine-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/139645/colognes/scarlet-beetroot-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/71841/colognes/gardenia-oud-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/139644/colognes/velvety-butternut-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/58474/colognes/rose-white-musk-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/63484/colognes/violet-amber-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/118078/colognes/cologne-intense-discovery-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/135866/colognes/english-pear-sweet-pea-scent-layering-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/139637/colognes/carrot-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/146659/colognes/tangerine-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/sitemap.xml",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/colognes/view-all-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/colognes/100ml-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/online-archive-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/colognes/view-all-colognes",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/view-all-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/online-archive-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/view-all-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tomfordbeauty.com/sitemap_products_1.xml?from=9090492268757&to=14950377029827",
+      "status": 200,
+      "accessedAt": "2026-12-03",
+      "evidence": "Product names and image URLs from official sitemap; unknown notes left empty."
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110445/colognes/jasmine-sambac-marigold-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110768/colognes/vetiver-golden-vanilla-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127298/colognes/hinoki-cedarwood-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127300/colognes/bronze-wood-leather-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139637/colognes/carrot-blossom-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139645/colognes/scarlet-beetroot-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139644/colognes/velvety-butternut-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/142658/colognes/brit-trio-cologne-set",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/143563/colognes/trio-cologne-discovery-set",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/58474/colognes/rose-white-musk-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63484/colognes/violet-amber-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/79589/colognes/fig-lotus-flower-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146659/colognes/tangerine-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9907/colognes/white-jasmine-mint-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9947/colognes/amber-lavender-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/118078/colognes/cologne-intense-discovery-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.co.uk/product/25946/135866/colognes/english-pear-sweet-pea-scent-layering-collection",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/138087/colognes/amber-labdanum-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9945/colognes/154-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/132420/colognes/beach-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/23540/colognes/blackberry-bay-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/43297/colognes/basil-neroli-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139637/colognes/carrot-blossom-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110444/colognes/cypress-grapevine-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127300/colognes/bronze-wood-leather-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110453/colognes/dark-amber-ginger-lily-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/15968/colognes/earl-grey-cucumber-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/51345/colognes/english-oak-hazelnut-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71841/colognes/gardenia-oud-absolu-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10041/colognes/grapefruit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110445/colognes/jasmine-sambac-marigold-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9737/colognes/nutmeg-ginger-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/107854/colognes/orange-bitters-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/126160/colognes/orange-marmalade-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110449/colognes/oud-bergamot-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9900/colognes/pomegranate-noir-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/137965/colognes/raspberry-ripple-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/85777/colognes/red-hibiscus-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25778/10066/new-products/red-roses-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/58474/colognes/rose-white-musk-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/112145/colognes/sakura-cherry-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110775/colognes/scarlet-poppy-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139645/colognes/scarlet-beetroot-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/145614/colognes/sea-salt-bergamot-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/130772/colognes/taif-rose-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110451/colognes/tuberose-angelica-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146659/colognes/tangerine-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9938/colognes/vanilla-anise-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146652/colognes/vanilla-scotch-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110452/colognes/velvet-rose-oud-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139644/colognes/velvety-butternut-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63484/colognes/violet-amber-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71852/colognes/waterlily-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/138087/colognes/amber-labdanum-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9945/colognes/154-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/43297/colognes/basil-neroli-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/23540/colognes/blackberry-bay-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/132420/colognes/beach-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127300/colognes/bronze-wood-leather-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139637/colognes/carrot-blossom-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110444/colognes/cypress-grapevine-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/15968/colognes/earl-grey-cucumber-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110453/colognes/dark-amber-ginger-lily-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/51345/colognes/english-oak-hazelnut-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71841/colognes/gardenia-oud-absolu-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10041/colognes/grapefruit-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110445/colognes/jasmine-sambac-marigold-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9737/colognes/nutmeg-ginger-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/107854/colognes/orange-bitters-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/126160/colognes/orange-marmalade-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110449/colognes/oud-bergamot-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9900/colognes/pomegranate-noir-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/137965/colognes/raspberry-ripple-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/85777/colognes/red-hibiscus-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25778/10066/new-products/red-roses-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/58474/colognes/rose-white-musk-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/112145/colognes/sakura-cherry-blossom-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110775/colognes/scarlet-poppy-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/145614/colognes/sea-salt-bergamot-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139645/colognes/scarlet-beetroot-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146659/colognes/tangerine-honey-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/130772/colognes/taif-rose-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/9938/colognes/vanilla-anise-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/146652/colognes/vanilla-scotch-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110451/colognes/tuberose-angelica-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/139644/colognes/velvety-butternut-cologne/brit-veggies",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/110452/colognes/velvet-rose-oud-cologne-intense",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/71852/colognes/waterlily-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/63484/colognes/violet-amber-absolu",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+      "status": 200,
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "noteEvidence": [
+    {
+      "id": "jo-malone-london-amber-labdanum-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/138087/colognes/amber-labdanum-cologne-intense",
+      "notes": "labdanum, vanilla, oak",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-154-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/9945/colognes/154-cologne",
+      "notes": "mandarin, grapefruit, lavender, basil, nutmeg, vetiver",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-basil-neroli-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/43297/colognes/basil-neroli-cologne",
+      "notes": "neroli, basil",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-blackberry-bay-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/23540/colognes/blackberry-bay-cologne",
+      "notes": "blackberry",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-beach-blossom-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/132420/colognes/beach-blossom-cologne",
+      "notes": "coconut, lime, mint, tonka",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-blue-agava-cacao-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/63480/colognes/blue-agava-cacao-cologne",
+      "notes": "lime, grapefruit, blue agava, sea salt, cacao, vetiver, cinnamon",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-carrot-blossom-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/139637/colognes/carrot-blossom-cologne/brit-veggies",
+      "notes": "carrot, orange, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-cypress-grapevine-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110444/colognes/cypress-grapevine-cologne-intense",
+      "notes": "cypress, grapevine, amber, cedarwood, vetiver",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-earl-grey-cucumber-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/15968/colognes/earl-grey-cucumber-cologne",
+      "notes": "bergamot, earl grey, cucumber, vanilla, musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-dark-amber-ginger-lily-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110453/colognes/dark-amber-ginger-lily-cologne-intense",
+      "notes": "black cardamom, lily, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-english-oak-hazelnut-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/51345/colognes/english-oak-hazelnut-cologne",
+      "notes": "oak, hazelnut, vetiver",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-english-pear-freesia-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "notes": "pear, freesia, rose, patchouli",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-gardenia-oud-absolu",
+      "sourceUrl": "https://www.jomalone.com/product/25946/71841/colognes/gardenia-oud-absolu-cologne",
+      "notes": "gardenia, oud, amber, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-english-pear-sweet-pea-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+      "notes": "pear, sweet pea, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-ginger-biscuit-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/118167/colognes/ginger-biscuit-cologne",
+      "notes": "ginger, nutmeg, cinnamon, hazelnut, tonka, vanilla",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-grapefruit-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/10041/colognes/grapefruit-cologne",
+      "notes": "grapefruit, rosemary",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-hinoki-cedarwood-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+      "notes": "hinoki, cedarwood",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-honeysuckle-davana-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+      "notes": "honeysuckle, rose, davana",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-lime-basil-mandarin-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne",
+      "notes": "basil, lime",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-jasmine-sambac-marigold-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110445/colognes/jasmine-sambac-marigold-cologne-intense",
+      "notes": "jasmine sambac, marigold, vanilla, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-mimosa-cardamom-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+      "notes": "mimosa, cardamom, tonka, sandalwood",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-myrrh-tonka-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+      "notes": "myrrh, vanilla, tonka",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-moonlit-camomile-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/90097/colognes/moonlit-camomile-cologne",
+      "notes": "camomile, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-nectarine-blossom-honey-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+      "notes": "peach",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-nutmeg-ginger-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/9737/colognes/nutmeg-ginger-cologne",
+      "notes": "sandalwood, cedarwood, nutmeg, ginger",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-orange-bitters-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/107854/colognes/orange-bitters-cologne",
+      "notes": "orange, mandarin, bitter orange, sandalwood, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-orange-blossom-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+      "notes": "orange blossom, clementine",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-orange-marmalade-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/126160/colognes/orange-marmalade-cologne",
+      "notes": "orange",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-oud-bergamot-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110449/colognes/oud-bergamot-cologne-intense",
+      "notes": "oud, musk, bergamot",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-peony-blush-suede-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+      "notes": "peony, red apple, jasmine, rose, suede",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-pomegranate-noir-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/9900/colognes/pomegranate-noir-cologne",
+      "notes": "pomegranate, patchouli, pink pepper, lily",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-poppy-barley-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+      "notes": "rose, violet, barley",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-raspberry-ripple-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/137965/colognes/raspberry-ripple-cologne",
+      "notes": "raspberry, redcurrant, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-red-hibiscus-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/85777/colognes/red-hibiscus-cologne-intense",
+      "notes": "hibiscus, jasmine sambac, vanilla",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-red-roses-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25778/10066/new-products/red-roses-cologne",
+      "notes": "rose, violet, lemon",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-rose-white-musk-absolu",
+      "sourceUrl": "https://www.jomalone.com/product/25946/58474/colognes/rose-white-musk-absolu",
+      "notes": "rose, oud, amber, white musk",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-sakura-cherry-blossom-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/112145/colognes/sakura-cherry-blossom-cologne",
+      "notes": "cherry blossom, rose, bergamot",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-scarlet-poppy-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110775/colognes/scarlet-poppy-cologne-intense",
+      "notes": "poppy, iris, tonka",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-sea-salt-bergamot-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/145614/colognes/sea-salt-bergamot-cologne",
+      "notes": "bergamot",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-scarlet-beetroot-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/139645/colognes/scarlet-beetroot-cologne/brit-veggies",
+      "notes": "beetroot, patchouli",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-silver-birch-lavender-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+      "notes": "silver birch, lavender, grapefruit, oak",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-tangerine-honey-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/146659/colognes/tangerine-honey-cologne",
+      "notes": "tangerine, honey, clove",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-taif-rose-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/130772/colognes/taif-rose-cologne-intense",
+      "notes": "rose, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-vanilla-anise-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/9938/colognes/vanilla-anise-cologne",
+      "notes": "vanilla, anise",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-vanilla-scotch-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/146652/colognes/vanilla-scotch-cologne",
+      "notes": "vanilla, tonka, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-tuberose-angelica-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110451/colognes/tuberose-angelica-cologne-intense",
+      "notes": "tuberose, angelica, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-velvety-butternut-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/139644/colognes/velvety-butternut-cologne/brit-veggies",
+      "notes": "butternut, tonka, patchouli",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-velvet-rose-oud-cologne-intense",
+      "sourceUrl": "https://www.jomalone.com/product/25946/110452/colognes/velvet-rose-oud-cologne-intense",
+      "notes": "rose, oud, clove",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-waterlily-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/71852/colognes/waterlily-cologne",
+      "notes": "waterlily, jasmine sambac, neroli",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-violet-amber-absolu",
+      "sourceUrl": "https://www.jomalone.com/product/25946/63484/colognes/violet-amber-absolu",
+      "notes": "violet, oud, white musk, amber",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-wood-sage-sea-salt-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "notes": "sea salt",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    },
+    {
+      "id": "jo-malone-london-wild-bluebell-cologne",
+      "sourceUrl": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+      "notes": "bluebell, lily of the valley, eglantine, persimmon",
+      "method": "Ingredient names explicitly present in the official Product Details paragraph; no inferred pyramid ordering."
+    }
+  ],
+  "noteCounts": {
+    "total": 92,
+    "Tom Ford": 40,
+    "Jo Malone London": 52
+  },
+  "limitations": "Tom Ford returned HTTP429 after 39 detailed product pages; cached official Oud Wood PDP adds one detailed note list. Seventeen additional TF records use exact official sitemap titles and image URLs with notes left empty. Bronze Wood & Leather official JM detail has no usable notes. No kits, size-only or packaging-only variants are counted."
+}

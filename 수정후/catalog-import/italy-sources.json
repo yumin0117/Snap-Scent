@@ -1,0 +1,1054 @@
+{
+  "verifiedAt": "2026-12-03",
+  "method": "Official sitemaps, JSON-LD and public first-party commerce API. Size variants and packaging variants deduplicated by fragrance name/concentration. Prefer note-rich standard bottles over smaller sizes.",
+  "discovery": [
+    "https://www.acquadiparma.com/en/int/sitemap_0-product.xml",
+    "https://www.maisonmargiela-fragrances.eu/sitemap_0.xml",
+    "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/",
+    "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/replica-memories-eau-de-toilette/",
+    "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/replica-fantasies-eau-de-parfum/",
+    "https://www.maisonmargiela-fragrances.eu/en_GB/scentsorium-parfum/",
+    "https://api.penhaligons.com/puigcommercewebservices/v2/basesites/penhaligonsUkSpSite/sitemap/product.xml"
+  ],
+  "counts": {
+    "Acqua di Parma": 42,
+    "Maison Margiela": 37,
+    "Penhaligon's": 47
+  },
+  "errors": [
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065194614?fields=FULL",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065194616?fields=FULL",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065195047?fields=FULL",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065188640?fields=FULL",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065190236?fields=FULL",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065218207?fields=FULL",
+      "error": "HTTP 400"
+    }
+  ],
+  "records": [
+    {
+      "id": "acqua-di-parma-arancia-di-capri-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/arancia-di-capri/ARANCIAEDTSPRAY.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Arancia di Capri",
+      "rawDescription": "Discover the energetic and bright Arancia di Capri, a fragrance encapsulating the scents of mandarin, lemon essential oils and oranges. Arancia di Capri is an eau de toilette characterized by bright and radiant top notes of orange, mandarin, and lemon. At its heart, petit grain notes merge with intense cardamom aroma while the base of this fragrance is rounded off with a light touch of caramel and sensual notes of musk. Arancia di Capri comes in the iconic Acqua di Parma bottle with Art déco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue in a play of reflections that evokes the transparency of the sea. Olfactive Family: Citrus Musk Top Notes: Italian Sweet Orange, Italian Mandarin, Italian Lemon Heart Notes: Petit Grain, Cardamom Base Notes: Caramel, Musk",
+      "notesEvidence": "Italian Sweet Orange, Italian Mandarin, Italian Lemon; Petit Grain, Cardamom; Caramel, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-arancia-di-capri-la-riserva-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/arancia-di-capri-la-riserva/ARANCIADICAPRILARISERVAEDP.html",
+      "rawName": "EAU DE PARFUM Blu Mediterraneo Arancia di Capri La Riserva",
+      "rawDescription": "An intense and multi-nuanced fragrance from a two-month maceration process, evoking the succulent sensation of a freshly hand-peeled ripe orange on a breezy morning with hints of wild rosemary. An olfactory homage to the unspoiled beauty of Capri's natural landscape, Arancia di Capri La Riserva is crafted from a two-month maceration process, infusing it with depth and texture that results in a full, intense, and silky essence. The light is scintillating, golden, and radiant, where each note harmonizes in a beautiful balance, thanks to the prolonged development. Zesty Italian blood orange, mandarin, and petitgrain bigarade essences greet with freshness while the heart unfolds with the aromatic blend of rosemary and Italian basil essences, enhanced by a salty mineral accord. Finally, the base notes of cedarwood and ambrettolide, paired with a soft and embracing suede accord, leave a warm and lasting impression, bringing depth to the fragrance. Arancia di Capri La Riserva features a cap and bottle in a new, more intense shade of blue, embodying the long-lasting sillage of the fragrance. The fragrance comes in an enlarged hatbox, complemented by a refreshed label with updated finishings. Olfactive family: Citrus Aromatic Top notes: Italian Blood Orange Essence, Mandarin Essence, Petitgrain Bigarade Essence Heart notes: Rosemary Essence, Italian Basil Essence, Salty Mineral Accord Bottom notes: Cedarwood Essence, Ambrettolide, Suede Accord",
+      "notesEvidence": "Italian Blood Orange Essence, Mandarin Essence, Petitgrain Bigarade Essence; Rosemary Essence, Italian Basil Essence, Salty Mineral Accord; Cedarwood Essence, Ambrettolide, Suede Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-bergamotto-di-calabria-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/bergamotto-di-calabria/BERGAMOTTOEDTSPRAY.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Bergamotto di Calabria",
+      "rawDescription": "Blu Mediterraneo Bergamotto di Calabria, an enchanting eau de toilette that celebrates the majestic Calabria and its golden Bergamot fruit. Bergamotto di Calabria is characterised by effervescent top notes of bergamot fruits. At the heart of this eau de toilette, accords of red ginger and cedar wood bring a calming note while the base is rounded off with a unique combination of vetiver, benzoin, and musk. Bergamotto di Calabria comes in the iconic Acqua di Parma bottle with Art Deco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue in a play of reflections that evokes the transparency of the sea. Olfactive Family: Citrus Woody Top Notes: Calabrian Bergamot PDO, Citron Heart Notes: Cedarwood, Red Ginger Base Notes: Vetiver, Benzoin, Musk",
+      "notesEvidence": "Calabrian Bergamot PDO, Citron; Cedarwood, Red Ginger; Vetiver, Benzoin, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-bergamotto-la-spugnatura-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/bergamotto-la-spugnatura%C2%A0/BERGAMOTTOLASPUGNATURAEDP.html",
+      "rawName": "Eau De Parfum  BLU MEDITERRANEO BERGAMOTTO LA SPUGNATURA ",
+      "rawDescription": "A precious limited-edition Eau de Parfum crafted from the ancient La Spugnatura technique, featuring a soft rounded bottle cap with a hand-finished organic effect. Designed by Laura Gonzalez, it is inspired by La Caletta — an ode to independence, the freedom of choosing one’s own rhythm, and finding elegance in restraint and gestures that are unmistakably authentic. Part of the La Caletta summer collection by designer Laura Gonzalez, this limited-edition celebrates the art of independent chic and effortless elegance. The bottle features a soft rounded bottle cap with a hand-finished organic effect, while the designer’s hot-stamped signature on the label adds a refined finish. At its heart lies La Spugnatura, a centuries-old extraction technique that continues to live on through the skilled hands of a select few artisans. The bergamot essence is manually extracted from the citrus peel using a sponge and skillful gestures that have been passed down through generations, preserving its full vibrance and natural strength—an essence so rich and nuanced that it can stand on its own. Bright notes of citruses open with vibrant luminosity, enriched by green and floral accents, before ending with soft woods, adding depth to the fragrance. The composition balances juicy, sunlit facets with the fruit’s more bitter, aromatic edge, revealing the full character of this precious bergamot fragrance. Fragrance Family: Citrus Head Notes: Bergamotto \"Spugnato\" DOP, Mandarin, Bitter Orange, Grapefruit Heart Notes: Geranium, Galbanum Base Notes: Cedrwood, Vetiver",
+      "notesEvidence": "Bergamotto Spugnato DOP, Mandarin, Bitter Orange, Grapefruit; Geranium, Galbanum; Cedrwood, Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-al-bacio-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno-al-bacio/BUONGIORNOALBACIOEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO Buongiorno Al Bacio",
+      "rawDescription": "A radiant dewy fragrance that evokes the gentle intimacy of a morning kiss—an affectionate spark that awakens the senses and welcomes a new day. Buongiorno Al Bacio captures the sweetness of a morning kiss — tender, innocent, and filled with the intimacy of awakening. The sparkling burst of Calabrian bergamot recalls the playful sound of a kiss, bright and joyful. At its heart, Orange Flower Water Absolute unveils a new interpretation of orange blossom, created through a meticulous four-step extraction and upcycling process. Radiant and dewy, it balances luminous lightness with long-lasting depth. Finally, soft musks wrap the skin in purity and comfort, a scent that feels pure and modern. The fragrance is presented in a bottle whose ridged glass form revisits and elevates a design drawn from Acqua di Parma’s archives. Its sculptural texture catches the light with a modern elegance, while the Citrine Yellow coloured glass cap adds a luminous contemporary accent and modern. Olfactive family: Woody Musky Top notes: Calabrian Bergamot, Rosemary, Petitgrain Heart notes: Orange Flower Water Absolute, Neroli, Angelica Base notes: Musk, White wood Accord, Co-distillation Virginia Cedarwood & Olibanum extract",
+      "notesEvidence": "Calabrian Bergamot, Rosemary, Petitgrain; Orange Flower Water Absolute, Neroli, Angelica; Musk, White wood Accord, Co-distillation Virginia Cedarwood & Olibanum extract",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-amore-mio-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno-amore-mio/BUONGIORNOAMOREMIOEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO Buongiorno Amore mio",
+      "rawDescription": "A pure and bright fragrance that radiates the gentle clarity of early light, echoing the cheerful feeling of a fresh new day. Buongiorno Amore Mio evokes the beginning of a brand-new day, when the air is filled with the radiant freshness of Calabrian bergamot and the crisp accord of freshly pressed Italian cotton. At its heart, the velvety touch of iris brings a refined softness, unfolding into the comforting embrace of musk. Airy yet enveloping, it captures the quiet beauty of a perfect new day, where lightness and texture intertwine. The fragrance is presented in a bottle whose ridged glass form revisits and elevates a design drawn from Acqua di Parma’s archives. Its sculptural texture catches the light with a modern elegance, while the yellow-coloured glass cap adds a luminous contemporary accent. Olfactive family: Floral Musky Top notes: Calabrian Bergamot, Aldehydes Heart notes: Fresh Cotton Accord, Orris Pallida Butter, Hedione Base notes: Musk, Ambrette Butter, Ambroxe",
+      "notesEvidence": "Calabrian Bergamot, Aldehydes; Fresh Cotton Accord, Orris Pallida Butter, Hedione; Musk, Ambrette Butter, Ambroxe",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-buonanotte-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno-buonanotte/BUONGIORNOBUONANOTTEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO Buongiorno Buonanotte",
+      "rawDescription": "A delicate and enveloping fragrance that marks the end of a night filled with shared laughter and spontaneous joy when buongiorno and buonanotte blur into a single moment. A fragrance conceived as a skin scent, Buongiorno Buonanotte is inspired by the first light of morning when night yields to dawn. It carries the warmth of shared moments and the softness of intimacy, like the tender caress of sunlight on the skin. The duality of the composition unfolds in contrasts: the radiant freshness of Calabrian bergamot against the velvety depth of iris, entwined with the enveloping embrace of musk. Together, they capture the quiet beauty of transition, the luminous colors of dawn, and the gentle comfort of a new beginning. The fragrance is presented in a bottle whose ridged glass form revisits and elevates a design drawn from Acqua di Parma’s archives. Its sculptural texture catches the light with a modern elegance, while the Acqua Verde coloured glass cap adds a luminous contemporary accent. Olfactive family: Woody Musky Top notes: Calabrian Bergamot, Olibanum, Pink Pepper Heart notes: Orris Pallida Concrete, Gaiacwood Base notes: Musk, Virginian Cedarwood, Cashmere wood Accord",
+      "notesEvidence": "Calabrian Bergamot, Olibanum, Pink Pepper; Orris Pallida Concrete, Gaiacwood; Musk, Virginian Cedarwood, Cashmere wood Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-dolce-far-niente-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno-dolce-far-niente/BUONGIORNODOLCEFARNIENTEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO Buongiorno Dolce Far Niente",
+      "rawDescription": "A fragrance of light-hearted ease that comes from choosing to do nothing at all—except enjoy the sweetness of an unhurried day. Buongiorno Dolce Far Niente is an ode to light-hearted ease, a fragrance that embraces the sweetness of unhurried hours. It conjures the sensation of resting beneath a lemon tree at midday, where the sparkling brightness of citrus mingles with the green shade of leaves and the resinous depth of its wood. The crisp vitality of lemon wood accord meets the warmth of musk, creating a scent that is both fresh and comforting — a luminous portrait of time suspended in pleasure. The fragrance is presented in a bottle whose ridged glass form revisits and elevates a design drawn from Acqua di Parma’s archives. Its sculptural texture catches the light with a modern elegance, while the Tangerine Orange coloured glass cap adds a luminous contemporary accent. Olfactive family: Citrus Woody Top notes: Sicilian Lemon Tree Petitgrain, Sicilian Lemon, Orange Heart notes: Lemon Wood Accord, Fig Wood Accord, Hedione Base notes: Musk, Virginian Cedarwood, Cistus Absolute",
+      "notesEvidence": "Sicilian Lemon Tree Petitgrain, Sicilian Lemon, Orange; Lemon Wood Accord, Fig Wood Accord, Hedione; Musk, Virginian Cedarwood, Cistus Absolute",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno/BUONGIORNOEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO",
+      "rawDescription": "A fragrance with a fresh and sparkling character, Buongiorno captures the thrills of new beginnings inspired by the arrival of spring in the Tuscan hills. Evoking the uplifting freshness and vitality of the season through the essence of the co-distillation of basil and petitgrain, the scent is an ode to being Italian where beauty is found even in the smallest things. Crafted through the co-distillation process, which harmonizes the distinct characters of petitgrain and basil essences, Buongiorno is an olfactory symphony of invigorating freshness and comforting warmth. The eau de parfum opens with a bright and energizing top note, featuring a blend of citrus, aromatic, and green notes. Lemon, spearmint, and rosemary intertwine with the unique co-distillation of basil and petitgrain, creating a captivating and refreshing initial impression. As the fragrance evolves, the middle notes unveil a delightful fusion of lavandin and mandarin leaves accord, adding a touch of floral elegance. This leads to a robust and grounding base, where cedarwood leaves, amber accord, and white musk accord unite to provide a rounded and voluminous base. The new Buongiorno comes in a yellow-coloured bottle, embodying luminous essence within. Olfactive family: Citrus Aromatic Green Top notes: Lemon Essence, Spearmint Essence​, Rosemary Essence​, Codistillation Basil & Petitgrain essences​ Heart notes: Lavandin Essence​, ​​Mandarin Leaves Accord​ Base notes: Cedarwood Leaves Essence​, Amber Accord​, White Musks Accord",
+      "notesEvidence": "Lemon Essence, Spearmint Essence​, Rosemary Essence​, Codistillation Basil & Petitgrain essences​; Lavandin Essence​, ​​Mandarin Leaves Accord​; Cedarwood Leaves Essence​, Amber Accord​, White Musks Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-buongiorno-gioco-del-destino-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/buongiorno-gioco-del-destino/BUONGIORNOGIOCODELDESTINOEDP.html",
+      "rawName": "EAU DE PARFUM BUONGIORNO Buongiorno Gioco del Destino",
+      "rawDescription": "An addictive and enveloping fragrance that evokes the rush of something unexpected, wrapping the senses in exuberance. Buongiorno Gioco del Destino captures the thrill of the unexpected, the exhilarating rush of chance that turns an instant into something unforgettable. A sophisticated twist on the modern gourmand palette, it introduces the surprising note of bran wheat absolute, with its toasted nuance that adds warmth and intrigue. Wrapped in the brightness of Italian green mandarin, yellow mandarin and Sicilian lemon, and deepened by musk, the fragrance balances freshness and comfort in a play of contrasts that lingers on the skin like a spark of destiny. The fragrance is presented in a bottle whose ridged glass form revisits and elevates a design drawn from Acqua di Parma’s archives. Its sculptural texture catches the light with a modern elegance, while the Crimson Red coloured glass cap adds a luminous contemporary accent. Olfactive family: Neo Gourmand Top notes: Sweet Orange, Italian Green Mandarin, Italian Yellow Mandarin, Sicilian Lemon Heart notes: Bran Wheat Absolute, Ginger, Benzoin gum Base notes: Musk, Sandalwood, Peru Balsam Resinoid",
+      "notesEvidence": "Sweet Orange, Italian Green Mandarin, Italian Yellow Mandarin, Sicilian Lemon; Bran Wheat Absolute, Ginger, Benzoin gum; Musk, Sandalwood, Peru Balsam Resinoid",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-cedro-virtuoso-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/cedro-virtuoso/CEDROEDP.html",
+      "rawName": "Eau De Parfum  Signatures of the Sun Cedro Virtuoso",
+      "rawDescription": "Cedro Virtuoso celebrates the sensorial warmth of creation—the moment when an idea begins to take shape and inner confidence turns sensibility into emotion. Like the different stages of a creative process, the fragrance unfolds like a warm embrace, encouraging creativity to rise from within. Between vivid, vibrant notes and deeper, cocooning tones that accompany the journey from intuition to realization is the fragrance’s distinctive singularity: a co-infusion of Virginia cedarwood and hazelnut, whose encounter shapes a creamy woody signature. Cedro Virtuoso unfolds in the moment when the act of creating begins—when an idea first appears and enthusiasm gives it form. Like early creative energy, the fragrance opens with the radiant lift of Calabrian bergamot, its brightness gently balanced by the golden warmth of the fragrance’s distinctive signature: a co-infusion of Virginia cedarwood and hazelnut created exclusively for Acqua di Parma. The two ingredients are infused, evolving side by side: hazelnut reveals a creamy, buttery roundness, while cedarwood retains its dry, noble structure. The result is a subtle gourmand depth that softens the initial freshness and guides the fragrance toward warmer tones. At the composition’s heart, cedarwood expresses itself through three complementary facets. The Virginia fraction brings smooth, glowing warmth; Atlas cedar adds spiced, balsamic depth; while Alaska cedar introduces refined leathery and aromatic nuances, shaping the structure with subtle intrigue. As the fragrance settles, the trail becomes deeper and more enveloping at the base. Creamy sandalwood and the ambered resonance of Ambrox® surround the textured sweetness of tonka bean absolute, leaving a lasting impression of warmth and refined elegance. Olfactive family: Woody Gourmand TOP Cedarwood, Virginia And Hazelnut, Co-Infusion Calabrian Bergamot, Musk HEART Cedarwood Atlas, Cedarwood Alaska BASE Tonka Bean Absolute, Sandalwood, Ambrox®",
+      "notesEvidence": "Cedarwood, Virginia And Hazelnut, Co-Infusion Calabrian Bergamot, Musk; Cedarwood Atlas, Cedarwood Alaska; Tonka Bean Absolute, Sandalwood, Ambrox®",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-c-l-u-b-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/colonia-c.l.u.b./C.L.U.B.EDCRP.html",
+      "rawName": "EAU DE COLOGNE Colonia Colonia C.L.U.B.",
+      "rawDescription": "The sparkle of bergamot and the bright lift of lemon create the vibrant opening of Colonia C.L.U.B. A soft kick of pink and black pepper follows, carrying the same lively rush you feel as Parma wakes on a clear morning. Vibrant, contemporary, and radiant, Colonia C.L.U.B., presented in a new restyled bottle, is an invigorating Eau de Cologne that embodies self-assurance and individuality. You&rsquo;re cycling across cobblestones, the breeze cool against your skin, carrying the scent of warm bread drifting from a forno just opening its doors. As the citrus glow settles, shiso and rosemary rise with an aromatic freshness that mirrors the colours and movement of the market ahead &mdash; voices, stalls, sunlight on fabric, the easy rhythm of people starting their day. Cedarwood and musk deepen the trail, warm and steady like the sun on your face as you pause to take in the scene around you. An all-embracing radiant Eau de Cologne, Colonia C.L.U.B. is a celebration of being exactly where you are supposed to be. Bergamot and lemon bring a sparkling opening to the cologne, while pink and black pepper notes invigorate the bright bond between aromatic shiso and rosemary in the heart. The fragrance closes with a warm base of cedarwood and musk. The eau de cologne comes in the quintessential Acqua di Parma bottle, an epitome of the Art Deco expression. The transparent glass allows Colonia C.L.U.B.&rsquo;s nuances to be fully appreciated, while the classic black cap adds a touch of understated sophistication. The restyled minimal white labels echo the refined aesthetics of the Colonia collection, while the matte-paper box, characterized by its cylinder shape, features our signature vibrant yellow shade. OLFACTIVE family: AROMATIC WOODY MUSK Olfactive Notes: Top Notes: Bergamot, Lemon, Pink Pepper, Black Pepper Heart Notes: Shiso, Rosemary Base Notes: Cedarwood, Musk",
+      "notesEvidence": "Bergamot, Lemon, Pink Pepper, Black Pepper; Shiso, Rosemary; Cedarwood, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+      "rawName": "EAU DE COLOGNE Colonia Colonia",
+      "rawDescription": "The brightness of lemon, the lift of Calabrian bergamot, and the soft sweetness of orange mark the unmistakable opening of Colonia &mdash; a radiant start that feels like sun rays across Parma&rsquo;s historic walls. Imagine walking through a palace in the city. Across painted ceilings and frescoed rooms, everything has a warm, inviting glow. Vibrant, sophisticated, and timeless, Colonia is the emblematic Acqua di Parma Eau de Cologne that symbolizes Italianity, capturing the dynamic spirit of a modern, metropolitan lifestyle. Created in 1916, Colonia embodies the spirit of Italian luxury &ndash; refined, timeless, and effortlessly elegant. Before stepping out, you reach for your best shirt and a soft sweater, a simple ritual that sets the tone. As the citrus settles, lavender and a trace of rose emerge with gentle clarity, joined by rosemary for an aromatic heart that feels both fresh and quietly poised. Deeper notes follow &mdash; vetiver, sandalwood, and patchouli &mdash; adding depth to the brightness, like warmth lingering in sunlit stone. A hint of lemon stays with you as you close the door behind you, ready for what feels warm, bright, and unmistakably Italian. As soon as Acqua di Parma's instantly recognizable golden fruits blend of radiant lemon, Calabrian bergamot, and orange starts to fill the air, Colonia's sparkling character comes alive. It is further amplified in the aromatic heart, where lavender harmoniously intertwine with rosemary. Warm and precious woody notes of vetiver, sandalwood, and patchouli round off the base of this iconic Eau de Cologne. The fragrance comes in the quintessential Acqua di Parma bottle, an epitome of the Art Deco expression. The transparent glass allows Colonia's nuances to be fully appreciated, while the classic black cap adds a touch of understated sophistication. The restyled minimal white labels echo the refined aesthetics of the Colonia , while the matte-paper box, characterized by its cylinder shape, features our signature vibrant yellow shade. Olfactive Family: CITRUS Olfactive Notes Top Notes: Lemon, Sweet Orange, Calabrian Bergamot Heart Notes: Lavender, Rose, Verbena, Rosemary Base Notes: Vetiver, Sandalwood, Patchouli",
+      "notesEvidence": "Lemon, Sweet Orange, Calabrian Bergamot; Lavender, Rose, Verbena, Rosemary; Vetiver, Sandalwood, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-essenza-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/colonia-essenza/ESSENZAEDCRP.html",
+      "rawName": "EAU DE COLOGNE Colonia Colonia Essenza",
+      "rawDescription": "The sparkle of lemon, the crisp lift of orange and Calabrian bergamot, the vivid brightness of grapefruit and petitgrain — this is the confident opening of Colonia Essenza. Imagine stepping into the Teatro Regio in Parma. The air carries the scent of polished wood, velvet, and old scores. Vibrant, determined, and distinctive, Colonia Essenza is a citrus woody fragrance that reinterprets the iconic Colonia with a touch of authentic unconventionality. Presented in a new restyled bottle, it speaks to those with a style that comes from within. As the citrus settles, rose and jasmine rise with a gentle note of clove, followed by deeper tones of vetiver, patchouli, musk, and amber that give the fragrance its steady, refined presence. You adjust your cufflinks, feel the wool of your jacket, and take your seat as the orchestra tunes. The lights begin to fade, and that quiet, rising thrill mirrors the fragrance’s evolution — bright, expressive, and full of anticipation. Colonia Essenza is a distinctive fragrance with a crisp character that speaks to those with an authentic style that comes from within. Acqua di Parma's golden fruits - lemon, orange, and bergamot - meet notes of grapefruit, mandarin, and petitgrain, blending into an aromatic-floral heart of notes of rose, jasmine, and a hint of clove. A precious blend of woody vetiver, soft musk, and warm amber enriches its earthy patchouli base. The fragrance comes in the quintessential Acqua di Parma bottle, an epitome of the Art Deco expression. The transparent glass allows Colonia Essenza’s nuances to be fully appreciated, while the classic black cap adds a touch of understated sophistication. The restyled minimal white labels echo the refined aesthetics of the Colonia , while the matte-paper box, characterized by its cylinder shape, features our signature vibrant yellow shade. Olfactive Family: CITRUS WOODY Olfactive Notes: Top Notes: Lemon, Orange, Bergamot, Mandarin, Grapefruit, Neroli, Petitgrain Heart Notes: Rosemary, Lily of the Valley, Rose Accord, Jasmine Accord, Cloves Base Notes: Vetiver, Patchouli, White Musk, Amber",
+      "notesEvidence": "Lemon, Orange, Bergamot, Mandarin, Grapefruit, Neroli, Petitgrain; Rosemary, Lily of the Valley, Rose Accord, Jasmine Accord, Cloves; Vetiver, Patchouli, White Musk, Amber",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-il-profumo-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/colonia-il-profumo/COLONIAEDPSPRAY.html",
+      "rawName": "EAU DE PARFUM Colonia Colonia il Profumo",
+      "rawDescription": "The brightness of bergamot, the vivid edge of grapefruit and blood orange, and the crisp touch of petitgrain: this is the radiant opening of Colonia Il Profumo. Imagine walking through Parma at sunset, the city glowing under a deep golden light that sharpens every line of its palaces and arches. A contemporary reinterpretation of our cherished fragrance heritage, Colonia Il Profumo is a sophisticated Eau de Parfum that exalts the vibrant, golden character of our signature citrus fruits through a refined blend of ylang ylang and patchouli. As the citrus begins to settle, rosemary rises with the volume of ylang ylang and the nuance of orange leaves absolute, creating a luminous heart that carries the warmth of the evening. People gather in the centre of town, their silhouettes outlined by the fading sun as they move toward dinner and the theatre, wrapped in that unmistakable hour between day and night. Vetiver and patchouli bring the final depth, steady and enduring, like the last moments before the city’s lights take over — a modern expression of Colonia shaped by elegance, radiance, and the quiet anticipation of an evening ahead. A modern and intensified interpretation of the Maison’s first ever fragrance, the iconic Colonia, originally launched in 1916, Colonia Il Profumo draws from the golden radiance of the Italian sun with a refined blend of ylang ylang and patchouli, which enhance and prolong the citrus notes throughout the fragrance. The top notes feature an exquisite blend of bergamot, grapefruit, blood orange, and petitgrain, delivering an initial burst of fresh, zesty aroma that captivates the senses. At its heart, Colonia Il Profumo blooms with the aromatic allure of rosemary, the volume, intensity and opulence of ylang ylang, and the unique touch of orange leaves absolute. Ylang ylang was specifically chosen for its multi-dimensional notes that sublimates the golden fruits and their presence throughout the whole sillage adding modernity and richness to a timeless icon. The base notes are anchored by the sophisticated depth of vetiver oil and patchouli, giving structure and character to the fragrance. The fragrance's yellow hue evokes the warmth of the Italian sun and the zest of citrus fruits, while the bottle features a golden-tinted base for an intense and robust visual experience. Olfactive family: Citrus Aromatic Top notes: Italian Bergamot, Grapefruit, Blood Orange, Petitgrain Heart notes: Rosemary, Ylang Ylang, Orange Leaves Absolute Bottom notes: Vetiver, Patchouli",
+      "notesEvidence": "Italian Bergamot, Grapefruit, Blood Orange, Petitgrain; Rosemary, Ylang Ylang, Orange Leaves Absolute; Vetiver, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-il-profumo-millesimato-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/colonia-il-profumo-millesimato/COLONIAMILLESIMATOSPRAY.html",
+      "rawName": "EAU DE PARFUM COLONIA COLLECTION COLONIA IL PROFUMO MILLESIMATO",
+      "rawDescription": "To mark the 110th anniversary of Acqua di Parma’s Art of Living Italian, Colonia Il Profumo is reimagined in a celebratory Millesimato limited edition that magnifies its citrus notes and enduring Italian elegance. At its heart lies the exceptional 2024 harvest of Ylang-Ylang from Nosy Be—cultivated in the Madagascan island’s tropical climate, where the flowers develop their full complexity, marked by fruity and subtly spiced undertones. Nurtured by the year’s rare convergence of abundant rainfall and gentle warmth, the flower reveals a rare luminous complexity and intensity. Expertly distilled over 24 hours and delicately fractionated, the 2024 harvest of Ylang-Ylang from Nosy Be amplifies the vibrancy of the citruses and gives density and depth to the perfume. Italian bergamot, blood orange, petitgrain and grapefruit open the composition with a golden freshness, while rosemary, orange leaves absolute, patchouli, and vetiver give structure and sophistication to this citrus aromatic creation. Presented in a glass bottle with an embossed architectural detail inspired by classical Italian design and a back label that highlights the fragrance&rsquo;s craftsmanship and olfactory composition, the fragrance is housed in Acqua di Parma&rsquo;s iconic yellow hatbox, distinguished by a golden medal stamp celebrating the 2024 harvest and the 110th anniversary of Acqua di Parma. A collector&rsquo;s icon that bridges heritage and modern refinement with sophisticated olfactive clarity. OLFACTIVE FAMILY Citrus Aromatic Top Notes: Italian Bergamot Grapefruit Blood Orange Petitgrain Heart Notes: 2024 Ylang-Ylang White Fraction Rosemary Orange Leaves Absolute Base Notes: Patchouli Vetiver",
+      "notesEvidence": "Italian Bergamot Grapefruit Blood Orange Petitgrain; 2024 Ylang-Ylang White Fraction Rosemary Orange Leaves Absolute; Patchouli Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-intensa-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/colonia-intensa/INTENSAEDCRP.html",
+      "rawName": "EAU DE COLOGNE Colonia Colonia Intensa",
+      "rawDescription": "The brightness of Calabrian bergamot and Sicilian lemon sets the tone, lifted by cardamom and ginger that give the opening its bold, spicy edge. At a romantic dinner in Parma, glasses touch, voices rise and fall, and the room carries familiar notes of local dishes. Vibrant, charismatic, and confident. Colonia Intensa exudes the essence of Italian light and life. Presented in a new restyled bottle, it is an exciting fragrance that combines traditional and contemporary sophistication. Candlelight softens the evening, catching the curve of a smile across the table. Myrtle, artemisia, and neroli follow with a clean aromatic presence before deeper tones appear — cedarwood, patchouli, benzoin, musk, and the signature woody-leather accord that anchors the fragrance with confidence. In that moment, everything feels composed, deliberate, unmistakably yours. The citrus woody fragrance opens with the classic citrus notes of Calabrian bergamot and Sicilian lemon. Spicy hints of cardamom and ginger lend a self-assuring character to the aromatic accents of myrtle and artemisia and the sunny notes of neroli, to then reveal the singularity of this Eau de Cologne in the base. The intense woody-leather accord and deep accents of cedarwood, patchouli, benzoin and musk define this fragrance crafted for those who don't like to hide their resolute characters and reflect self-assurance. The fragrance comes in the quintessential Acqua di Parma bottle, an epitome of the Art Deco expression. The transparent glass allows Colonia Intensa’s nuances to be fully appreciated, while the classic black cap adds a touch of understated sophistication. The restyled minimal white labels echo the refined aesthetics of the Colonia , while the matte-paper box, characterized by its cylinder shape, features our signature vibrant yellow shade. Olfactive Family: CITRUS LEATHER WOODY Olfactive Notes: Top Notes: Cardamom, Calabrian Bergamot, Sicilian Lemon, Ginger Heart Notes: Myrtle, Artemisia, Neroli Base Notes: Leather accord, Cedarwood, Patchouli, Benzoin, Musk",
+      "notesEvidence": "Cardamom, Calabrian Bergamot, Sicilian Lemon, Ginger; Myrtle, Artemisia, Neroli; Leather accord, Cedarwood, Patchouli, Benzoin, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-colonia-pura-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/colonia-pura/PURAEDCRP.html",
+      "rawName": "EAU DE COLOGNE Colonia Colonia Pura",
+      "rawDescription": "The crisp radiance of bergamot, the sweetness of orange, and the gentle touch of petitgrain give Colonia Pura its airy, sunlit opening. Escape to the countryside just beyond Parma. You walk through sun-drenched fields where wildflowers sway and the scent of freshly cut grass floats on the air. Vibrant, pure, and simple, Colonia Pura illuminates the iconic Colonia with effortless bliss and ease. Presented in a new restyled bottle, it captures a straightforward way of living with simplicity. Jasmine sambac and narcissus follow with a clean, luminous softness, touched by a subtle trace of coriander. Patchouli, cedarwood, and musk bring depth as the fragrance settles. A river moves nearby, unhurried and calming, its soft murmur settling the moment. This is the ease at the heart of the fragrance — bright, open, and serene in the most effortless way. An Eau de Cologne with a contemporary kind of lightness, Colonia Pura captures a simple way of living with ease. The citrus woody fragrance comes alive with the crisp and sunny opening notes of bright bergamot, combined with juicy orange and delicate petitgrain. They give way to the vital energy of the floral heart, made up of jasmine sambac absolute and narcissus absolute. Blending into an unexpected balance with spicy notes of coriander, they harmoniously come together with the warm and sophisticated accents of patchouli, cedarwood, and musk in the base. The fragrance comes in in the quintessential Acqua di Parma bottle, an epitome of the Art Deco expression. The transparent glass allows Colonia Pura’s nuances to be fully appreciated, while the classic black cap adds a touch of understated sophistication. The restyled minimal white labels echo the refined aesthetics of the Colonia , while the matte-paper box, characterized by its cylinder shape, features our signature vibrant yellow shade. Olfactive Family: WATERY COLOGNE Olfactive Notes: Top Notes: Italian Bergamot, Italian Orange, Petitgrain Heart Notes: Coriander Oil, Jasmine Sambac Absolute, Narcissus Absolute Base Notes: Cedarwood, Patchouli, Musk",
+      "notesEvidence": "Italian Bergamot, Italian Orange, Petitgrain; Coriander Oil, Jasmine Sambac Absolute, Narcissus Absolute; Cedarwood, Patchouli, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-crystal-incense-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/crystal-incense/CRYSTALINCENSEEDP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN CRYSTAL INCENSE",
+      "rawDescription": "A fragrance inspired by the transparency and light of Olibanum incense crystals and the warmth and depth of its essence. Crystal Incense captures the prisms of Olibanum crystals, naturally found in deserts, each reflecting sunlight in a million shades. The olfactive journey that begins with invigorating top notes of grapefruit, black pepper from Madagascar, and ginger, embracing you in a warm and spicy embrace. As the heart unfolds, cardamom and Olibanum come together with the rich essence of cedarwood of Atlas oil, in a symphony of earthy, woody nuances. The base notes of patchouli, benzoin Siam, and musk linger on the skin, leaving a sensual, long-lasting impression. The supercritical CO2 extraction process results in potent, complex fragrance extracts that preserve the ingredient’s essence in its purest form and closest to its natural scent. The fragrance comes in a black FSC paper packaging featuring a luxurious black matte label with hot gold foil embossed Acqua di Parma logo. OLFACTIVE FAMILY: Woody spicy Top Notes: Grapefruit oil, Pepper black Madagascar oil, ginger oil Heart Notes: Cardamom oil, olibanum co2. Cedarwood Atlas oil Base Notes: Patchouli, Benzoin Siam, Musk",
+      "notesEvidence": "Grapefruit oil, Pepper black Madagascar oil, ginger oil; Cardamom oil, olibanum co2. Cedarwood Atlas oil; Patchouli, Benzoin Siam, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-fico-di-amalfi-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/fico-di-amalfi/FICOEDTSPRAY.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Fico di Amalfi",
+      "rawDescription": "Blu Mediterraneo Fico di Amalfi offers a vitalising scent that continuously surprises just like the spectacular view of the Amalfi coast. An eau de toilette with a vitalising citrus scent, Blu Mediterraneo Fico di Amalfi is characterised by notes of bergamot, lemon, grapefruit and cedar wood. At its heart, fig notes come together with pink pepper scents and jasmine petals accords while the base of this eau de toilette is rounded off with harmonious accents of fig, cedar wood and benzoin. Fico di Amalfi comes in the iconic Acqua di Parma bottle, with Art Deco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue in a play of reflections that evokes the transparency of the sea. Olfactive Family: Woody Green Top Notes: Italian Lemon, Italian Bergamot, Grapefruit Heart Notes: Fig Nectar, Pink Pepper, Jasmine Petals Base Notes: Fig Wood, Cedarwood, Benzoin",
+      "notesEvidence": "Italian Lemon, Italian Bergamot, Grapefruit; Fig Nectar, Pink Pepper, Jasmine Petals; Fig Wood, Cedarwood, Benzoin",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-fico-di-amalfi-la-riserva-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/fico-di-amalfi-la-riserva/FICODIAMALFILARISERVAEDP.html",
+      "rawName": "EAU DE PARFUM Blu Mediterraneo Fico di Amalfi La Riserva",
+      "rawDescription": "An intense and multi-nuanced fragrance from a two-month maceration process, in an ode to the rich aroma of fig pulp which meets the unmistakable vibrancy of lemon, elements distinctive to the Amalfi coast. The fig’s natural lushness is elevated into an olfactory art form in the Fico di Amalfi La Riserva, where a two-month maceration process infuses the fragrance with depth and texture that results in a full, intense, and silky essence. The light is scintillating, golden, and radiant, where each note harmonizes in a beautiful balance, thanks to the prolonged development. The top notes burst with the freshness of Italian mandarin, blood orange, grapefruit, and lemon essences, while the heart reveals a sophisticated blend of orris concentré, complemented by an infusion of fig and lemon, with a rich fig pulp accord adding depth. Finally, the base notes offer a warm finish with tonka beans absolute, ambrettolide, and orcanox, leaving a lingering trail of refined elegance. Fico di Amalfi La Riserva features a cap and bottle in a new, more intense shade of blue, embodying the long-lasting sillage of the fragrance. The fragrance comes in an enlarged hatbox, complemented by a refreshed label with updated finishings. Olfactive family: Citrus Green Top notes: Italian Mandarin Essence, Italian Blood Orange Essence, Grapefruit Essence, Lemon Essence Heart notes: Orris Concentré, Infusion of Fig and Lemon, Fig Pulp Accord Bottom notes: Tonka Beans Absolute, Ambrettolide, Orcanox",
+      "notesEvidence": "Italian Mandarin Essence, Italian Blood Orange Essence, Grapefruit Essence, Lemon Essence; Orris Concentré, Infusion of Fig and Lemon, Fig Pulp Accord; Tonka Beans Absolute, Ambrettolide, Orcanox",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-gelsomino-a-freddo-ambrosia-extrait-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/gelsomino-a-freddo-ambrosia/GELSOMINOAMBROSIAEDP.html",
+      "rawName": "EXTRAIT DE PARFUM SIGNATURES OF THE SUN Gelsomino a Freddo Ambrosia",
+      "rawDescription": "Inspired by the mythical elixir of the gods, Gelsomino a Freddo Ambrosia is a fragrance crafted from the ancient technique of cold enfleurage that captures the essence of eternity—an unmistakable composition defined by its intensity and greater concentration. Rich, dense, and vibrantly alive, Gelsomino a Freddo Ambrosia is an exquisite elixir that shimmers like precious jewels, offering an enduring and elevated sillage. The fragrance is heightened by a 30% pure perfume oil concentration of precious and radiant ingredients. Part of the woody floral olfactive family, Gelsomino a Freddo Ambrosia opens with a radiant burst of Italian lemon notes, balanced by the warmth of olibanum nuances and the spicy allure of cardamom essences. At its heart lies the refined beauty of jasmine enfleurage extract, enriched by the deep, textured notes of black tea, orris, and myrrh, creating a harmonious interplay of light and shadow. It culminates in a powerful base, where the creamy depth of sandalwood essence meets the earthy elegance of vetiver and cedarwood notes. The composition’s starring jasmine enfleurage essence comes from a precise technique where delicate jasmine flowers are layered onto purified shea butter for multiple times under the supervision of a master perfumer, ensuring every nuance of the olfactive molecule is captured, preserving the flower’s natural complexity and richness. The 50ml fragrance is housed in a transparent glass bottle highlighting the colored jus with a precious decorated porcelain cap and is presented in the Maison's iconic yellow hatbox. Olfactive Family: Woody Floral Top Notes: Cardamom, Italian Lemon, Olibanum Heart Notes: Jasmine Enfleurage Extract, Black Tea, Orris, Myrrh Base Notes: Sandalwood, Vetiver, Cedarwood, Gaiacwood",
+      "notesEvidence": "Cardamom, Italian Lemon, Olibanum; Jasmine Enfleurage Extract, Black Tea, Orris, Myrrh; Sandalwood, Vetiver, Cedarwood, Gaiacwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-gelsomino-a-freddo-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/gelsomino-a-freddo/GELSOMINOEDP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Gelsomino a Freddo",
+      "rawDescription": "A vibrant and bold fragrance, Gelsomino a Freddo is crafted from the ancient technique of cold enfleurage, a thorough and time-consuming process that gently captures the purest olfactive essence of jasmine. This Signatures of the Sun fragrance by Daphne Bugey is a sensory celebration of contrasts. The radiant white jasmine notes bring an air of lightness and purity, while smoky undertones of black tea and guaiac wood add depth and intrigue. The dynamics of light notes and irresistible honeyed nuances create a captivating tension, resulting in a bold composition. Time is the most precious ingredient in this new composition where the name ‘a Freddo’ reflects the rare craftsmanship of the method. Delicate jasmine flowers are layered onto purified shea butter multiple times under the supervision of a master perfumer, ensuring every nuance of the olfactive molecule is captured, preserving the flower’s natural complexity and richness in the resulting jasmine enfleurage essence. Gelsomino a Freddo opens with a bright burst of Italian lemon, pink pepper, and artemesia notes, before revealing its heart of jasmine enfleurage and orris extract, and black tea essence. The base notes of gaiacwood, cypriol, and patchouli fraction essence anchor the fragrance with warm, woody facets, leaving a lasting impression of elegance and modernity. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. Olfactive family: Floral Woody Top notes: Italian Lemon Essence, Pink Pepper Essence, Artemesia Essence Heart notes: Jasmine Enfleurage Essence, Black Tea Essence, Orris concrete Bottom notes: Gaiacwood Essence, Patchouli Fraction Essence, Cypriol Essence",
+      "notesEvidence": "Italian Lemon Essence, Pink Pepper Essence, Artemesia Essence; Jasmine Enfleurage Essence, Black Tea Essence, Orris concrete; Gaiacwood Essence, Patchouli Fraction Essence, Cypriol Essence",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-luce-di-rosa-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/luce-di-rosa/LUCEDIROSAEDP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Luce di Rosa",
+      "rawDescription": "Sculpted by light, Luce di Rosa is a contrasting and dynamic fragrance whose vibrant, clean, and bright notes are reminiscent of a symphony that alternates between piano and forte, adagio and vivace. This Signatures of the Sun fragrance offers a contemporary interpretation of the rose, unfolding like a radiant glow, blending luminous citrus notes with warm undertones. The fragrance opens with an invigorating citrus blend, where bergamot and mandarin intertwine and is heightened by the spicy nuances of fresh black pepper and pink pepper co2 extract, alongside the subtle accents of cardamom oil. At its heart is the noble Bulgarian rose oil, the centrepiece of this olfactive masterpiece, extracted through steam-water distillation to capture the essence of the rose at its most vibrant, with a unique olfactory profile that is rosy, green, and spicy, with hints of honey. This dynamic rose is complemented by the verdant geranium oil, creating a floral and profoundly rich core. in the base, the perfume settles into a deep, grounding essence of vetiver, guaiac wood, and cedarwood, all enveloped by the soft, sensual embrace of musk nuances, crafting a finale that unveils and reflects ever-different sensations over time. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. \"Olfactive Family: Floral Woody Rose Top Notes: Bergamot, Longoza Oil, Pink Pepper Heart Notes: Rose Bulgaria Oil, Geranium, Fresh Black Pepper Bottom Notes: Vetiver Oil, Gaiac Wood, Cedarwood\"",
+      "notesEvidence": "Bergamot, Longoza Oil, Pink Pepper; Rose Bulgaria Oil, Geranium, Fresh Black Pepper; Vetiver Oil, Gaiac Wood, Cedarwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-magnolia-infinita-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/magnolia-infinita/MAGNOLIAINFINITAEDPCNY.html",
+      "rawName": "Eau de Parfum Chinese New Year Magnolia Infinita",
+      "rawDescription": "A limited-edition Magnolia Infinita wrapped in a cylinder sleeve with a contemporary motif by Chinese artist Lea Woo where symbolism, emotion, and vibrant modernity converge. To celebrate the Lunar New Year of the Horse, Chinese artist Lea Woo translates the radiant floral character of Magnolia Infinita from the Signatures of the Sun collection into a motif drawing from the symbolic power of the horse that speaks across cultures. Stylised horse figures and horseshoe-shaped orange wedges animate the cylinder sleeve, rendered in a colour palette of Acqua di Parma’s iconic yellow, tangerine hues, rich burgundy, and luminous gold. The abstract horseshoes reveal a playful dual meaning—evoking both symbols of luck and a nod to the signature citrus of the Maison. A fragrance that continuously surprises, Magnolia Infinita celebrates the lush petals of the grand magnolia flower flourishing in prismatic rays of light, revealing a perfume of infinite beauty that perpetually fascinates. Known for its radiant floral freshness and creamy depth, the magnolia here is illuminated with Italian brightness, opening with sparkling bergamot, lemon, and orange. The heart reveals magnolia in full bloom, enriched with jasmine sambac, ylang-ylang and rose, which add complexity and richness. In the base, patchouli and musk provide depth in a composition that feels modern, radiant, and enduring, leaving a lasting impression of sophistication. Olfactive Family: Floral Citrus Top Notes: Calabrian Bergamot, Orange, Lemon Heart Notes: Jasmine Sambac, Magnolia, Rose, Ylang Base Notes: Musk, Patchouli",
+      "notesEvidence": "Calabrian Bergamot, Orange, Lemon; Jasmine Sambac, Magnolia, Rose, Ylang; Musk, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-magnolia-nobile-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/magnolia-nobile/MAGNOLIAEDPSPRAY.html",
+      "rawName": "Eau de Parfum Le Nobili Magnolia Nobile",
+      "rawDescription": "The women's eau de parfum Magnolia Nobile by Acqua di Parma is a luminous and modern fragrance expressing femininity. Discover this composition of bewitchingly sophisticated floral scents! With the women's eau de parfum Magnolia Nobile, Acqua di Parma has created a scent that draws from the velvet soft petals and elegant nuances of the Magnolia flower for a distinctly structured fragrance. It opens with crystalline notes of bergamot, lemon and citron that comes together with bouquet accents of magnolia. At the heart of this feminine eau de parfum, notes of rose and jasmine blend with tuberose for a sophisticated touch while the base gives the fragrance its elegant spirit. Top Notes: Calabrian Bergamot, Sicilian Lemon, Sicilian Citron Heart Notes: Magnolia, Bulgarian Rose, Tuberose absolute, Jasmine Sambac absolute Base Notes: Sandalwood, Patchouli, Vetiver, Madagascar Vanilla",
+      "notesEvidence": "Calabrian Bergamot, Sicilian Lemon, Sicilian Citron; Magnolia, Bulgarian Rose, Tuberose absolute, Jasmine Sambac absolute; Sandalwood, Patchouli, Vetiver, Madagascar Vanilla",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-mandarino-di-sicilia-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/mandarino-di-sicilia/MANDARINOEDT.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Mandarino di Sicilia",
+      "rawDescription": "Blu Mediterraneo Mandarino di Sicilia is a fragrance inspired by Sicily's sun-drenched landscapes, where architecture and culture merge with nature's splendor, encapsulating the Italian Arte di Vivere as a state of mind. The fragrance blends fresh, green notes of mandarin with a heart of Italian citrus, creating a lively and refreshing sensation. Crafted from precious green mandarins that are harvested early to capture their vibrant, green olfactory tones, Mandarino di Sicilia is a luminous fragrance brimming with the Mediterranean sun. The fragrance opens with the invigorating aroma of green mandarin, sparkling with an effervescent blend of bergamot, lemon, and juicy red orange. This combination wraps the scent in the brightness of a Sicilian summer, radiating intense emerald nuances and a lively freshness. In its heart, the green hue of the mandarin meets the freshness of the notes of petit-grain and spearmint in a blend that extends the fragrance's longevity. The cedarwood base note completes this green sensation, while the musk note adds a clean, sophisticated brilliance. Essential and sophisticated, a scent for those who appreciate the beauty and vibrancy of Mediterranean culture. Mandarino di Sicilia comes in the iconic Acqua di Parma bottle, a must-have design object with Art deco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue that, in a play of reflections, evokes the transparency of the sea. Olfactive family: Aromatic Citrus Top notes: Green Mandarin, Bergamot, Lemon, Blood orange Heart notes: Petitgrain, Spearmint Base notes: Patchouli, Cedarwood, Musk",
+      "notesEvidence": "Green Mandarin, Bergamot, Lemon, Blood orange; Petitgrain, Spearmint; Patchouli, Cedarwood, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-mandorlo-di-sicilia-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/mandorlo-di-sicilia/MANDORLOEDTSPRAY.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Mandorlo di Sicilia",
+      "rawDescription": "Mandorlo di Sicilia eau de toilette embodies the warmth of Sicily and its native Avola almond, celebrated for its distinctively refined flavour. The fragrance opens with the vibrant clarity of star anise and the zest of Italian citrus, weaving into the creamy and soothing notes of green almond and exotic ylang-ylang. This inviting composition rests on a foundation of smooth cedarwood, sweet vanilla, and musk, creating a sense of enveloping warmth and serene elegance. Mandorlo di Sicilia comes in the iconic Acqua di Parma bottle with Art Deco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue in a play of reflections that evokes the transparency of the sea. Olfactive Family: Ambery Citrus Top Notes: Star Anis, Italian Bergamot, Italian Orange Heart Notes: Green Almonds, Ylang Ylang Base Notes: Madagascar Vanilla, Cedarwood, Tolu Balsam, Musk",
+      "notesEvidence": "Star Anis, Italian Bergamot, Italian Orange; Green Almonds, Ylang Ylang; Madagascar Vanilla, Cedarwood, Tolu Balsam, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-mirto-di-panarea-eau-de-toilette",
+      "url": "https://www.acquadiparma.com/en/us/mirto-di-panarea/MIRTOEDTSPRAY.html",
+      "rawName": "Eau de Toilette Blu Mediterraneo Mirto di Panarea",
+      "rawDescription": "Blu Mediterraneo Mirto di Panarea is a fragrance inspired by Panarea, an island suspended in time. The fragrance is an ode to the volcanic landscape and a representation of the wild spirit of the Mediterranean through a blend of sparkling citrus notes with myrtle and fresh juniper notes. Mirto di Panarea eau de toilette embodies the aromatic warmth of myrtle combined with basil and sparkling citrus accents of lemon and Calabrian bergamot. Sea breeze accents and fresh juniper notes meet jasmine and rose, bringing a feeling of calm and harmony. Mirto di Panarea comes in the iconic Acqua di Parma bottle with Art Deco influences. The glass, which is pure, luxurious, and thick, is tinged with a deep blue in a play of reflections that evokes the transparency of the sea. Olfactive Family: Aromatic Citrus Top Notes: Myrtle, Basil, Italian Lemon, Italian Bergamot Heart Notes: Marine Breeze, Jasmine Absolute, Damask Rose Absolute Base Notes: Lentisk Absolute, Juniper, Virginian Cedarwood, Amber",
+      "notesEvidence": "Myrtle, Basil, Italian Lemon, Italian Bergamot; Marine Breeze, Jasmine Absolute, Damask Rose Absolute; Lentisk Absolute, Juniper, Virginian Cedarwood, Amber",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-mirto-di-panarea-la-riserva-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/mirto-di-panarea-la-riserva/MIRTODIPANAREALARISERVAEDP.html",
+      "rawName": "EAU DE PARFUM Blu Mediterraneo Mirto di Panarea La Riserva",
+      "rawDescription": "An intense and multi-nuanced fragrance from a 2-month maceration process, where rich myrtle and lavender essences interweave with the resinous warmth of myrrh and labdanum. An homage to the wild myrtle fruit and rugged landscape of Panarea's volcanic fields, Mirto di Panarea La Riserva is crafted from a two-month maceration process, infusing it with depth and texture that results in a full, intense, and silky essence. The light is scintillating, golden, and radiant, where each note harmonizes in a beautiful balance, thanks to the prolonged development. The top notes open with the crispness of cedrat essence, sage, and juniper berries, offering a fresh and invigorating start. The heart introduces a rich blend of myrtle and lavender essences, with the depth of myrrh absolute. At the base, patchouli fraction, labdanum absolute, and lentiscus absolute create a warm, earthy foundation, for a lasting impression. Mirto di Panarea La Riserva features a cap and bottle in a new, more intense shade of blue, embodying the long-lasting sillage of the fragrance. The fragrance comes in an enlarged hatbox, complemented by a refreshed label with updated finishings. Olfactive Family: Citrus Aromatic Top notes: Cedrat Essence, Sage Essence, Juniper Berries Essence Heart notes: Myrtle Essence, Lavender Essence, Myrrh Absolute Bottom notes: Patchouli Fraction, Labdanum Absolute, Lentiscus Absolute",
+      "notesEvidence": "Cedrat Essence, Sage Essence, Juniper Berries Essence; Myrtle Essence, Lavender Essence, Myrrh Absolute; Patchouli Fraction, Labdanum Absolute, Lentiscus Absolute",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-note-di-colonia-i-eau-de-cologne",
+      "url": "https://www.acquadiparma.com/en/us/note-di-colonia-i/NDCIEDC.html",
+      "rawName": "Eau de Cologne Note di Colonia Note di Colonia I",
+      "rawDescription": "The Note di Colonia I cologne for men and women is an homage to the opera \"La Traviata\" by Giuseppe Verdi, reflected in a fragrance that celebrates the aristocratic parties of the early 18s. Light-hearted, bright sunny nuances of bergamot and neroli conjure visions of vibrant celebrations that are combined in the Note di Colonia I cologne by Acqua di Parma. Notes of lavender, rose and violet create an unexpectedly mellow and aromatic highlight, while patchouli and cedar wood notes give a classic cologne touch to this vibrant and modern creation. Top Notes: Bergamot, Neroli Heart Notes: Lavender, Rose, Violet Accord Base Notes: Patchouli, Cedarwood",
+      "notesEvidence": "Bergamot, Neroli; Lavender, Rose, Violet Accord; Patchouli, Cedarwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-osmanthus-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/osmanthus/OSMANTHUSEDPSPRAY.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Osmanthus",
+      "rawDescription": "A luminous and sensual fragrance, Osmanthus captures the flower’s radiant depth with citrus brightness, reflecting the rock forests of Southeast Asia where the elusive flower blooms with a rich and powerful fragrance. This Signatures of the Sun fragrance brings to light the dual nature of osmanthus, a flower revered for both its radiant brightness and its sensual character. In this interpretation, its intensity is uplifted by the vivid freshness of green mandarin and the luminous clarity of neroli, creating an opening that feels at once vibrant and sophisticated. At the heart, peony introduces a delicate floral softness, enriched by the subtle warmth of pink pepper and the musky roundness of ambrette. The base reveals the full expression of osmanthus, layered with patchouli to create a lingering warmth that anchors the composition with elegance and depth. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. \"Olfactive Family: Floral Fruity Top Notes: Green Mandarin, Neroli Heart Notes: Peony, Pink Pepper, Ambrette Base Notes: Osmanthus, Patchouli\"",
+      "notesEvidence": "Green Mandarin, Neroli; Peony, Pink Pepper, Ambrette; Osmanthus, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-oud-ambrosia-extrait-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/oud-ambrosia/OUDAMBROSIA.html",
+      "rawName": "Extrait de Parfum Signatures of the Sun Oud Ambrosia",
+      "rawDescription": "Oud Ambrosia is a meeting of worlds—Italian exuberance intertwined with Arabic magnetic warmth, captured in a single, immersive signature. Conceived as a true ambrosia, a nectar of heightened concentration, the composition magnifies every nuance. Richer and more enveloping, it settles on the skin with warmth and enveloping comfort. The Signatures of the Sun fragrance reveals the dual soul of Sicily—Italian light meeting Arabic shadow. It opens with the vibrant glow of Italian Blood Orange, Papaya accord and Clementine: juicy, sun-warmed and spirited. This luminous beginning gradually yields to a deeper register, where saffron and violet leaf introduce texture and intrigue, guiding the fragrance toward the resonant presence of oud. At its core lies a rare expression of agarwood: Oud Butter. Distilled from both the resin and the wood of the Aquilaria tree, it offers a creamier, more refined interpretation of the ingredient, allowing the most complex facets of agarwood to come to light. Spicy and subtly smoky at first, it unfolds into layers of woods and leather, softened by subtle magnetic undertones and enriched with hints of honey, amber and tobacco. Depth is present yet poised and shaped by intensity. Olfactive Family: Woody Fruity Top Notes: Italian Blood Orange , Papaya Accord, Clementine Heart Notes: Passion Fruit, Patchouli Gayo, Saffron Accord Base Notes: Oud Butter. Violet Leaf Accord, Musk",
+      "notesEvidence": "Italian Blood Orange , Papaya Accord, Clementine; Passion Fruit, Patchouli Gayo, Saffron Accord; Oud Butter. Violet Leaf Accord, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-oud-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/oud/OUDEDPSPRAY.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Oud",
+      "rawDescription": "A precious and intense fragrance, Oud captures the rare essence of agarwood, where its complexity contrasts with Acqua di Parma’s signature citrus notes. This Signatures of the Sun fragrance is a tribute to oud, one of the most precious and revered ingredients in perfumery. In this creation, its intensity is brightened by an Italian citrus opening of bergamot and orange, lending an unexpected vibrancy that contrasts with the depth of the heart. The fragrance evolves with a warm spiced accord of coriander and amyris, which enrich the composition with layers of nuance, highlighting the nature of oud—both vigorous and refined. At the base, sandalwood and musk anchor the composition with a lingering depth. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. \"\"\"Olfactive Family: Woody Top: Bergamot, Orange Heart: Haitian Amyris Oil, Russian Coriander, Agarwood Oil (Oud) Base: Cedarwood, Leather Accord, Patchouli Oil, Sandalwood, Musk\"\"\"",
+      "notesEvidence": "Bergamot, Orange; Haitian Amyris Oil, Russian Coriander, Agarwood Oil (Oud); Cedarwood, Leather Accord, Patchouli Oil, Sandalwood, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-oud-spice-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/oud-spice/OUDSPICEEDP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Oud & Spice",
+      "rawDescription": "A fragrance that unfolds like an unexpected discovery, Oud & Spice combines rare agarwood with vibrant spices and citrus brightness in an olfactory play of distinct sensations. This Signatures of the Sun fragrance amplifies the presence of oud by pairing it with an intricate blend of spices and florals. The composition opens with the vibrancy of bergamot, raspberry, and rose, offering a luminous freshness that contrasts with oud’s profound intensity. As the fragrance evolves, pink pepper and cloves introduce a textured spiciness, bringing warmth and vitality to the heart while enhancing the character of oud—at once dark and resinous, yet enlivened by brighter facets. The base is dominated by oud, enriched with patchouli and sandalwood in a journey of contrasts: opulent yet radiant, bold yet refined. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. \"Olfactive Family: Spicy Woody Head Notes: Bergamot, Raspberry, Rose Heart Notes: Cinnamon, Pink Pepper, Cloves Base Notes: Agarwood Oil, Pathouli, Cisto Labdanum\"",
+      "notesEvidence": "Bergamot, Raspberry, Rose; Cinnamon, Pink Pepper, Cloves; Agarwood Oil, Pathouli, Cisto Labdanum",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-peonia-nobile-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/peonia-nobile/PEONIAEDPSPRAY.html",
+      "rawName": "Eau de Parfum Le Nobili Peonia Nobile",
+      "rawDescription": "Discover the sophisticated fragrance of the eau de parfum Peonia Nobile by Acqua di Parma: an elegantly sublime scent with a graceful sillage that expresses assertive femininity and sensuality. The fragrance of the eau de parfum Peonia Nobile by Acqua di Parma is inspired by the multi-faceted peony flower that is both delicate yet exuberant, and supple yet energetic. This scent opens with refreshing and slightly fruity top notes of black pepper and raspberry. Sumptuous notes of peony come together with geranium, Turkish rose and fresh freesia notes while the base of this eau de parfum is rounded off with enveloping tones of amber, patchouli and musk notes. Top Notes: Black Pepper, Raspberry Accord Heart Notes: Peony Accord, Egyptian Geranium, Freesia Accord, Turkish Rose Base Notes: Ambery Accord, Patchouli Indonesia, Musk",
+      "notesEvidence": "of black pepper and raspberry. Sumptuous notes of peony come together with geranium, Turkish rose and fresh freesia notes while the base of this eau de parfum is rounded off with enveloping tones of amber, patchouli and musk notes. Top Notes: Black Pepper, Raspberry Accord; Peony Accord, Egyptian Geranium, Freesia Accord, Turkish Rose; Ambery Accord, Patchouli Indonesia, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-quercia-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/quercia/QUERCIAEDPSPRAY.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Quercia",
+      "rawDescription": "A statuesque fragrance, Quercia evokes a morning walk through a magnificent forest of oak trees where the mysterious green scent in the air inspires a luminous yet earthy sensation. This Signatures of the Sun fragrance celebrates quercia, the oak tree, a symbol of strength and rootedness. Inspired by the earthy presence of oakmoss, the composition reimagines its depth through the luminous lens of Italian citrus. The opening is marked by the brightness of lemon, bergamot, and petitgrain, creating a vivid and invigorating start. At the heart, geranium lends a crisp floral accent, enriched by cardamom and cedarwood, which add spiced and woody facets that echo the living vitality of the forest. As the fragrance develops, patchouli and tonka bean ground the composition with warmth and lasting depth. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. Olfactive Family: Woody Aromatic Top Notes:Lemon, Bergamot, Petitgrain, Pink Pepper Heart Notes: Cardamom, Geranium, Cedarwood Base Notes:Tonka Bean, Patchouli, Oakmoss",
+      "notesEvidence": "Lemon, Bergamot, Petitgrain, Pink Pepper; Cardamom, Geranium, Cedarwood; Tonka Bean, Patchouli, Oakmoss",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-rosa-nobile-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/rosa-nobile/ROSAEDPSPRAY.html",
+      "rawName": "Eau de Parfum Le Nobili Rosa Nobile",
+      "rawDescription": "As a tribute to the \"queen of flowers\", Acqua di Parma has created the eau de parfum spray Rosa Nobile, a preciously elegant fragrance celebrating the charm of innate femininity. A delight for all senses! Discover the eau de parfum spray Rosa Nobile created by Acqua di Parma. Crafted from precious Centifolia rose buds, the Rosa Nobile scent opens with soft and vibrant notes of Sicilian mandarin, Calabrian bergamot and pepper. At the heart of this eau de parfum for women, intense and velvety accents of peony, violet and lily of the valley come together with the enveloping richness of the rose while the base is rounded by cedar wood, ambergris and musk. Top Notes: Tangerine, Calabrian Bergamot, Pepper Heart Notes: Centifolia Rose Absolute, Peony Violet Lily-of-the-valley Accord Base Notes: Musk, Virginian Cedarwood, Ambergris",
+      "notesEvidence": "Tangerine, Calabrian Bergamot, Pepper; Centifolia Rose Absolute, Peony Violet Lily-of-the-valley Accord; Musk, Virginian Cedarwood, Ambergris",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-sandalo-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/sandalo/SANDALOEDPSPRAY.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Sandalo",
+      "rawDescription": "An aromatic and opulent fragrance, Sandalo reveals the creamy richness of sandalwood from New Caledonia, one of perfumery’s most precious woods known for its velvety texture and enveloping depth. This Signatures of the Sun fragrance captures the rich notes of sandalwood derived from a rare variety of tree found only in the Indian region of Mysore. The fragrance opens with the luminous freshness of bergamot, orange, and lemon. The heart unfolds with aromatic lavender, balanced by tonka bean and the subtle nuance of cardamom. As the composition evolves, sandalwood’s deep, enveloping character becomes the focus while warm undertones linger, leaving a trail that feels both elegant and contemporary. The new transparent Signatures of the Sun fragrance bottle showcases the coloured jus and features a redesigned label. It is presented in a new hatbox with updated colour and finish. Olfactive Family: Woody Aromatic Top Notes:Bergamot, Lemon, Orange, Petitgrain Heart Notes: Lavender, Cardamom Base Notes: Sandalwood, Amber, Tonka Bean",
+      "notesEvidence": "Bergamot, Lemon, Orange, Petitgrain; Lavender, Cardamom; Sandalwood, Amber, Tonka Bean",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-yuzu-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/yuzu/YUZUEDPRP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Yuzu",
+      "rawDescription": "A sparkling and energising fragrance, Yuzu celebrates the singular character of the yuzu, considered the rarest citrus of Japan, and one of Acqua di Parma’s selections of ‘frutti d’oro’ – our golden fruits. This Signatures of the Sun fragrance captures Japan&rsquo;s rare citrus fruit in all its brilliance. Its profile is a sensory contrast&mdash;both sparklingly fresh and delicately bitter, with a unique zest that sets it apart. In this composition, yuzu&rsquo;s lively energy is illuminated by radiant bergamot and Sichuan pepper notes, creating an immediate brightness that feels vivid and dynamic. At the heart, lotus and mimosa introduce an airy floral delicacy, softened by the warm nuance of violet leaves. The base unfolds in warm, enveloping tones of musk and liquorice. Top Notes: Yuzu, Bergamot, Sichuan Pepper Heart Notes: Lotus, Mimosa, Violet Leaves, Jasmine Base Notes: Musk, Liquorice, Sandalwood",
+      "notesEvidence": "Yuzu, Bergamot, Sichuan Pepper; Lotus, Mimosa, Violet Leaves, Jasmine; Musk, Liquorice, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-zafferano-ambrosia-extrait-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/zafferano-ambrosia/ZAFFERANOAMBROSIAEDP.html",
+      "rawName": "EXTRAIT DE PARFUM SIGNATURES OF THE SUN Zafferano Ambrosia",
+      "rawDescription": "Inspired by the mythical elixir of the gods, Zafferano Ambrosia is a fragrance that captures the essence of eternity—an unmistakable composition defined by its intensity and greater concentration. A shimmering, luminous elixir heightened by the finest natural ingredients, Zafferano Ambrosia leaves an intensely singular, precious trail—a whisper of pure luxury. The fragrance is heightened by a 30% pure perfume oil concentration of precious and radiant ingredients. Zafferano Ambrosia, part of the floramber spicy olfactive family, opens with a vibrant blend of bergamot, red mandarin, and ginger notes. At its heart, orange flower nuances intertwine with saffron extract and jasmine sambac absolute, delivering a captivating floral intensity. The fragrance concludes with a deep and sensual base of patchouli accents, vanilla and amber accords. The 50ml fragrance is housed in a transparent glass bottle highlighting the colored jus with a precious decorated porcelain cap and is presented in the Maison's iconic yellow hatbox. Olfactive Family: Floramber Spicy Top Notes: Italian Red Mandarin, Calabrian Bergamot, Ginger Heart Notes: Saffron, Orange Flower, Jasmine Sambac Base Notes: Vanilla, Patchouli, Amber accord",
+      "notesEvidence": "Italian Red Mandarin, Calabrian Bergamot, Ginger; Saffron, Orange Flower, Jasmine Sambac; Vanilla, Patchouli, Amber accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "acqua-di-parma-zafferano-eau-de-parfum",
+      "url": "https://www.acquadiparma.com/en/us/zafferano/ZAFFERANOEDP.html",
+      "rawName": "EAU DE PARFUM SIGNATURES OF THE SUN Zafferano",
+      "rawDescription": "An unexpected and vibrant fragrance, Zafferano combines warm and dry notes of saffron with luminous notes of Italian golden fruits in an exquisite experience that unfolds over time. This Signatures of the Sun fragrance is an olfactory translation of the Venetian terrazzo&rsquo;s compositional technique, where precious materials such as gold, marble and Murano glass come together as an object of art. Saffron, renowned as the &lsquo;red gold&rsquo; of perfumery, is the starring ingredient, reimagined here with Italian brightness. The opening shines with mandarin, bergamot, coriander, and orange, creating a sparkling freshness that contrasts with saffron&rsquo;s dark, resinous facets. At the heart, saffron takes centre stage, its fiery and textured character softened and enriched by a floral bouquet of jasmine sambac, geranium, rose, and orange blossom. The base brings depth and sensuality with vanilla and tonka bean, whose gourmand warmth enhances saffron&rsquo;s richness, while patchouli grounds the composition with earthy intensity. Olfactive Family: Ambery Woody Top Notes: Mandarine, Bergamot, Coriander, Orange Heart Notes: Jasmine Sambac, Geranium, Rose, Saffron, Orange Blossom Base Notes: Vaniglia, Tonka Bean, Patchouli",
+      "notesEvidence": "Mandarine, Bergamot, Coriander, Orange; Jasmine Sambac, Geranium, Rose, Saffron, Orange Blossom; Vaniglia, Tonka Bean, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-untitled",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/%28untitled%29/%28untitled%29/MM046.html",
+      "rawName": "(untitled)",
+      "rawDescription": "Eau de parfum",
+      "notesEvidence": "Box Tree Green, Galbanum Essence, Bitter Orange Tree Absolu, Jasmine, Galbanum Resinoide, Lentiscus Essence, Incense, Serenolide (White Musk), Ceddar Wood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-untitled-l-eau",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/%28untitled%29/%28untitled%29-l%E2%80%99eau/MM047.html",
+      "rawName": "(untitled) l’eau",
+      "rawDescription": "Eau de toilette",
+      "notesEvidence": "Mandarin Essence, Lemon Essence, Galbanum Essence, Bucchu Essence, Spearmint Essence, Orange Flower Absolute, Galbanum Resinoide, Lentiscus Essence, Incense, Patchouli Essence, Serenolide (White Musk)",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-anguish-awe",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/anguish-awe/MM187.html",
+      "rawName": "Anguish & Awe",
+      "rawDescription": "Ch. 3",
+      "notesEvidence": "Bergamot Essence, Geranium Heart Madagascar, Rose Heart Absolute, Virginia Cedarwood Essence, Leather Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-blaze-of-stillness",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/blaze-of-stillness/MM185.html",
+      "rawName": "Blaze of Stillness",
+      "rawDescription": "Ch. 1",
+      "notesEvidence": "Bergamot Duo, Neroli Essence, Fig Accord, Orange Blossom Absolute, Indonesian Patchouli Heart, Madagascar Vanilla Absolute, Suede Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-delight-in-despair",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/delight-in-despair/MM189.html",
+      "rawName": "Delight in Despair",
+      "rawDescription": "Ch. 5",
+      "notesEvidence": "Saffron milk accord, Patchouli Duo, Cedarwood Essence, Iris Accord, Musks Overdose, Oud Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-fit-of-folly",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/fit-of-folly/MM190.html",
+      "rawName": "Fit of Folly",
+      "rawDescription": "Ch. 6",
+      "notesEvidence": "Calabrian Bergamot Heart Essence, Musks, Sandalwood Essence, Patchouli Essence, Ambery Wood Accord, Vetiver Heart",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-mutiny",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/mutiny/mutiny/MM048.html",
+      "rawName": "Mutiny",
+      "rawDescription": "Eau de parfum",
+      "notesEvidence": "Box Tree Green, Galbanum Essence, Bitter Orange Tree Absolu, Jasmine, Galbanum Resinoide, Lentiscus Essence, Incense, Serenolide (White Musk), Ceddar Wood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-afternoon-delight",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-afternoon-delight/MM150.html",
+      "rawName": "REPLICA Afternoon Delight",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Bitter almond essence, Angelica roots essence, Madeleine accord, Carrot heart, Absolu ambrette, Heart of New Caledonia sandalwood, Infusion of premium Madagascar vanilla pod, Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-at-the-barber-s",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/replica-at-the-barber-s/MM001.html",
+      "rawName": "REPLICA At the Barber's",
+      "rawDescription": "Clean & Fresh",
+      "notesEvidence": "Bigarade oil, Basil accord, Black Pepper essence, Geranium oil, Lavender essence, Rosemary oil, Tonka Bean resinoïd, Evernyl, White Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-autumn-vibes",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-autumn-vibes/MM002.html",
+      "rawName": "REPLICA Autumn Vibes",
+      "rawDescription": "Earthy & Addictive",
+      "notesEvidence": "Pink Pepper CO2 Essence, Cardamom Essence, Carrot seeds Essence, Nutmeg Essence, Olibanum Essence, Cedarwood Heart Essence, Moss Accord, Fir Balsam Absolute",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-beach-walk",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-beach-walk/MM003.html",
+      "rawName": "REPLICA Beach Walk",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Bergamote essence, Pink pepper essence, Lemon essence, Ylang ylang essence, Transluzone, Heliotrope accord, Coconut milk accord, Cedarwood essence, White Musks, Benzoin resinoïd",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-bubble-bath",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-bubble-bath/MM004.html",
+      "rawName": "REPLICA Bubble Bath",
+      "rawDescription": "Clean & Fresh",
+      "notesEvidence": "Soap Bubbles Accord, Pink Pepper essence, Bergamot essence, Lavender Flower accord, Rose Superessence, Jasmine absolute, Patchouli essence, Coconut Milk accord, White Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-by-the-fireplace",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-by-the-fireplace/MM005.html",
+      "rawName": "REPLICA By the Fireplace",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Pink Pepper essence, Orange Flower absolute, Clove Oil, Chestnut Accord, Gaïac Wood Oil, Cade Oil, Vanilla accord, Peru Balsam resinoïd, Cashmeran",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-celestial-whispers-eau-de-parfum",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/replica-celestial-whispers-eau-de-parfum/MM165.html",
+      "rawName": "REPLICA Celestial Whispers Eau de Parfum",
+      "rawDescription": "Feel protected with REPLICA Celestial Whispers, a smoky, fresh fragrance blending incense warmth and bright aldehydes. Discover on Maison Margiela.",
+      "notesEvidence": "Incense Essence: Incense lends a fiery and enveloping intensity to the fragrance. It opens in a smoky trail and then unfurls, revealing its spicy, warm and resinous facets in aromatic curls of smoke. A nod to ancient cultures, in which burning fragrant smoke was a way to connect to the celestial world through scent. The very word “perfume” evokes this origin, stemming from the Latin “per fumare”, meaning “through smoke\"., Aldehydes: Aldehydes infuse the fragrance with cool and metallic facets, echoing the luminous gleam of an armor-like shield and promising shelter. Aldehydes offer a crisp contrast to the warmth of incense, radiating an elegant, protective aura. The ingredient’s effervescent and almost citrusy zing brings brightness to Celestial Whispers’ deep, mystical character., Iris Accord, Myrrh Essence, Premium Madagascar Bourbon Vanilla Infusion, Musks, Virginia Cedarwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-chasing-sunsets",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-chasing-sunsets/MM183.html",
+      "rawName": "REPLICA Chasing Sunsets",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Mango accord, Cardamom Heart Guatemala, Sandalwood Heart New Caledonia, Vanilla Accord, Crystal Moss, Juicy Mango accord, Cardamom, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-coffee-break",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-coffee-break/MM006.html",
+      "rawName": "REPLICA Coffee Break",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Coffee accord, Red Apple accord, Lemon essence, Lavender essence, Sprearmint essence, Orange Flower absolute, Milk Mousse accord, Sandalwood essence, Cedarwood essence",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-dancing-on-the-moon",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrance-finder/replica-dancing-on-the-moon/MM153.html",
+      "rawName": "REPLICA DANCING ON THE MOON",
+      "rawDescription": "Eau de Parfum",
+      "notesEvidence": "Moon Flower, Iris Accord, Sambac Jasmine, Frangipani Tree, Cashmeran, Accord of Ambregris, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-flower-market",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-flower-market/MM007.html",
+      "rawName": "REPLICA Flower Market",
+      "rawDescription": "Floral & Delicate",
+      "notesEvidence": "Green leaves accord, Freesia accord, Sambac Jasmine absolute Grandiflorum Jasmine absolute, Rose from Grasse absolute, Tuberose absolute, Peach accord, Cedarwood essence Oak moss accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-flying",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrance-finder/replica-flying/MM152.html",
+      "rawName": "REPLICA Flying",
+      "rawDescription": "Eau de Parfum",
+      "notesEvidence": "Bergamot essence, Petit grain essence, Orange blossom, Flower absolute, Almond flower, Bigarade, Ylang extra essence, Neroli essence, White Musk, Moss",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-from-the-garden",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-from-the-garden/MM135.html",
+      "rawName": "REPLICA From the Garden",
+      "rawDescription": "Earthy & Fresh",
+      "notesEvidence": "Green Mandarin Essence, Grapefruit Essence, Blackcurrant Accord, Tomato Leaf Accord, Geranium Bourbon Heart Madagascar, Rose Accord, Patchouli Indonesia, Cristal Moss, White Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-ideal-one",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-ideal-one/MM164.html",
+      "rawName": "REPLICA Ideal One",
+      "rawDescription": "Eau de Parfum",
+      "notesEvidence": "",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-jazz-club",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-jazz-club/MM008.html",
+      "rawName": "REPLICA Jazz Club",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Pink pepper essence, Primofiore lemon oil, Neroli oil, Rum absolute, Clary sage oil, Java vetiver oil, Styrax resin, Tobacco leaf absolute, Vanilla bean CO2",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-lazy-sunday-morning",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-lazy-sunday-morning/MM009.html",
+      "rawName": "REPLICA Lazy Sunday Morning",
+      "rawDescription": "Clean & Fresh",
+      "notesEvidence": "Pear accord, Lily of the valley accord, Aldehydes, Iris accord, Rose absolute, Orange flower accord, Indonesian patchouli oil, Ambrette seeds absolute, White musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-lost-eden-eau-de-parfum",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-collection/replica-fantasies-eau-de-parfum/replica-lost-eden-eau-de-parfum-100ml/MM192.html",
+      "rawName": "REPLICA Lost Eden Eau de Parfum 100ml",
+      "rawDescription": "Bite the forbidden fruit with REPLICA Lost Eden Eau de Parfum, an ambery woody scent of apple, vanilla and smoky oud. Discover on Maison Margiela.",
+      "notesEvidence": "Apple, Vanilla, Oud Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-matcha-meditation",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-matcha-meditation/MM010.html",
+      "rawName": "REPLICA Matcha Meditation",
+      "rawDescription": "Floral & Delicate",
+      "notesEvidence": "Bergamot essence, Mandarin essence, Green tea accord, Orange Flower absolute, Jasmine accord, Matcha accord, Benzoin absolute, Moss accord, White Chocolate accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-never-ending-summer",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/replica-never-ending-summer/MM163.html",
+      "rawName": "Replica Never-Ending Summer",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Spritz accord, Bitter Orange, Pepper duet, Earl Grey accord, Cardamome heart, Muscade Essence, Cashmeran, Vanilla Accord, Peru Balsam Resinoïd, Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-on-a-date",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-on-a-date/MM086.html",
+      "rawName": "REPLICA On a Date",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Black Currant Liquor Accord, Bergamot Oil, Pink Pepper Oil, Isparta Rose Petal Essence*, Geranium Oil, Davana Oil, Patchouli Essence*, Vetiver Oil, Moss Accord, Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-sailing-day",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-sailing-day/MM011.html",
+      "rawName": "REPLICA Sailing Day",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Aquatic accord, Aldehydes accord, Juniper essence, Coriander essence, Iris absolute, Rose superessence, Red Seaweed essence, Ambergris accord, Ambery wood accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-soul-of-the-forest",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrance-finder/replica-soul-of-the-forest/MM151.html",
+      "rawName": "REPLICA Soul of the Forest",
+      "rawDescription": "Eau de Parfum",
+      "notesEvidence": "Moss accord, Patchouli Oil Indonesia, Atlas Cedarwood oil",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-springtime-in-a-park",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-springtime-in-a-park/MM012.html",
+      "rawName": "REPLICA Springtime in a Park",
+      "rawDescription": "Floral & Delicate",
+      "notesEvidence": "Pear Accord, Bergamot Essence, Blackcurrant Accord, Lily of the Valley Accord, Jasmine Absolute, Rose Damascena Absolute, Musks Accord, Vanilla Accord, Ambrox®",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-under-the-lemon-trees",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-under-the-lemon-trees/MM013.html",
+      "rawName": "REPLICA Under the Lemon Trees",
+      "rawDescription": "Sunny & Invigorating",
+      "notesEvidence": "Kalamansi Lime Accord, Petit Grain Essence, Cardamom Essence, Coriander Essence, Mate Absolute, Green Tea Extract, Cedarwood Essence, Cistus Absolute, Musks",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-under-the-stars",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-under-the-stars/MM117.html",
+      "rawName": "REPLICA Under the Stars",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Black Pepper Essence, Cinnamon Leaves Essence, Cypriol Essence, Virginian Cedarwood Essence, Labdanum Resinoid, Oud Infusion, Leather Accord, Black Pepper, Labdanum",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-up-at-dawn",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/by-sensation/floral-delicate/replica-up-at-dawn/MM184.html",
+      "rawName": "REPLICA Up at Dawn",
+      "rawDescription": "Awaken romance with REPLICA Up at Dawn. Rose absolute, pink pepper, and moss capture secret encounters at daybreak. Discover Maison Margiela.",
+      "notesEvidence": "Pink pepper, Soil accord, Elemi oil, Rose heart absolute, Powdery orris, Ambrette absolute Guatemala, Musks, Patchouli-mossy woodiness, Cashmeran",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-when-the-rain-stops",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-when-the-rain-stops/MM014.html",
+      "rawName": "REPLICA When the Rain Stops",
+      "rawDescription": "Clean & Fresh",
+      "notesEvidence": "Bergamot oil, Vegetal accord, Pink Pepper essence, Aquatic accord, Isparta Rose Petal essence, Jasmine Grandiflorum superinfusion, Pine needle oil, Patchouli Bali essence, Moss accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-replica-whispers-in-the-library",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-whispers-in-the-library/MM015.html",
+      "rawName": "REPLICA Whispers in the Library",
+      "rawDescription": "Warm & Cozy",
+      "notesEvidence": "Pink Pepper essence, Cypriol essence, Tonka Bean absolute, Benzoin Siam resinoîd, Vanilla absolute, Cedarwood essence, Vetiver essence",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-silent-fury",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/silent-fury/MM186.html",
+      "rawName": "Silent Fury",
+      "rawDescription": "Ch. 2",
+      "notesEvidence": "Cardamom Heart Guatemala, Tobacco Accord, Virginia Cedarwood Essence, Cistus Absolute",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "maison-margiela-tender-defiance",
+      "url": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/tender-defiance/MM188.html",
+      "rawName": "Tender Defiance",
+      "rawDescription": "Ch. 4",
+      "notesEvidence": "Anise Oil, Fir Balsam Heart, Liquorice Accord, Ambery Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-a-kiss-of-bliss-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065184061?fields=FULL",
+      "rawName": "A KISS OF BLISS",
+      "rawDescription": "Spritz those blues away with bergamot and green clover. Musk and rose sing from the hilltops: would one like to join? An eau de parfum borne from sunny days to have you dancing all night long.",
+      "notesEvidence": "Green Clover, Matcha Accord, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-a-london-dandy-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223847?fields=FULL",
+      "rawName": "A LONDON DANDY",
+      "rawDescription": "Endless nights in Soho begin with a whisky. From the barrel, on the rocks. Toes tap to a medley of raspberry and bergamot. Now for the bass line: ambrox, oak, cedarwood and smoke. Will you take another glass?",
+      "notesEvidence": "Cedarwood, Oakwood, Whisky Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-artemisia-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223834?fields=FULL",
+      "rawName": "ARTEMISIA",
+      "rawDescription": "The goddess of the hunt arches her bow, and the forest quivers in anticipation. Lush nectarine, jasmine and violet swim above caramel and creamy vanilla. An eau de parfum sung like a hymn on the skin.",
+      "notesEvidence": "Nectarine, Vanilla Accord, Jasmine Tea",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-babylon-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225907?fields=FULL",
+      "rawName": "BABYLON",
+      "rawDescription": "Den of iniquity, or majestic wonder of the ancient world? No matter – Babylon’s scent is simply divine. Warm vanilla, distinguished cedar and a decadent saffron accord. Some mysteries are best left unsolved.",
+      "notesEvidence": "Cypriol, Saffron Accord, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-blenheim-bouquet-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173477?fields=FULL",
+      "rawName": "BLENHEIM BOUQUET",
+      "rawDescription": "What-ho! As dry and fresh as the best gin - or the best of British humour. Lemon, black pepper and pine. This eau de toilette was first created for the Duke of Marlborough, and by jove it shows.",
+      "notesEvidence": "Lemon, Lavender, Pine",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-bluebell-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223836?fields=FULL",
+      "rawName": "BLUEBELL",
+      "rawDescription": "If you go down to the woods today... a fragrant carpet of bluebells awaits. Breathe deep. Citrus, hyacinth, clove. An eau de toilette reminiscent of childhood escapades in the fresh, dewy spring.",
+      "notesEvidence": "Citrus Accord, Hyacinth, Clove",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-bold-blend-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065229593?fields=FULL",
+      "rawName": "BOLD BLEND",
+      "rawDescription": "Why play it safe? Peppermint jumps. Black pepper jolts. Palo santo pushes boundaries you never knew you had. Climb higher with violet leaf and clary sage with a scent that says yes (before you overthink it).",
+      "notesEvidence": "Peppermint, Palo Santo Accord, Violet Leaf",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-cairo-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225908?fields=FULL",
+      "rawName": "CAIRO",
+      "rawDescription": "The sun rising over Cairo brings warm spice. Soon, all is life. Damascena rose and a saffron accord bloom above sensual patchouli. This city’s eau de parfum is ancient, but born anew each day.",
+      "notesEvidence": "Vanilla, Rose, Saffron Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-castile-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065161333?fields=FULL",
+      "rawName": "CASTILE",
+      "rawDescription": "A warm Mediterranean breeze bears the scent of orange blossom down a hillside. Neroli spills sun-born freshness a smile spreads involuntarily across one's face. Spanish summer, in an eau de toilette.",
+      "notesEvidence": "Petitgrain, Orange Blossom, Precious Woods",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-changing-constance-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173423?fields=FULL",
+      "rawName": "CHANGING CONSTANCE",
+      "rawDescription": "Constance is what one might call A Very Modern Woman. She has no regard for custom, and does exactly as she likes. Cool cardamom, hot pimento, salted caramel - her contrary perfume breaks every rule.",
+      "notesEvidence": "Cardamom, Salted Caramel Accord, Tobacco Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-changing-constance-intense-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065242004?fields=FULL",
+      "rawName": "Changing Constance Intense",
+      "rawDescription": "Intensely intellectual. Intensely influential. Constance has redefined rebellion, unapologetically so. Salted caramel, with a sharper edge. Pimento flares next to spicy saffron. Rich in knowledge, richer in scent. An intense iteration of Changing Constance, reimagined with deeper, darker facets.",
+      "notesEvidence": "Saffron, Pimento, Salted Caramel",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-daphne-bouquet-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065207524?fields=FULL",
+      "rawName": "DAPHNE BOUQUET",
+      "rawDescription": "A fragrant folklore of blackcurrant leaf and daphne accord burst with joyful radiance. Spring awakens, vibrant yet elegant, and brings with it the verdant caress of moss. An eau de parfum created in collaboration with Highgrove Gardens. Inspired by the daphne flower which blooms in Highgrove Gardens, the private residences of His Majesty King Charles III, and created in support of The King’s Foundation. 10% of proceeds shall be donated to the Foundation to help fund the charity’s exciting training and educational programs.",
+      "notesEvidence": "Blackcurrant Accord, Daphne flower Accord, Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-eau-the-audacity-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065184060?fields=FULL",
+      "rawName": "EAU THE AUDACITY",
+      "rawDescription": "A bottle of boldness to cast off the shackles of shyness. Audacious orange blossom surprises vanilla and incense how fancy! Spritz sparingly (or not – we dare you).",
+      "notesEvidence": "Black Pepper, Incense, Vanilla",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-elisabethan-rose-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223837?fields=FULL",
+      "rawName": "ELISABETHAN ROSE",
+      "rawDescription": "Behold the famous Tudor rose - the flower of England. Inspired by the coming together of houses York and Lancaster, this airy eau de parfum is a harmonious union of rose, hazelnut leaf and vetiver.",
+      "notesEvidence": "Hazelnut Leaf Accord, Rose Damascena, Vetiver Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-empressa-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225906?fields=FULL",
+      "rawName": "EMPRESSA",
+      "rawDescription": "The Empressa leaves an impression. Her eau de parfum is laced with peach, vanilla and shimmering blood orange, as bright and stirring as the dawn. Her smile? Warm, lustrous, and unforgettable.",
+      "notesEvidence": "Peach, Patchouli, Bergamot",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-endymion-concentre-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223838?fields=FULL",
+      "rawName": "ENDYMION CONCENTRÉ",
+      "rawDescription": "Classical elegance befitting of Zeus's most handsome son. An intensified version of the cologne, with a rich, dry leather accord. Who can resist a man such as this?",
+      "notesEvidence": "Lavender, Suede, Leather",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-fortuitous-finley-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065200469?fields=FULL",
+      "rawName": "Fortuitous Finley",
+      "rawDescription": "A fortuitous encounter of spice and leather thrives under Finley's touch. Violet leaf blooms next to cardamom in oh-so capable hands. Pistachio prospers with passion. A stable scent for a wild horse.",
+      "notesEvidence": "Pistachio, Violet Leaf, Leather",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-halfeti-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225962?fields=FULL",
+      "rawName": "HALFETI",
+      "rawDescription": "So this is love. An intoxicating, mysterious fragrance: vigorous grapefruit, oud accord, Levantine spice and rose tangle in the moonlight. But what’s that upon the riverbank? Could it be the fabled black rose?",
+      "notesEvidence": "Bergamot, Rose, Oud Accord",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-halfeti-leather-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225963?fields=FULL",
+      "rawName": "HALFETI LEATHER",
+      "rawDescription": "Even us oh-so-stoic Brits can't resist the exotic delights found here in Halfeti. Bold bergamot bustles leather and oud through the haze of the bazaar. The iconic fragrance - but not as one knows it.",
+      "notesEvidence": "Incense, Plum, Bergamot",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-hammam-bouquet-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065161332?fields=FULL",
+      "rawName": "HAMMAM BOUQUET",
+      "rawDescription": "The luxurious scent of a bygone era. (Our very first fragrance, no less.) It's 1872, and in the Turkish baths of Mayfair, heady lavender, rose and sandalwood rub shoulders. Pass me a towel, old chap.",
+      "notesEvidence": "Lavender, Orris, Amber",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-highgrove-bouquet-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065184049?fields=FULL",
+      "rawName": "HIGHGROVE BOUQUET",
+      "rawDescription": "In Summer, Highgrove Gardens hum with a smell often described as earthly sunshine. The grass bows to weeping silver lime, mimosa, and cedar. An eau de parfum created in collaboration with Highgrove Gardens.",
+      "notesEvidence": "Silver Lime Blossom, Mimosa, Cedar",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-juniper-sling-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065227797?fields=FULL",
+      "rawName": "JUNIPER SLING",
+      "rawDescription": "Anyone for gin? A juniper burst of freshness. Teasing angelica and black pepper. Warm spice and warm hearts. This eau de toilette is a complex cocktail. Better make it a double.&nbsp",
+      "notesEvidence": "juniper berry, vetiver, black pepper",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-lily-of-the-valley-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223845?fields=FULL",
+      "rawName": "LILY OF THE VALLEY",
+      "rawDescription": "Lacey leaves. Dappled light. Green, clean, wholesome. Lily of the Valley is as fresh and optimistic as the morning dew, grounded by notes of bergamot and sandalwood. A timeless eau de toilette.",
+      "notesEvidence": "Bergamot, Sandalwood, Lily of the Valley",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-liquid-love-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065184058?fields=FULL",
+      "rawName": "LIQUID LOVE",
+      "rawDescription": "A passionate eau de parfum to set hearts a-flutter. Spicy rushes of pink pepper, ginger and turmeric lock in fiery embrace with chilli and musk. Be warned: one spritz too many may cause swooning.",
+      "notesEvidence": "Ginger, Rose, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-luna-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223840?fields=FULL",
+      "rawName": "LUNA",
+      "rawDescription": "The Moon Goddess’ bath is as soothing as it is seductive, much like her eau de toilette. It shines with orange, jasmine, soft rose and fir balsam. Relax. Sink in. Surrender has never felt so sweet.",
+      "notesEvidence": "Bergamot, Jasmine Accord, Fir Balsam",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-much-ado-about-the-duke-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173408?fields=FULL",
+      "rawName": "MUCH ADO ABOUT THE DUKE",
+      "rawDescription": "The handsome young Duke's peppery rose fragrance sets hearts aflutter- but not the ones you might think. His wife, the most coveted girl in London, seems not to interest him at all. Fancy that.",
+      "notesEvidence": "Pink Pepper, Gin, Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-opus-1870-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223842?fields=FULL",
+      "rawName": "OPUS 1870",
+      "rawDescription": "A masterpiece, of course. Classic, without ever being de rigueur. A delicate waft of incense meets invigorating yuzu - a bracing, brilliant fragrance, and not a bit heavy.",
+      "notesEvidence": "Yuzu Accord, Cedarwood, Incense",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-penhaligon-s-alula-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065225849?fields=FULL",
+      "rawName": "PENHALIGON'S ALULA",
+      "rawDescription": "Vanilla winds whisper across the horizon. Plum. Patchouli. Palms reach skyward, taller than incense, next to a monolith of spice and tobacco. A sweeping desert of saffron, born of sand and drenched in sky.",
+      "notesEvidence": "Plum, Incense, Vanilla",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-sartorial-eau-de-toilette",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065229708?fields=FULL",
+      "rawName": "SARTORIAL",
+      "rawDescription": "A dapper scent inspired by the workrooms of Savile Row. Cardamon and leather scent every thread, steam and lavender irons out the creases. Sharp as a suit, vanilla cuts a classic silhouette with tonka bean.",
+      "notesEvidence": "Cardamon, Lavender, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-solaris-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223846?fields=FULL",
+      "rawName": "SOLARIS",
+      "rawDescription": "Sensational. Generous. Warming. An ode to the sun, reaching through time and space. A Zenith-like, lively citrus beams down to blend with powerful blackcurrant. Cedar, sandalwood and vanilla creates an eau de parfum with uplifting strength and celestial grace.",
+      "notesEvidence": "Blackcurrant, Ylang Ylang, Cedarwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-sports-car-club-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065210830?fields=FULL",
+      "rawName": "SPORTS CAR CLUB",
+      "rawDescription": "Cruising country lanes, peppered with cypress. Eucalyptus breezes in through open windows. Patchouli on the passenger side; this is what Sunday afternoons are for.",
+      "notesEvidence": "Pink Pepper, Eucalyptus, Patchouli",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-terrible-teddy-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173441?fields=FULL",
+      "rawName": "TERRIBLE TEDDY",
+      "rawDescription": "Teddy lives for the thrill of the chase, ensnaring unsuspecting hearts with his scent of leather, incense and ambroxan. A smooth operator, his sights are trained on Helen... until he meets the Duke.",
+      "notesEvidence": "Incense, Leather, Vetiver",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-bewitching-yasmine-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173403?fields=FULL",
+      "rawName": "THE BEWITCHING YASMINE",
+      "rawDescription": "Yasmine’s sights are set on London – and a suitable match. Her amber fragrance is a voluptuous affair: jasmine, incense, oud accord. A celebration of all that is gloriously sensual. Who could resist?",
+      "notesEvidence": "Coffee, Jasmine, Vanilla",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-blazing-mister-sam-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173422?fields=FULL",
+      "rawName": "THE BLAZING MISTER SAM",
+      "rawDescription": "An American abroad, with all the cocky confidence you might expect. Hot and cold spices mingle over dry patchouli and creamy cedar in his eau de parfum. No one can quite resist Sam’s charms. Yeehaw!",
+      "notesEvidence": "Black Pepper, Cardamom, Cedarwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-blazing-mister-sam-intense-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065242003?fields=FULL",
+      "rawName": "The Blazing Mister Sam Intense",
+      "rawDescription": "Mister Sam was never one for caution. Take a risk on a darker scent: patchouli ignites in a blaze of plum liquor and tobacco. Ready to roll the dice? An intense iteration of The Blazing Mister Sam, reimagined with deeper, darker facets.",
+      "notesEvidence": "Plum Liquor, Leather, Tobacco",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-coveted-duchess-rose-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173409?fields=FULL",
+      "rawName": "THE COVETED DUCHESS ROSE",
+      "rawDescription": "Rose's coy eau de parfum conceals something more sensual - a hint of musky wood. Alas, the Duke is off gallivanting while his sweet young bride aches with desire. Won't someone (anyone) release her?",
+      "notesEvidence": "Mandarin, Rose Centifolia, Vanilla",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-coveted-duchess-rose-intense-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065242002?fields=FULL",
+      "rawName": "The Coveted Duchess Rose Intense",
+      "rawDescription": "She was always admired. Now, she is desired. A darker rose unfurls, steeped in rich vanilla and amber’s golden glow. The Duchess writes in secrets and seals with scent. This is innocence, lost. An intense iteration of The Coveted Duchess Rose, reimagined with deeper, darker facets.",
+      "notesEvidence": "Vanilla, Rose, Amber",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-cut-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065218206?fields=FULL",
+      "rawName": "THE CUT",
+      "rawDescription": "A fashionable fougère tailored to precision. First, a stitch of mint is threaded to fir balsam, expertly sewn with cypress and cedar. Clary sage swaggers down Savile Row to a round of lavender applause.",
+      "notesEvidence": "Mint, Fir Balsam, CYPRESS",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-favourite-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065223844?fields=FULL",
+      "rawName": "THE FAVOURITE",
+      "rawDescription": "Waiting won't do for this lady. She knows exactly what goes on behind Palace doors, and her golden mimosa sways society's opinion. Her majestic scent of iris and musk greets with a darling smile as she begins to emerge on a sandalwood stage.",
+      "notesEvidence": "Violet Leaf, Mimosa, Musk",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-inimitable-william-penhaligon-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065164054?fields=FULL",
+      "rawName": "THE INIMITABLE WILLIAM PENHALIGON",
+      "rawDescription": "I say, Mr Penhaligon himself! He enters in a vetiver haze - warm, fresh and earthy. With a scent this good, there's no wonder he's the only trusted perfumer of High Society's ladies and gents.",
+      "notesEvidence": "Incense, Vetiver, Ginger",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-manoeuvres-of-the-baroness-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065228443?fields=FULL",
+      "rawName": "The Manoeuvres of the Baroness",
+      "rawDescription": "Collector of secrets and quiet conspiracies, the Baroness has always ruled from the shadows. Orange blossom sparkles with influence next to Chantilly. A whispered order of sandalwood. She doesn’t outrun danger; she outsmarts it.",
+      "notesEvidence": "Orange Blossom, Chantilly, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-omniscient-mister-thompson-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065171067?fields=FULL",
+      "rawName": "THE OMNISCIENT MISTER THOMPSON",
+      "rawDescription": "Serving smoky, rum-like and leather hints calmed by vanilla and sesame milk, Mr Thompson is reassuring at every turn – yet a master in the art of spying. As for what the butler saw… well, he never forgets, but is ever discrete. All the best butlers keep your secrets…",
+      "notesEvidence": "Pink Pepper, Orris, Sesame Seeds",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-revenge-of-lady-blanche-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173407?fields=FULL",
+      "rawName": "THE REVENGE OF LADY BLANCHE",
+      "rawDescription": "The dangerously charming Lady Blanche wields her beauty like a weapon. The victim? Her poor oblivious husband. Fresh yet spicy. Floral and woody. Golly! This eau de parfum is criminally good.",
+      "notesEvidence": "Daffodil, Orris, Sandalwood",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-tragedy-of-lord-george-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065173406?fields=FULL",
+      "rawName": "THE TRAGEDY OF LORD GEORGE",
+      "rawDescription": "Do come in, I’m sure we’ve met before... Noble patriarch, paragon of masculine elegance, Lord George welcomes with a scent of shaving soap and warming rum. But what secrets hide behind tradition?",
+      "notesEvidence": "Ambrox, Rum, Tonka Bean",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-tragedy-of-lord-george-intense-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065242001?fields=FULL",
+      "rawName": "The Tragedy of Lord George Intense",
+      "rawDescription": "Tradition stands tall. Yet something stirs beneath. Rum enriched. Chocolate darkened with tonka. Vetiver smoulders into the late hours. Behind closed doors, Lord George reveals his secrets. An intense iteration of The Tragedy of Lord George, reimagined with deeper, darker facets.",
+      "notesEvidence": "Chocolate, Vetiver, Rum",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-the-world-according-to-arthur-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065167748?fields=FULL",
+      "rawName": "THE WORLD ACCORDING TO ARTHUR",
+      "rawDescription": "Arthur sheaths his silver spoon and words like a sword. Now, fresh from the East, he's mastered sage wisdom. So, that devil Lord George best keep his brother sweet. When incensed, he breathes fire.",
+      "notesEvidence": "Incense, Ambrette Firabs, Tonka Bean Absolute",
+      "retrievedAt": "2026-12-03"
+    },
+    {
+      "id": "penhaligons-vra-vra-vroom-eau-de-parfum",
+      "url": "https://api.penhaligons.com/puigcommercewebservices/v2/penhaligonsUkSpSite/products/000000000065184062?fields=FULL",
+      "rawName": "VRA VRA VROOM",
+      "rawDescription": "Dash it all and make haste! An energetic blast of mandarin and magnolia, enthusiastic spoonfuls of osmanthus absolute. Spritz your way to success. Nothing shall stop one now.",
+      "notesEvidence": "Apricot, Osmanthus, Leather",
+      "retrievedAt": "2026-12-03"
+    }
+  ]
+}

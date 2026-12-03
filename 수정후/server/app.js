@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { AppError, createGeminiRecommender, DEFAULT_MODEL, isKeyConfigured } from './gemini.js';
 import { perfumes, families } from './catalog.js';
+import { parsePreviousIds, selectCandidates } from './candidatePool.js';
 
 const LIMIT = 5 * 1024 * 1024;
 export function hasImageSignature(file) {
@@ -22,7 +23,7 @@ export function createApp({ apiKey = '', model = DEFAULT_MODEL, recommend = crea
   app.get('/api/health', (req, res) => res.json({ ok: true, keyConfigured: isKeyConfigured(apiKey) }));
   const upload = multer({
     storage: multer.memoryStorage(),
-    limits: { fileSize: LIMIT, files: 1, fields: 3, fieldSize: 6000 },
+    limits: { fileSize: LIMIT, files: 1, fields: 3, fieldSize: 24000 },
     fileFilter(req, file, cb) {
       cb(['image/jpeg', 'image/png', 'image/webp'].includes(file.mimetype) ? null : new AppError(400, 'INVALID_FILE', 'JPG, PNG, WEBP 이미지 파일을 선택해 주세요.'), true);
     },
@@ -39,11 +40,14 @@ export function createApp({ apiKey = '', model = DEFAULT_MODEL, recommend = crea
       if (family && !families.includes(family)) throw new AppError(400, 'INVALID_FAMILY', '목록에서 향의 종류를 선택해 주세요.');
       if (req.file && !hasImageSignature(req.file)) throw new AppError(400, 'INVALID_IMAGE', '정상적인 JPG, PNG, WEBP 사진인지 확인해 주세요.');
       if (inFlight >= 3) throw new AppError(429, 'SERVER_BUSY', '다른 추천을 처리 중이에요. 잠시 후 다시 시도해 주세요.');
-      const candidates = family ? perfumes.filter((p) => p.family.includes(family)) : perfumes;
+      let previousIds;
+      try { previousIds = parsePreviousIds(req.body?.previousIds); }
+      catch { throw new AppError(400, 'INVALID_HISTORY', '이전 추천 정보 형식을 확인해 주세요.'); }
+      const { candidates, noveltyNote } = selectCandidates(perfumes, previousIds);
       inFlight++;
       try {
         const result = await recommend({ moodText: text, image: req.file, family, candidates });
-        res.set('Cache-Control', 'no-store').json(result);
+        res.set('Cache-Control', 'no-store').json({ ...result, noveltyNote });
       } finally { inFlight--; }
     } catch (error) { next(error); }
   });
