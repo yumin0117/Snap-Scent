@@ -3,13 +3,26 @@ import { describe, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import { GoogleGenAI } from '@google/genai';
 import { createApp } from '../server/app.js';
-import { buildGeminiRequest, createGeminiRecommender, validateGeminiResult } from '../server/gemini.js';
+import { buildGeminiRequest, createGeminiClient, createGeminiRecommender, DEFAULT_MODEL, validateGeminiResult } from '../server/gemini.js';
 import { perfumes } from '../server/catalog.js';
 
 const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
 
 describe('입력부터 Gemini 요청까지', () => {
+  it('실제 SDK가 멀티모달 요청을 v1beta로 직렬화하고 무료 등급 지원 모델을 사용한다', async () => {
+    const fetch = vi.fn(async () => new Response(JSON.stringify({ id: 'offline-interaction', object: 'interaction', status: 'completed', model: DEFAULT_MODEL, steps: [{ type: 'model_output', content: [{ type: 'text', text: JSON.stringify(aiData) }] }] }), { status: 200, headers: { 'content-type': 'application/json' } }));
+    vi.stubGlobal('fetch', fetch);
+    const recommend = createGeminiRecommender({ client: createGeminiClient('offline-test') });
+    const result = await recommend({ moodText: '숲', image: { buffer: png, mimetype: 'image/png' }, candidates: perfumes });
+    const [request, options] = fetch.mock.calls[0];
+    expect(request.url || String(request)).toContain('/v1beta/interactions');
+    const payload = request instanceof Request ? await request.json() : JSON.parse(options.body);
+    expect(payload.model).toBe('gemini-3.1-flash-lite');
+    expect(payload.input[1].data).toBe(png.toString('base64'));
+    expect(payload.store).toBe(false);
+    expect(result.source).toBe('gemini');
+  });
   it('키가 없어도 실행되며, 추천에 고정 결과를 대신 반환하지 않는다', async () => {
     const app = createApp({ apiKey: 'api 키 입력' });
     expect((await request(app).get('/api/health')).body).toEqual({ ok: true, keyConfigured: false });
@@ -17,6 +30,13 @@ describe('입력부터 Gemini 요청까지', () => {
     expect(response.status).toBe(503);
     expect(response.body.error.code).toBe('API_KEY_REQUIRED');
     expect(response.body.recommendations).toBeUndefined();
+  });
+  it('무료 한도 초과 응답을 SDK가 자동으로 재시도하지 않는다', async () => {
+    const fetch = vi.fn(async () => new Response(JSON.stringify({ error: { code: 429, status: 'RESOURCE_EXHAUSTED', message: 'Quota exceeded' } }), { status: 429, headers: { 'content-type': 'application/json' } }));
+    vi.stubGlobal('fetch', fetch);
+    const recommend = createGeminiRecommender({ client: createGeminiClient('offline-test') });
+    await expect(recommend({ moodText: '숲', candidates: perfumes })).rejects.toMatchObject({ code: 'AI_BUSY' });
+    expect(fetch).toHaveBeenCalledTimes(1);
   });
   it.each([
     ['', '', 'EMPTY_INPUT'], ['가'.repeat(1001), '', 'TEXT_TOO_LONG'], ['꽃향', 'unknown', 'INVALID_FAMILY'],
@@ -87,5 +107,9 @@ describe('입력부터 Gemini 요청까지', () => {
   it('SDK 실패 시 키나 원본 오류를 사용자에게 노출하지 않는다', async () => {
     const recommend = createGeminiRecommender({ client: { interactions: { create: async () => { throw Object.assign(new Error('SECRET_KEY'), { status: 403 }); } } } });
     await expect(recommend({ moodText: '숲', candidates: perfumes })).rejects.toMatchObject({ code: 'API_ACCESS_ERROR', status: 503 });
+  });
+  it.each([[400, 'AI_REQUEST_REJECTED'], [404, 'AI_MODEL_UNAVAILABLE'], [429, 'AI_BUSY']])('Gemini 상태 %i의 원인을 구분한다', async (status, code) => {
+    const recommend = createGeminiRecommender({ client: { interactions: { create: async () => { throw Object.assign(new Error('PRIVATE_PROVIDER_ERROR'), { status }); } } } });
+    await expect(recommend({ moodText: '숲', candidates: perfumes })).rejects.toMatchObject({ code });
   });
 });

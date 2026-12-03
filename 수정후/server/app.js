@@ -3,7 +3,7 @@ import multer from 'multer';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { AppError, createGeminiRecommender, isKeyConfigured } from './gemini.js';
+import { AppError, createGeminiRecommender, DEFAULT_MODEL, isKeyConfigured } from './gemini.js';
 import { perfumes, families } from './catalog.js';
 
 const LIMIT = 5 * 1024 * 1024;
@@ -15,7 +15,7 @@ export function hasImageSignature(file) {
   return false;
 }
 
-export function createApp({ apiKey = '', model = 'gemini-4-hydrogen', recommend = createGeminiRecommender({ apiKey, model }) } = {}) {
+export function createApp({ apiKey = '', model = DEFAULT_MODEL, recommend = createGeminiRecommender({ apiKey, model }) } = {}) {
   const app = express();
   app.disable('x-powered-by');
   app.use((req, res, next) => { res.set('X-Content-Type-Options', 'nosniff'); next(); });

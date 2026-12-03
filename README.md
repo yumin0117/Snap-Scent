@@ -24,11 +24,13 @@
 
 ```dotenv
 GEMINI_API_KEY="api 키 입력"
-GEMINI_MODEL=gemini-4-hydrogen
+GEMINI_MODEL=gemini-3.1-flash-lite
 PORT=3001
 ```
 
 키는 **서버의 `.env`에만** 넣습니다. `.env`는 Git에서 제외됩니다. `VITE_` 환경 변수나 React 소스에 실제 키를 넣지 마세요. 모델을 사용할 수 없으면 본인 계정에서 지원하는 이미지·텍스트·JSON 응답 모델로 `GEMINI_MODEL`을 바꾸세요. 개발 환경은 API 3001번 포트를 사용하므로 위 포트 설정을 유지하세요.
+
+기본 모델 `gemini-3.1-flash-lite`는 사진·텍스트·JSON 응답을 지원하며 [공식 무료 등급](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite#pricing)이 있습니다. 무료로 사용하려면 Google AI Studio에서 **Free Tier 프로젝트의 키**를 사용하세요. 실제 과금 등급은 Google 프로젝트의 설정에 따라 결정되므로 코드의 모델명만으로 과금 여부를 바꾸지는 않습니다. 한도 초과 시 자동 재요청이나 다른 모델로 전환하지 않고 안내합니다.
 
 ## 확인과 제출
 

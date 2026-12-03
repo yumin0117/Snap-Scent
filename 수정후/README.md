@@ -26,6 +26,8 @@
 
 사진을 분석하면 사용자가 직접 작성한 느낌과 함께 반영합니다. 후보는 등록된 8개 제품 안에서 선택하므로 전 세계 모든 제품을 검색하는 서비스는 아닙니다. 선택한 향 종류에 해당하는 제품이 적으면 1~2개가 나올 수도 있습니다. 제품 데이터는 기존 과제에서 옮긴 설명이며 실시간 재고·가격을 조회하지 않습니다.
 
+기본 모델은 무료 등급을 지원하는 `gemini-3.1-flash-lite`입니다. 현재 사용한 멀티모달 input 형식에 맞춰 SDK의 API 버전을 `v1beta`로 명시합니다. SDK 기본 버전인 `v1`에 이 입력 형식을 그대로 보내면 400 오류가 발생합니다. [API 버전 설정](https://aistudio.google.com/api-reference/api-versions#configure-api-version)
+
 ## 파일 구조
 
 ```text
@@ -58,6 +60,6 @@ tests/                    API와 React 동작 검사
 
 ## 검증 범위
 
-`npm test`는 네트워크 대신 모의 Gemini 응답을 사용해 사진·텍스트 전달, 향 종류 필터, 잘못된 입력과 응답, 키 미입력, 결과 렌더링, 비교 표, 요청 취소를 검사합니다. `npm run build`로 실제 배포 파일을 생성합니다. 실제 키로 Gemini를 호출하는 검증은 본인의 키를 입력한 뒤 진행해야 합니다.
+`npm test`는 네트워크 대신 모의 Gemini 응답을 사용해 사진·텍스트 전달, 향 종류 필터, 잘못된 입력과 응답, 키 미입력, 결과 렌더링, 비교 표, 요청 취소를 검사합니다. 실제 SDK의 HTTP 요청도 모의 전송으로 확인해 `v1beta` 경로를 검증합니다. `npm run build`로 실제 배포 파일을 생성합니다. 실제 키로 호출하는 테스트는 자동 테스트에 포함하지 않습니다.
 
 공식 문서: [Gemini 시작하기](https://aistudio.google.com/docs/get-started), [이미지 입력](https://aistudio.google.com/docs/image-understanding), [구조화된 응답](https://aistudio.google.com/docs/structured-output).

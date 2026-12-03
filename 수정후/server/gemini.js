@@ -1,5 +1,7 @@
 import { GoogleGenAI } from '@google/genai';
 
+export const DEFAULT_MODEL = 'gemini-3.1-flash-lite';
+
 export class AppError extends Error {
   constructor(status, code, message) {
     super(message);
@@ -10,6 +12,11 @@ export class AppError extends Error {
 
 export function isKeyConfigured(value = '') {
   return Boolean(value.trim() && value.trim() !== 'api 키 입력');
+}
+
+// SDK 3.x의 기본 v1과 달리 아래 멀티모달 input 형식은 v1beta를 사용합니다.
+export function createGeminiClient(apiKey) {
+  return new GoogleGenAI({ apiKey, httpOptions: { apiVersion: 'v1beta' } });
 }
 
 export function buildGeminiRequest({ moodText, image, family, candidates, model }) {
@@ -83,16 +90,16 @@ export function validateGeminiResult(raw, candidates) {
   return { analysis: { summary, keywords: keywords.map((v) => v.trim()) }, recommendations, source: 'gemini' };
 }
 
-export function createGeminiRecommender({ apiKey, model = 'gemini-4-hydrogen', client } = {}) {
+export function createGeminiRecommender({ apiKey, model = DEFAULT_MODEL, client } = {}) {
   return async function recommend({ moodText, image, family, candidates }) {
     if (!client && !isKeyConfigured(apiKey)) {
       throw new AppError(503, 'API_KEY_REQUIRED', 'Gemini API 키를 설정한 뒤 다시 시도해 주세요. 입력한 내용은 그대로 유지됩니다.');
     }
-    const ai = client || new GoogleGenAI({ apiKey });
+    const ai = client || createGeminiClient(apiKey);
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 45_000);
     try {
-      const result = await ai.interactions.create(buildGeminiRequest({ moodText, image, family, candidates, model }), { signal: controller.signal });
+      const result = await ai.interactions.create(buildGeminiRequest({ moodText, image, family, candidates, model }), { signal: controller.signal, timeout_ms: 45_000, maxRetries: 0 });
       if (result.status && result.status !== 'completed') throw new AppError(502, 'ANALYSIS_INCOMPLETE', '분석을 완료하지 못했어요. 다른 설명을 더하거나 다시 시도해 주세요.');
       const output = result.output_text ?? result.outputs?.filter((p) => p.type === 'text').map((p) => p.text).join('');
       return validateGeminiResult(output, candidates);
@@ -100,8 +107,10 @@ export function createGeminiRecommender({ apiKey, model = 'gemini-4-hydrogen', c
       if (error instanceof AppError) throw error;
       if (controller.signal.aborted || error.name === 'AbortError') throw new AppError(504, 'AI_TIMEOUT', '분석 시간이 길어지고 있어요. 잠시 후 다시 시도해 주세요.');
       const status = error.status || error.statusCode;
-      if (status === 429) throw new AppError(429, 'AI_BUSY', '지금은 추천 요청이 많아요. 잠시 후 다시 시도해 주세요.');
+      if (status === 429) throw new AppError(429, 'AI_BUSY', '무료 사용 한도 또는 요청 횟수 제한에 도달했어요. 잠시 후 다시 시도하거나 Google AI Studio에서 이 프로젝트의 할당량을 확인해 주세요.');
       if (status === 401 || status === 403) throw new AppError(503, 'API_ACCESS_ERROR', 'Gemini 키 또는 API 사용 권한을 확인해 주세요.');
+      if (status === 400) throw new AppError(502, 'AI_REQUEST_REJECTED', 'Gemini가 분석 요청 형식을 거절했어요. 서버의 API 버전·모델 설정을 확인해 주세요.');
+      if (status === 404) throw new AppError(503, 'AI_MODEL_UNAVAILABLE', '설정한 Gemini 모델을 사용할 수 없어요. 서버의 GEMINI_MODEL 설정을 확인해 주세요.');
       throw new AppError(502, 'AI_UNAVAILABLE', 'Gemini 분석에 연결하지 못했어요. 서버의 키·모델 설정과 네트워크를 확인해 주세요.');
     } finally { clearTimeout(timer); }
   };
