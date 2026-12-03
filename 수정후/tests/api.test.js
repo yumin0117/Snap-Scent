@@ -1,0 +1,91 @@
+// @vitest-environment node
+import { describe, expect, it, vi } from 'vitest';
+import request from 'supertest';
+import { GoogleGenAI } from '@google/genai';
+import { createApp } from '../server/app.js';
+import { buildGeminiRequest, createGeminiRecommender, validateGeminiResult } from '../server/gemini.js';
+import { perfumes } from '../server/catalog.js';
+
+const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니다.', keywords: ['차분함', '싱그러움'] }, recommendations: perfumes.slice(0, 3).map((p) => ({ perfumeId: p.id, reason: `${p.notes}의 느낌이 입력과 어울립니다.` })) };
+const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
+
+describe('입력부터 Gemini 요청까지', () => {
+  it('키가 없어도 실행되며, 추천에 고정 결과를 대신 반환하지 않는다', async () => {
+    const app = createApp({ apiKey: 'api 키 입력' });
+    expect((await request(app).get('/api/health')).body).toEqual({ ok: true, keyConfigured: false });
+    const response = await request(app).post('/api/recommend').field('moodText', '차분한 향');
+    expect(response.status).toBe(503);
+    expect(response.body.error.code).toBe('API_KEY_REQUIRED');
+    expect(response.body.recommendations).toBeUndefined();
+  });
+  it.each([
+    ['', '', 'EMPTY_INPUT'], ['가'.repeat(1001), '', 'TEXT_TOO_LONG'], ['꽃향', 'unknown', 'INVALID_FAMILY'],
+  ])('잘못된 입력을 Gemini 호출 전에 거절한다', async (moodText, family, code) => {
+    const recommend = vi.fn();
+    const res = await request(createApp({ recommend })).post('/api/recommend').field('moodText', moodText).field('family', family);
+    expect(res.status).toBe(400);
+    expect(res.body.error.code).toBe(code);
+    expect(recommend).not.toHaveBeenCalled();
+  });
+  it('사진과 글을 함께 전달하고 향 종류에 맞는 카탈로그만 전달한다', async () => {
+    const recommend = vi.fn(async ({ candidates }) => validateGeminiResult({ ...aiData, recommendations: [{ perfumeId: candidates[0].id, reason: '등록된 꽃향이 화사한 분위기와 어울립니다.' }] }, candidates));
+    const response = await request(createApp({ recommend })).post('/api/recommend')
+      .field('moodText', '  화사한 봄날  ').field('family', 'floral').attach('image', png, { filename: 'mood.png', contentType: 'image/png' });
+    expect(response.status).toBe(200);
+    expect(response.headers['cache-control']).toBe('no-store');
+    const input = recommend.mock.calls[0][0];
+    expect(input.moodText).toBe('화사한 봄날');
+    expect(input.image.buffer.equals(png)).toBe(true);
+    expect(input.candidates.every((p) => p.family.includes('floral'))).toBe(true);
+    expect(response.body.source).toBe('gemini');
+  });
+  it('사진만으로도 요청할 수 있다', async () => {
+    const recommend = vi.fn(async () => validateGeminiResult(aiData, perfumes));
+    const res = await request(createApp({ recommend })).post('/api/recommend').attach('image', png, { filename: 'mood.png', contentType: 'image/png' });
+    expect(res.status).toBe(200);
+    expect(recommend.mock.calls[0][0].moodText).toBe('');
+  });
+  it('이미지로 위장한 파일과 5MB 초과 파일을 거절한다', async () => {
+    const recommend = vi.fn();
+    const app = createApp({ recommend });
+    const fake = await request(app).post('/api/recommend').attach('image', Buffer.from('not a photo'), { filename: 'fake.png', contentType: 'image/png' });
+    expect(fake.status).toBe(400);
+    const large = await request(app).post('/api/recommend').attach('image', Buffer.alloc(5 * 1024 * 1024 + 1), { filename: 'large.png', contentType: 'image/png' });
+    expect(large.body.error.code).toBe('LIMIT_FILE_SIZE');
+    expect(recommend).not.toHaveBeenCalled();
+  });
+  it('정상 SDK 인스턴스에 Interactions API가 있고, 요청에 실제 이미지가 포함된다', async () => {
+    expect(typeof new GoogleGenAI({ apiKey: 'offline-test' }).interactions.create).toBe('function');
+    const create = vi.fn(async () => ({ status: 'completed', output_text: JSON.stringify(aiData) }));
+    const recommend = createGeminiRecommender({ client: { interactions: { create } } });
+    const result = await recommend({ moodText: '포근한 숲', image: { buffer: png, mimetype: 'image/png' }, family: '', candidates: perfumes });
+    const [payload, options] = create.mock.calls[0];
+    expect(payload.input[0].text).toContain('포근한 숲');
+    expect(payload.input[1]).toEqual({ type: 'image', data: png.toString('base64'), mime_type: 'image/png' });
+    expect(payload.store).toBe(false);
+    expect(options.signal).toBeInstanceOf(AbortSignal);
+    expect(result.recommendations).toHaveLength(3);
+    const textOnly = buildGeminiRequest({ moodText: '숲', candidates: perfumes, model: 'configured-model' });
+    expect(textOnly.input).toHaveLength(1);
+    expect(textOnly.model).toBe('configured-model');
+  });
+  it('AI가 만든 제품 정보 대신 원본 카탈로그를 사용한다', () => {
+    const data = structuredClone(aiData);
+    data.recommendations[0].name = 'AI invented name';
+    data.recommendations[0].detailUrl = 'https://untrusted.example';
+    const result = validateGeminiResult(data, perfumes);
+    expect(result.recommendations[0].name).toBe(perfumes[0].name);
+    expect(result.recommendations[0].detailUrl).toBe(perfumes[0].detailUrl);
+  });
+  it.each(['unknown', 'duplicate', 'broken'])('잘못된 AI 응답(%s)을 결과 화면으로 보내지 않는다', (kind) => {
+    const data = structuredClone(aiData);
+    if (kind === 'unknown') data.recommendations[0].perfumeId = 'not-in-catalog';
+    if (kind === 'duplicate') data.recommendations[1].perfumeId = data.recommendations[0].perfumeId;
+    if (kind === 'broken') data.analysis = null;
+    expect(() => validateGeminiResult(data, perfumes)).toThrow();
+  });
+  it('SDK 실패 시 키나 원본 오류를 사용자에게 노출하지 않는다', async () => {
+    const recommend = createGeminiRecommender({ client: { interactions: { create: async () => { throw Object.assign(new Error('SECRET_KEY'), { status: 403 }); } } } });
+    await expect(recommend({ moodText: '숲', candidates: perfumes })).rejects.toMatchObject({ code: 'API_ACCESS_ERROR', status: 503 });
+  });
+});

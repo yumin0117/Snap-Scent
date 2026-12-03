@@ -1,0 +1,9 @@
+export default function Comparison({ perfumes }) {
+  return <div className="comparison-scroll"><table className="comparison-table"><caption>선택한 향수의 정보를 같은 항목으로 비교</caption>
+    <thead><tr><th scope="col">비교 항목</th>{perfumes.map((p) => <th key={p.id} scope="col">{p.brand}<br /><strong>{p.name}</strong></th>)}</tr></thead>
+    <tbody>{[
+      ['향의 분위기', (p) => p.label], ['주요 향', (p) => p.notes], ['소개', (p) => p.description], ['추천 이유', (p) => p.reason || '계절별 향수 목록에서 선택한 제품입니다.'],
+    ].map(([label, getValue]) => <tr key={label}><th scope="row">{label}</th>{perfumes.map((p) => <td key={p.id}>{getValue(p)}</td>)}</tr>)}
+    <tr><th scope="row">더 알아보기</th>{perfumes.map((p) => <td key={p.id}><a href={p.detailUrl} target="_blank" rel="noopener noreferrer">브랜드 사이트</a></td>)}</tr></tbody>
+  </table></div>;
+}
