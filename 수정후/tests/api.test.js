@@ -10,6 +10,14 @@ const aiData = { analysis: { summary: '차분하고 싱그러운 분위기입니
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=', 'base64');
 
 describe('입력부터 Gemini 요청까지', () => {
+  it('AI가 고른 후보 번호를 서버의 실제 향수에 연결한다', () => {
+    const result=validateGeminiResult({...aiData,recommendations:[{candidateIndex:1,reason:'부드러운 꽃향이 화사한 분위기와 어울립니다.'}]},perfumes.slice(0,3));
+    expect(result.recommendations[0].id).toBe(perfumes[1].id);
+    expect(result.recommendations[0].name).toBe(perfumes[1].name);
+  });
+  it.each([-1,0.5,999,'1'])('잘못된 후보 번호 %s를 결과로 보내지 않는다',candidateIndex=>{
+    expect(()=>validateGeminiResult({...aiData,recommendations:[{candidateIndex,reason:'포근한 향입니다.'}]},perfumes.slice(0,3))).toThrow();
+  });
   it('영어 분석을 한국어로 교정한 뒤 추천하고 내부 코드는 유지한다', async () => {
     const english = { ...aiData, analysis: { summary: 'The photograph has a cool and polished atmosphere.', keywords: ['cool-toned', 'minimalist'], selectionNote: 'Clean and fresh notes suit the atmosphere.' } };
     const create = vi.fn()
