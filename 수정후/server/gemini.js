@@ -40,8 +40,6 @@ export function buildGeminiRequest({ moodText, image, family, candidates, model,
         items: {
           type: 'object', required: ['perfumeId', 'reason'],
           properties: {
-            // 수백 개의 긴 ID를 enum에 넣으면 모델의 구조화 응답 한도를 넘습니다.
-            // 선택한 ID는 validateGeminiResult에서 실제 후보 목록과 엄격하게 대조합니다.
             perfumeId: { type: 'string', description: '제공된 후보 목록에 실제 존재하는 제품 ID' },
             reason: { type: 'string', description: '이 향수가 어울리는 구체적인 이유를 한국어로 설명' },
           },
@@ -87,8 +85,6 @@ reason에는 해당 향수의 등록된 향 정보와 입력 조건의 관계를
 function cleanText(value, maxLength) {
   return typeof value === 'string' && value.trim() && value.length <= maxLength ? value.trim() : null;
 }
-
-// JSON 형식만 맞아도 제품 정보가 사실이라고 보장되지는 않아 서버에서 한 번 더 대조합니다.
 export function validateGeminiResult(raw, candidates) {
   let data;
   try { data = typeof raw === 'string' ? JSON.parse(raw) : raw; }
@@ -110,7 +106,6 @@ export function validateGeminiResult(raw, candidates) {
     }
     validateKoreanReason(reason, perfume);
     seen.add(perfume.id);
-    // AI가 보낸 이름, 사진, URL은 사용하지 않고 기존 카탈로그의 정보만 표시합니다.
     return { ...perfume, reason };
   });
   return { analysis: { summary, keywords: keywords.map((v) => v.trim()), selectionNote }, recommendations, candidateCount: candidates.length, source: 'gemini' };
@@ -126,7 +121,6 @@ async function requestValidated(ai, request, options, validate) {
   try { return validate(output); }
   catch (error) {
     if (!(error instanceof KoreanOutputError)) throw error;
-    // 언어·안내 문구 오류만 한 번 교정합니다. 한도 초과나 통신 오류는 재요청하지 않습니다.
     const corrected = await read(buildKoreanCorrectionRequest(request, output));
     validateCorrectionIdentity(output, corrected);
     return validate(corrected);

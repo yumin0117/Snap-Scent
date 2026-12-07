@@ -1,4 +1,3 @@
-// 공식 자료의 원문은 보존하고 한국어 표시용 사전만 생성합니다. 키는 서버 .env에서 읽습니다.
 import { readFile, writeFile } from 'node:fs/promises';
 import dotenv from 'dotenv';
 import { createGeminiClient, DEFAULT_MODEL } from '../server/gemini.js';

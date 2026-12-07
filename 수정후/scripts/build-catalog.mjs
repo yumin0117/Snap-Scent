@@ -1,7 +1,7 @@
-// 브랜드별 수집 결과를 합칩니다. 제품 정보는 JSON에, 정리 규칙은 이 파일에 분리합니다.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { fragranceGroup } from '../server/candidatePool.js';
+import { enrichCatalog } from './catalog-enrichment.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = async (path) => JSON.parse(await readFile(new URL(path, root), 'utf8'));
@@ -76,13 +76,26 @@ for (const source of imports) {
   else catalog.push(prepared);
   seen.set(key, prepared.id);
 }
-// ID 충돌도 용량을 세어 중복 제품으로 남기지 않습니다.
 const ids = new Set();
 const result = catalog.filter(p => { if (ids.has(p.id)) return false; ids.add(p.id); return true; });
+await enrichCatalog(result);
+for (const perfume of result) {
+  perfume.family = classify(perfume);
+  perfume.tags = [...new Set([...perfume.tags,...perfume.family])];
+}
 if (result.length < 300) throw new Error(`검증된 향수가 300개 미만입니다: ${result.length}`);
+if(result.some(perfume=>!perfume.notes.trim()||!perfume.imageUrl.startsWith('/images/perfumes/')))throw new Error('All perfumes require main notes and a local product photo.');
 const info = { verifiedAt: '2026-12-03', count: result.length, brands: [...new Set(result.map(p=>p.brand))].sort(), byBrand: {}, officialCount: result.filter(p=>p.dataOrigin==='official-brand').length, withNotes: result.filter(p=>p.notes).length, classification: '향 계열은 공식 노트·설명을 바탕으로 분류한 탐색용 태그이며 브랜드의 공식 분류와 다를 수 있습니다.', coverage: '공식 사이트에서 공개·확인 가능한 제품을 수집했습니다. 단종·국가 한정·비공개 제품까지 전 세계 모든 제품을 보장하지 않습니다.' };
 info.fragranceGroups = new Set(result.map(fragranceGroup)).size;
+info.notesUpdatedAt='2026-12-07';
+info.localPhotoCount=result.filter(perfume=>perfume.imageUrl.startsWith('/images/perfumes/')).length;
 for(const p of result) info.byBrand[p.brand]=(info.byBrand[p.brand]||0)+1;
 await writeFile(new URL('src/data/perfumeCatalog.json', root), JSON.stringify(result,null,2)+'\n');
 await writeFile(new URL('src/data/catalogInfo.json', root), JSON.stringify(info,null,2)+'\n');
+for (const original of originals) {
+  const product = result.find(item=>item.id===original.id);
+  if (product?.imageUrl?.startsWith('/images/perfumes/')) original.imageUrl=product.imageUrl;
+  if(product?.notes)Object.assign(original,{notes:product.notes,notesSourceUrl:product.notesSourceUrl||product.sourceUrl});
+}
+await writeFile(new URL('src/data/perfumes.json',root),JSON.stringify(originals,null,2)+'\n');
 console.log(JSON.stringify({ ...info, skipped },null,2));

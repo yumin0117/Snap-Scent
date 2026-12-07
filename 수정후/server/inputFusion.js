@@ -31,8 +31,6 @@ export function validateFusionAnalysis(raw, { moodText, image, family }) {
   validateKoreanAnalysis(data.analysis);
   return { analysis: data.analysis, signals: { photo: image ? [...new Set(data.signals.photo)] : [], text: moodText ? [...new Set(data.signals.text)] : [], family: family ? [family] : [] } };
 }
-
-// 각 입력의 총 가중치를 같게 둡니다. 계열을 많이 추론한 입력이 더 큰 비중을 갖지 않습니다.
 export function rankCandidates(candidates, signals, limit = 60) {
   const groups = Object.values(signals).filter(codes => codes.length);
   const ranked = candidates.map(perfume => {

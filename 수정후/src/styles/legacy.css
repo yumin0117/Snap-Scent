@@ -1158,12 +1158,7 @@ body {
 
 .delay-4 {
   animation-delay: 0.46s;
-}
-
-/* ==========================================================================
-   🟢 럭셔리 로그인 모달 전용 디자인 체계 추가
-   ========================================================================== */
-.login-box {
+}.login-box {
   background: var(--noir) !important;
   border: 1px solid var(--gold) !important;
   max-width: 420px !important;
@@ -1255,12 +1250,7 @@ body {
 
 .close-login-btn:hover {
   color: var(--ivory);
-}
-
-/* ==========================================================================
-   반응형 미디어 쿼리 구조 (하단 배치 보장)
-   ========================================================================== */
-@media (max-width: 860px) {
+}@media (max-width: 860px) {
   .features-grid {
     grid-template-columns: 1fr 1fr;
   }

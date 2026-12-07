@@ -17,10 +17,11 @@
       "싱그러운"
     ],
     "label": "Floral / Romantic",
-    "notes": "Damask Rose, Centifolia Rose, Litchi",
+    "notes": "Damascena rose, Centifolia rose, Litchi accord, Ambroxan",
     "description": "장미 정원의 싱그러움을 고스란히 담아낸 향수입니다. 인위적이지 않은 생화 장미 본연의 달콤함과 풋풋함이 봄날의 설렘을 완성합니다.",
-    "imageUrl": "https://img.danuri.io/catalog-image/723/831/017/9e20639532314ddeadab81ed1ffab50a.jpg",
-    "detailUrl": "https://www.diptyqueparis.com/"
+    "imageUrl": "/images/perfumes/diptyque-eau-rose.webp",
+    "detailUrl": "https://www.diptyqueparis.com/",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-toilette-eau-rose-rose100v2"
   },
   {
     "id": "jo-malone-peony",
@@ -39,10 +40,11 @@
       "부드러운"
     ],
     "label": "Fresh Floral / Elegant",
-    "notes": "Red Apple, Peony, Suede",
+    "notes": "peony, red apple, jasmine, rose, suede",
     "description": "만개한 작약의 화려함과 부드러운 스웨이드의 관능미가 어우러진 향입니다. 싱그러운 붉은 사과 향으로 시작해 우아한 플로럴로 이어집니다.",
-    "imageUrl": "https://www.jomalone.co.kr/media/export/cms/stories/july_20/peony_blush_suede/Related_Stories_Desktop_pretty-peony.jpg",
-    "detailUrl": "https://www.jomalone.co.kr/"
+    "imageUrl": "/images/perfumes/jo-malone-peony.webp",
+    "detailUrl": "https://www.jomalone.co.kr/",
+    "notesSourceUrl": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne"
   },
   {
     "id": "acqua-mirto",
@@ -61,10 +63,11 @@
       "상쾌한"
     ],
     "label": "Marine Citrus / Cool",
-    "notes": "Myrtle, Basil, Lemon, Ocean Breeze",
+    "notes": "Myrtle, Basil, Italian Lemon, Italian Bergamot, Marine Breeze, Jasmine Absolute, Damask Rose Absolute, Lentisk Absolute, Juniper, Virginian Cedarwood, Amber",
     "description": "지중해 파나레아 섬의 청량한 바닷바람과 싱그러운 레몬 향을 담았습니다. 무더운 여름철, 시원하고 활력 넘치는 무드를 선사합니다.",
-    "imageUrl": "https://www.acquadiparma.com/dw/image/v2/BDPB_PRD/on/demandware.static/-/Sites-adp-master-catalog/default/dw1d6ef914/images/hi-res-1/ADPADP082591-100ML.7.H1.jpg?sw=780&q=85",
-    "detailUrl": "https://www.acquadiparma.com/"
+    "imageUrl": "/images/perfumes/acqua-mirto.webp",
+    "detailUrl": "https://www.acquadiparma.com/",
+    "notesSourceUrl": "https://www.acquadiparma.com/en/us/mirto-di-panarea/MIRTOEDTSPRAY.html"
   },
   {
     "id": "byredo-blanche",
@@ -83,10 +86,11 @@
       "린넨"
     ],
     "label": "Clean Cotton / Soap",
-    "notes": "Aldehyde, White Rose, Neroli, Musk",
+    "notes": "Aldehyde, Rose Centifolia, Peony, Violet, Musks, Sandalwood",
     "description": "하얀 시트와 맑고 깨끗한 비누 잔향을 시각화한 바이레도의 상징적인 향수입니다. 맑고 자극적이지 않아 사계절 내내 포근한 인상을 줍니다.",
-    "imageUrl": "https://shop.campomarzio70.it/cdn/shop/files/BYREDO-Blanche-Absolue-3-Edp-100ml-Campomarzio70.jpg?v=1752161701&width=320=",
-    "detailUrl": "https://www.byredo.com/"
+    "imageUrl": "/images/perfumes/byredo-blanche.webp",
+    "detailUrl": "https://www.byredo.com/",
+    "notesSourceUrl": "https://www.byredo.com/us_en/c/perfume?page=3"
   },
   {
     "id": "aesop-tacit",
@@ -105,10 +109,11 @@
       "가을"
     ],
     "label": "Woody / Deep Forest",
-    "notes": "Yuzu, Vetiver, Basil, Cedarwood",
+    "notes": "Yuzu, Vetiver Heart, Basil",
     "description": "마음이 편안해지는 유자와 베티버, 흙내음이 감도는 묵직한 우디 향수입니다. 가을날 새벽안개가 자욱한 깊은 숲속을 걷는 듯한 지적인 차분함을 줍니다.",
-    "imageUrl": "https://nesthomewares.com.au/cdn/shop/files/Screenshot2025-06-29at11.42.19AM.png?v=1774755229",
-    "detailUrl": "https://www.aesop.com/"
+    "imageUrl": "/images/perfumes/aesop-tacit.webp",
+    "detailUrl": "https://www.aesop.com/",
+    "notesSourceUrl": "https://www.aesop.com/fragrance/tacit-truths-eau-de-parfum/FR41.html"
   },
   {
     "id": "le-labo-santal33",
@@ -127,10 +132,11 @@
       "우디"
     ],
     "label": "Aromatic Woody / Smoky",
-    "notes": "Sandalwood, Cedarwood, Leather, Cardamom",
+    "notes": "cardamom, iris, violet, sandalwood, cedarwood",
     "description": "가죽 냄새와 스모키한 캠프파이어의 무드가 어우러진 아로마틱 우디 향입니다. 빈티지하면서도 세련된 낙엽의 감성을 완성도 높게 구현했습니다.",
-    "imageUrl": "https://www.scento.com/_next/image?url=https%3A%2F%2Fimagedelivery.net%2FdTnWiVKich4PS2lEWud18g%2F3a77da90-b475-4d30-267f-17ef0544be00%2Fcampaign&w=3840&q=75",
-    "detailUrl": "https://www.lelabofragrances.com/"
+    "imageUrl": "/images/perfumes/le-labo-santal33.webp",
+    "detailUrl": "https://www.lelabofragrances.com/",
+    "notesSourceUrl": "https://www.lelabofragrances.com/santal-33-147.html"
   },
   {
     "id": "tom-ford-white-suede",
@@ -149,10 +155,11 @@
       "스웨이드"
     ],
     "label": "Heavy Musk / Cozy Velvet",
-    "notes": "Suede, Saffron, Musk, Amber",
+    "notes": "Saffron, Thyme, Mate, Rose, Suede, Olibanum, Musk",
     "description": "체온에 녹아든 고급스러운 부드러운 가죽과 따스한 머스크가 결합한 향수입니다. 겨울철 두툼한 캐시미어 니트와 어울리는 포근하고 관능적인 잔향을 남깁니다.",
-    "imageUrl": "https://sdcdn.io/tf/tf_sku_T16B01_2000x2000_1.png?height=700px&width=700px",
-    "detailUrl": "https://www.tomford.com/"
+    "imageUrl": "/images/perfumes/tom-ford-white-suede.webp",
+    "detailUrl": "https://www.tomford.com/",
+    "notesSourceUrl": "https://www.tomfordbeauty.com/products/white-suede-eau-de-parfum"
   },
   {
     "id": "margiela-jazz-club",
@@ -171,9 +178,10 @@
       "겨울"
     ],
     "label": "Oriental Amber / Smoky",
-    "notes": "Rum, Tobacco Leaf, Vanilla, Pink Pepper",
+    "notes": "Pink pepper essence, Primofiore lemon oil, Neroli oil, Rum absolute, Clary sage oil, Java vetiver oil, Styrax resin, Tobacco leaf absolute, Vanilla bean CO2",
     "description": "위스키와 달콤한 바닐라, 잔잔한 담뱃잎 연기가 깔린 재즈바 분위기의 향수입니다. 묵직하고 달콤하면서도 스모키한 여운이 긴 중독성을 선사합니다.",
-    "imageUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-NGMargiela-ILM-Library/default/dwf45fa55c/images/pdp/MM008/mm_replica_jazz_club_still-life_3605521932105_rvb_1x1.jpg?sw=585&sh=585&sm=cut&q=70",
-    "detailUrl": "https://www.maisonmargiela-fragrances.us/"
+    "imageUrl": "/images/perfumes/margiela-jazz-club.webp",
+    "detailUrl": "https://www.maisonmargiela-fragrances.us/",
+    "notesSourceUrl": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-jazz-club/MM008.html"
   }
 ]

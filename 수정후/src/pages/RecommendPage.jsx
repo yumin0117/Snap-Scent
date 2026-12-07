@@ -8,7 +8,6 @@ const examples = ['포근한 우디향, 너무 달지 않게', '깨끗한 흰 �
 const statusLabels = { idle: '대기', loading: '요청 중', success: '성공', error: '오류' };
 
 export default function RecommendPage({ onDetail, onCompare, comparedIds, onFavorite, favoriteIds = [] }) {
-  // 6~7장: 함수 컴포넌트의 State. 11장: value/onChange를 사용하는 제어 폼.
   const [moodText, setMoodText] = useState('');
   const [imageFile, setImageFile] = useState(null);
   const [previewUrl, setPreviewUrl] = useState('');
@@ -30,7 +29,6 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds, onFavo
     fetch(apiUrl('/api/health'), { signal: controller.signal }).then((r) => r.json()).then((data) => { setConfigured(data.keyConfigured); setAccessCodeRequired(Boolean(data.accessCodeRequired)); }).catch(() => {});
     return () => { controller.abort(); requestRef.current?.abort(); };
   }, []);
-  // 7장 useEffect: 사진 변경 시 미리보기를 만들고, 이전 임시 URL을 정리합니다.
   useEffect(() => {
     if (!imageFile) { setPreviewUrl(''); return; }
     const url = URL.createObjectURL(imageFile);
@@ -51,7 +49,6 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds, onFavo
     setImageFile(file);
     setError(''); setStatus('idle'); setResult(null);
   }
-  // 7장 useRef: State뿐 아니라 브라우저의 실제 파일 입력 값도 함께 비웁니다.
   function removeImage() { setImageFile(null); if (fileRef.current) fileRef.current.value = ''; }
   function reset() {
     requestRef.current?.abort();
@@ -59,7 +56,6 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds, onFavo
     seenIdsRef.current = []; retryIdsRef.current = [];
     removeImage(); setMoodText(''); setFamily(''); setResult(null); setError(''); setStatus('idle');
   }
-  // 8장 이벤트 + 9장 조건부 렌더링: 고정 결과가 아니라 실제 서버 응답으로 화면을 전환합니다.
   async function submit(event, preferDifferent = false) {
     event?.preventDefault();
     if (requestRef.current) return;

@@ -1,0 +1,2674 @@
+{
+  "aesop-tacit": {
+    "path": "/images/perfumes/aesop-tacit.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw0a113551/images/products/FR41/Aesop_Fragrance_Tacit_Truths_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "efdf65ee8a694b66238c32c0a1c030fc079b20507a0adcf5384b68adebaf4d68",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-blanche": {
+    "path": "/images/perfumes/byredo-blanche.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000051_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b09e5f50b6ccd0a2def72b691fd3a451b34771e550a801a7ef93b2cb1ba74ad8",
+    "verifiedAt": "2026-12-07"
+  },
+  "margiela-jazz-club": {
+    "path": "/images/perfumes/margiela-jazz-club.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwf1c5d525/images/products/MM008/1MM_dmi_e-retail_pdp_replica-edt-jazz-club_alwayson_fullpage_3605521932105-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "62cf7bcc4d8c7e66a7fe98ddfa5b0d883649800cda8ea8e6b5792dd8aee4f88e",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-santal33": {
+    "path": "/images/perfumes/le-labo-santal33.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PS33100__PRODUCT_01--IMG_1200--SANTAL33-200129705.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "590af744a09e8a923e260d27115cb10cf986d25ed5c139ed00706854b3a7b18c",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-azure-lime-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-azure-lime-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TANP01_2000x2000_0.png?v=1796201978&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "69d0346381db0c786fbe48634e599bf22b232d82c249fc5afa0b00957ea33a75",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-amber-intrigue-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-amber-intrigue-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T0SD01_3000x3000_0.png?v=1796252435&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "eddff477f31357aefb219442d6b9fafb327abe7213967e54b7ffd5831141c481",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-black-lacquer-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-black-lacquer-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TF1E01_3000x3000_0S.png?v=1796252457&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "ea79f64c7c0adc9f303e27f2033514edc6610652d90d4dbfc2f98ed74d96c44a",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-black-orchid-eau-de-toilette": {
+    "path": "/images/perfumes/tom-ford-black-orchid-eau-de-toilette.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TE6N01_2000x2000_0.png?v=1796254020&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "cc066becaf57da243fc2a988491c237d61f429d54fb8aba3576be98e8a2dcf79",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-black-orchid-parfum": {
+    "path": "/images/perfumes/tom-ford-black-orchid-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T90F01_2000x2000_0.png?v=1796252444&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "4c84b15274ee572f6dfcb86a48d73c66aae61a3ff47e310bed70ad6374694714",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-bois-pacifique-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-bois-pacifique-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TEEX01_3000x3000_0S.png?v=1796262908&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "d026fb8be7a85b48aef88bfc838aba698d57038b6083b4902b055e90956b2ed5",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-bois-marocain-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-bois-marocain-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TCAG01_2000x2000_0.png?v=1796201984&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "86bbaf96d033b91110ee658b92777b4873cb8471175462384759a683ccf257b7",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-cherry-smoke-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-cherry-smoke-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TCRW01_2000x2000_0.png?v=1796228745&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "388bb749a0295b53e64b5ebc3b953cceac1e8f03d6c0ffff2b92820982eb29ea",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-costa-azzurra-parfum": {
+    "path": "/images/perfumes/tom-ford-costa-azzurra-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TC6X01_2000x2000_0.png?v=1796252442&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "92ef1355620e8e73ccd141ddf3f6b5abc75071909382aae4f3d16458cbeee204",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-ebene-fume-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-ebene-fume-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TAGG01_2000x2000_0.png?v=1796268715&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "40898f4582225972b82aa0b82fa2b860b2b6b1eeefa8d4645cfd5f10f419a187",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-electric-cherry-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-electric-cherry-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T37S01_3000x3000_0.png?v=1796252462&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "8afa50be185422c42cb7b171597e66a37e9f20049bf69324ddba55ce0f86cd66",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-figue-erotique-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-figue-erotique-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5GZ01_3000x3000_0.png?v=1796201970&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "cefe2cd60bfa8b33320491fc59c1d71c687fb3eebd938fea7e705a8008ba7ee4",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-fougere-d-argent-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-fougere-d-argent-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T6GX01_2000x2000_0.png?v=1796275557&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "e9f2089e7514b67b1394f9faaad55c740568eef8c9c08a96f3cb06d556c58c5a",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-fucking-fabulous-parfum": {
+    "path": "/images/perfumes/tom-ford-fucking-fabulous-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TEKY01_3000x3000_0.png?v=1796268714&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "f079a5afcbef64f4ffb720ed6e1f2fb3ffcbde648905f350d3980a4cb81da9e1",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-grey-vetiver-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-grey-vetiver-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T0J701_2000x2000_0.png?v=1796266507&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "5ebea0c21a48b6f7f3ff52b9951e402245ebfe37f4ffc68d153a1f6c52ca6f6d",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-grey-vetiver-parfum": {
+    "path": "/images/perfumes/tom-ford-grey-vetiver-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tfb_sku_T9Y101_2000x2000_0.png?v=1796252464&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "993ab048bf8cf28ec04f887c97cfd9d469f9f379f84b7b91b2123b79e452883d",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-lost-cherry-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-lost-cherry-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S501_3000x3000_0.png?v=1796274013&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "a5dcf3c9876a7062f01e212908d1f3353603ec704350ba467db89b608315be3c",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-neroli-portofino-parfum": {
+    "path": "/images/perfumes/tom-ford-neroli-portofino-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TCXM01_2000x2000_0.png?v=1796201965&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "95e43fd9d5d2df2c19f271bb8478c14241811a1539360050bff2fc1648820573",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-noir-de-noir-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-noir-de-noir-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T01H01_2000x2000_0.png?v=1796223328&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "6a2fc407280a38635ca40cb5d7ec7fa089a66b715e656d677f59395e0deaf468",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-noir-extreme-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-noir-extreme-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T2TL01_2000x2000_0.png?v=1796274010&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "413876276e346bd5db8441120250159afb5cc9417ad6ed90903c413ca8b8759a",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-oud-minerale-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-oud-minerale-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T0RQ01_3000x3000_0_23a291ad-f8bf-4a65-9f5a-0ab65aaf391b.png?v=1796254018&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "8a407927b81518687f5b0e20b11182eafa759b5f980418857b9d53c4836b0c7b",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-ombre-leather-parfum": {
+    "path": "/images/perfumes/tom-ford-ombre-leather-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T9NT01_2000x2000_0.png?v=1796266509&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "4b099421dd31ed8734d44999024870a5358a723f6c8e2d48a1f235651dd3fea9",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-oud-voyager-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-oud-voyager-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5GD01_3000x3000_0.png?v=1796265049&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "5556d1e39514365650467a0c9a37ed7c89a166a97397a71417f7e578d92b1725",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-oud-wood-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-oud-wood-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S301_3000x3000_0.png?v=1796275558&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "8fc00970757b0bd6f23a112cd75552cb3b9484ddaa960e820520ac86cfe1d765",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-oud-wood-parfum": {
+    "path": "/images/perfumes/tom-ford-oud-wood-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TAJK01_2000x2000_0.png?v=1796223322&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "b9e5596d6a9ff8f2b8ad977c116f7e6b25da9049b70ec53cb43563cb574f3244",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-rose-exposed-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-rose-exposed-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T0KD01_3000x3000_0.png?v=1796252439&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "0cacc6e0fa28a7f597616bafcec41dc0c3c3c2181e4b7ebc27d189995a2f1443",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-rose-d-amalfi-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-rose-d-amalfi-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TAWT01_2000x2000_0.png?v=1796252449&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "529021baf9faed69cce5de1254605c0ebb51ab2140553520954dbef560f4e17c",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-santal-blush-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-santal-blush-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S201_3000x3000_0.png?v=1796254017&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "7761cc7348f11b5acc2ca19f6b84779deda96180fb68da221e09cd0c5118e590",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-soleil-blanc-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-soleil-blanc-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S401_3000x3000_0.png?v=1796268716&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "715b8cda54e4d1c174c927fc034430777af6cc183989bc135d26d83bd5dca2e4",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-soleil-neige-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-soleil-neige-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T35Z01_3000x3000_0.png?v=1796268716&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "99c75c5b17ba95b699edc322868ae37b1b920257a5d40f4b069cc9729c71ce20",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-above-us-steorra-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-above-us-steorra-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw06ec43f6/images/products/FR34/Aesop_Fragrance_Above_Us_Steorra_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "055b7f9460428d309f5ec4d501f7e746fe6c1c7f2e8dba2b5e4e9bba1a26d848",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-entirely-aurner-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-entirely-aurner-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dwc168727f/images/products/FR38/Aesop_Fragrance_Entirely_Aurner_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "f7b97d963ea559be0aa741be08b28485e4baca3e2748341167cf6399e8aa61e3",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-eternal-karst-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-eternal-karst-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw9d0fe2c7/images/products/FR45/Aesop_Fragrance_Eternal_Karst_Eau_de_Parfum_100mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "8d514d387f7a363243b7f92b59c08df7ee25eb8a454050f75f7f23ff6ae86d3b",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-evoking-eidesis-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-evoking-eidesis-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw1d3a4a39/images/products/FR37/Aesop_Fragrance_Evoking_Eidesis_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "ab8a8f078ea4dc7fd64e15b5f21bebd7c70ce53e6d1b885eafbb63ba73a01254",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-journey-to-ouranon-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-journey-to-ouranon-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dwbd6f9dc9/images/products/FR36/Aesop_Fragrance_Journey_to_Ouranon_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "2d06175e9230a05e7b12a09445269e61b7512fb88487d3f0b38540f5c8c25102",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-soleil-de-feu-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-soleil-de-feu-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TCX001_2000x2000_0.png?v=1796255707&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "73bf8a81563517cdf4fd0cc92d0bc5780e717708f3cfbce508260bb009b0f971",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-marrakech-intense-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-marrakech-intense-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dwd59f63b2/images/products/FR39/Aesop_Fragrance_Marrakech_Intense_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "7378e7fb7e25b10b24383c544b4648cdc86663ac00bcd709cce084d7e3a55865",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-rozu-arises-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-rozu-arises-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dwff4d77ce/images/products/FR40/Aesop_Fragrance_Rozu_Arises_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "2f8ba8c401fe33660435c76cc05b5915bd1d85b3ca9d7d4e166d0e9f69fdbb83",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-seeking-virere-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-seeking-virere-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw5d458d19/images/products/FR42/Aesop_Fragrance_Seeking_Virere_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "e1f1753a81c5f0f3ba97ffc3dedcd6286e760fd518452fccb92d10e0f6cab763",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-silently-hwyl-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-silently-hwyl-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw997aeef2/images/products/FR43/Aesop_Fragrance_Silently_Hwyl_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "1bed29b938a8b61d510ed6f18e7369029c3c9fb4699a267fa8ded75b950a6e75",
+    "verifiedAt": "2026-12-07"
+  },
+  "aesop-unforeseen-aer-eau-de-parfum": {
+    "path": "/images/perfumes/aesop-unforeseen-aer-eau-de-parfum.webp",
+    "sourceUrl": "https://www.aesop.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-aesop-us-master-catalog/default/dw597a6c59/images/products/FR44/Aesop_Fragrance_Unforeseen_Aer_Eau_de_Parfum_50mL_NGL_Front_1_2000x2000px.webp?bgcolor=fffef2&q=70&sfrm=png&sw=430",
+    "width": 430,
+    "height": 430,
+    "sha256": "5bf9ba8926695f4ed583e80f1c9dac563ca5575c1e62645cb15872c9d9519447",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-velvet-orchid-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-velvet-orchid-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T1X401_2000x2000_0.png?v=1796228746&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "5429fc03fd6a0011fbdcbda8f246b281ed57a578389a32c48a87c58ddd62f464",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-312-saint-honore-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-312-saint-honore-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-312Saint-Honore_1-Packshot-Nom.png?v=1705674123&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "b0b566f3bb769b198be76c4dd74268994f0988ae22af2abb106580f7eba4bb2c",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-bouquet-de-hongrie-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-bouquet-de-hongrie-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-BouquetDeHongrie_1-Packshot-Nom_ac6de4b0-9da9-4e53-b0a7-b6abbc17866f.png?v=1688727582&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "075b49f7f3552dbbfc96be9c3eb4621959e3e62caba09fdd6f832994679e68ce",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-vanille-fatale-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-vanille-fatale-eau-de-parfum.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_TEA501_2000x2000_0.png?v=1796216146&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "69de71888ccef5ede0567b097c39d613df2c6403c2d24ec121049dd283ab36f6",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-gris-charnel-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-gris-charnel-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-GrisCharnel_1-Packshot-Nom_copie.png?v=1776093340&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "f5390df646d6133486b9af956c213c2b846fd02814a86191021eadc4de434b45",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-creme-de-cuir-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-creme-de-cuir-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/site9.png?v=1765466720&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "6b40f8ca67cee0771a6c68eb1f7bb653011f05690e4dc83641d9ec732b7ceff4",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-nuit-de-sable-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-nuit-de-sable-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-NuitDeSable_1-Packshot-Nom.png?v=1688479696&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "dcaa6324fd094a835fc5ed10afc7f1984ae33f5c2f3301614bf9097d4c6d2430",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-pas-ce-soir-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-pas-ce-soir-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-PasCeSoir_1-Packshot-Nom.png?v=1686514247&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "b7a04d0e129410f7f009b3256d34b812d78430a3297fa6aa24207c30ce5eede9",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-rouge-smoking-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-rouge-smoking-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/Parfums-RougeSmoking_1-Packshot-Nom.png?v=1688466968&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "8f35a9686da91c9880ee5d46d31588b87a1fffb4f9cdd462c02b99b7594e916a",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-alto-astral-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-alto-astral-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_altoastral_front_2800_x800jpg_.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "9e2765e8c91b777e8425f637a38fa3c1953f130b73bf42b7fdc45588980b43cc",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-silver-ceremony-absolu-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-silver-ceremony-absolu-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/2026_03_SILVER_CEREMONY_FACE_SITE_f6e11e5b-c4c8-4161-9663-ed608c431546.png?v=1774619287&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "3b89044160f94b7787becac498fab32a7940d65ad05d4aa330a9a18cf8405988",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-bal-d-afrique-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-bal-d-afrique-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_absolu_50ml_bda_absolu_100ml_mojaveghost_front_2800x2800px_copy.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "61bc4906eccdaf19fd7c7b0bbfb12ae6fe65afdfe70d96706bf91922369df91d",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-bal-d-afrique-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-bal-d-afrique-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "6f7ece7c497e1225e7d404fbde2740f948bd95576e0f0563b91e83f6f328bc20",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-bibliotheque-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-bibliotheque-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100219_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "1dfa61ed1f081546528a9d62510d580210b053002692d85c702ee5ba097707a2",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-black-saffron-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-black-saffron-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_bs_100ml_1_2800_x_2800_1_.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "fe611b6b6c2cf74166f0a185a30642623c2f0710d2b1ed0be7a587c79d7bc821",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-black-saffron-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-black-saffron-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000040_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "8fc7eb8a80a57bfcdddd2ee889e3b159b56c59674a6b9ea525b842ca34436b82",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-tubereuse-imperiale-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-tubereuse-imperiale-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/site13.png?v=1765466825&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "3983eb36664d7588c7b36bd15c5d689112345f534b8ec28ffd04d6fc7c54c007",
+    "verifiedAt": "2026-12-07"
+  },
+  "bdk-parfums-velvet-tonka-eau-de-parfum": {
+    "path": "/images/perfumes/bdk-parfums-velvet-tonka-eau-de-parfum.webp",
+    "sourceUrl": "https://bdkparfums.com/cdn/shop/files/site15.png?v=1765537880&width=1920",
+    "width": 549,
+    "height": 720,
+    "sha256": "8f0ff718f350d46681ad82b0b0eb70b5eb3662c4aa8375deb03f22510a194da9",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-blanche-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-blanche-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_27_2800x2800_copy.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "cf3a2a36cc5789ab2ece7e41dee84d5be57b77de62ad8c87f08b1dab53846d5a",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-casablanca-lily-perfume-extract": {
+    "path": "/images/perfumes/byredo-casablanca-lily-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rewamp_casablancalily_asset01_0056_1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "13e4b8ae62b9645be63430f181a364e70af65ffc90df426d87cb1511db357295",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-bois-obscur-perfume-extract": {
+    "path": "/images/perfumes/byredo-bois-obscur-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b487d6a58583fd74173eeecfedaacc3d1f5dae61d9d2044903ab28463d28cfc7",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-cuir-sellier-perfume-extract": {
+    "path": "/images/perfumes/byredo-cuir-sellier-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset01_1_.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b0bef1b529a5a07d439b2744e5f7c5b6a6215029411cb259facde844864f784d",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-de-los-santos-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-de-los-santos-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000192_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "e0bcb827d0257d2a15b3a564bd709299f7643c3269f5ac0001498c3eb0408723",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-eleventh-hour-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-eleventh-hour-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100217_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b876c2b068584b1da9edf883fbcb1f621864071ba9afe8bf884162be70d96cdf",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-desert-dawn-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-desert-dawn-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065201826_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "f9065fe3c3db41e2aee5e1c1510c919fcd8aad9ce6f9ab429d24fe61a6f823b7",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-eyes-closed-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-eyes-closed-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_bda_front_2800_x800jpg_copy.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "f94a78d511f63273e509882b7b28d6987c61ac4689d95f3aab5447d788187441",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-flowerhead-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-flowerhead-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000058_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c58a088975d924b08e34c4bffaabb9f3cde22495a521de855406fd329fee039a",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-future-memories-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-future-memories-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2602030024_1_front_50ml.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "91d2cedc3f94a3e2d609ce7fc26e78bcdb1660e1dbb95b0d201d0feef5f35fef",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-gypsy-water-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-gypsy-water-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_absolu_gypsy_water_50ml_1_.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "56e0e852fd324fd34afbaff4b4342bcfcb5f712e6e71efda42405a080e406ab8",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-gypsy-water-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-gypsy-water-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/8/0/806014_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "cfb27313ed47a902fb205d0f7381ef4f857b51f670b51f89b6cef8231baa175e",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-havana-tonka-perfume-extract": {
+    "path": "/images/perfumes/byredo-havana-tonka-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_26_70ml_rewamp_havanatonka_asset01_0070.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "a7ed0b9bf5a54a3b78162f40cf9e8268dfa3f97971aa63b333e2056815ef041c",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-inflorescence-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-inflorescence-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100005_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "2e41e1c61cbdf87754a6553d1245efb32a3cad16dbc31b744435384a8fb2601d",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-la-tulipe-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-la-tulipe-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_front_13544_la_tulipe_1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "63ff256cd18917263943f87846000c79b3245b42addafa3bd19687131cb83616",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-m-mink-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-m-mink-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/8/0/806274_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "9a01f0c493065156d35ab4d4f2a2879ecfa251dd9b0ba1763aaa14311ab8430c",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-mixed-emotions-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-mixed-emotions-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100266_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "d98eab7a34b9cf40328efd80bacea5fefdaf6ac9b0596e493dcd383a6a27fbca",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-mojave-ghost-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-mojave-ghost-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065204854_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "df1e17a759609d3921dd578329479e5908e6a78b3b72dbe1768c02cac04d479d",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-mojave-ghost-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-mojave-ghost-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_absolu_50ml_mojaveghost_front_2800x2800px_1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "67026cdece301d60af27b6a68ba35a16ce0a80ab98a49b0b82e4d53c2f6c2b77",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-mumbai-noise-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-mumbai-noise-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000018_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ed07401c0cd1ba5261905d230e444a970530f8291f06bac9e42e6d93a9ed76e4",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-oud-immortel-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-oud-immortel-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_oudimmortel_front_2800_x_2800jpg.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "d9ed917b82c664e1934a2d03001e8d53d72f5597c50616f2373c851ee94153a5",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-pulp-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-pulp-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/8/0/806151_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "94a4117e017a738f1af5ac9c46abe858e25f0593c083dea3c5e70006be45df53",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-rose-of-no-man-s-land-absolu-de-parfum": {
+    "path": "/images/perfumes/byredo-rose-of-no-man-s-land-absolu-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_bs_27_2800x2800.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "0d648c5c7cf8cfc8a11f729b0ef46e433bc07e461dd06fe5d42db4865637c0fc",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-rose-of-no-man-s-land-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-rose-of-no-man-s-land-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_ronml_front_13544_1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ca3dbe45130cbfc6b570e151a77459416bdc5c82b5741caf541bb1be222e3618",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-rouge-chaotique-perfume-extract": {
+    "path": "/images/perfumes/byredo-rouge-chaotique-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b72f70e14f6d71dda5ac8c96978407e45acb61f07e374ae8bd412c059f24f5e3",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-slow-dance-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-slow-dance-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100227_1_full_no.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5f73dd2852b00734f255ddd0851e4fc47cc4000024ad79df12bb4adfd55346dd",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-vanille-antique-perfume-extract": {
+    "path": "/images/perfumes/byredo-vanille-antique-perfume-extract.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "d17513dfad5f5001681b2321887af5da401b03c1a28c0197979709073b5ed696",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-bois-corse-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-bois-corse-eau-de-parfum.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-bois-corse-BOISCOR100-front.webp?v=1761148913&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "1a4fd51837fc0c0733e99a05801c5170525fea5d52fb04840a2e37563f10cd0d",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-young-rose-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-young-rose-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_front_13544_young_rose.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "8bf3137ef7ca52fa1a36f8329622d6b8d5d645cc7ce2a48d4e6032ba298b886b",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-do-son-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-do-son-eau-de-toilette.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-toilette-100ml-doson100-1_694199fa-441a-43f4-9676-d5a6897f7fb5.jpg?v=1756926248&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "e979da1299a91ac0de69f9e3ef18a5b8253ca6286ed1d2e3ca1b471d47e6dd04",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-l-ombre-dans-l-eau-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-l-ombre-dans-l-eau-eau-de-toilette.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-l-ombre-dans-l-eau-eau-de-toilette-100ml-ombre100-1_baa5f0e8-8124-42b1-951e-4c19350a8aab.jpg?v=1756926421&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "714116c922b0afdca683926a02781a2274d49fab0cb8a47d3ea39600b931b6fe",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-lilyphea-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-lilyphea-eau-de-parfum.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-lilyphea-LILYPHEA100-front.webp?v=1761147490&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "ea25ef5b84dafb97daf10cc5cea409dfeb5b19c8bfa33a941c833be6c8fa3c14",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-corail-oscuro-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-corail-oscuro-eau-de-parfum.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-corail-oscuro_CORAIL100_front.webp?v=1761308090&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "95b655c23d4b729782a842be1b963205fc6e14d23a86cb94dc4d52dc852604cc",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-lunamaris-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-lunamaris-eau-de-parfum.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-lunamaris_LUNAMAR100_front.webp?v=1761312061&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "ce3e97bba03e48efcf114b1b8d2f8f3f9de7eab9ee757d6bcdb3ece4b362c217",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-rose-roche-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-rose-roche-eau-de-parfum.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-rose-roche_ROSEROC100_front.webp?v=1761313768&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "a09b9a3fa24ebf4f2adc39da2454bf5fdd3d4488652fb86f66a7df3a50ee91b4",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-tam-dao-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-tam-dao-eau-de-toilette.webp",
+    "sourceUrl": "https://diptyqueparis.com/cdn/shop/files/diptyque-tam-dao-eau-de-toilette-TAMDAO100V2_front.webp?v=1759146802&width=963",
+    "width": 540,
+    "height": 720,
+    "sha256": "40d8772b53f05c86d19c5a31635f2d121030ad4875df3dbcf1df5d48834e7f8b",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-bergamote-22-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-bergamote-22-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PB22100__PRODUCT_01--IMG_1200--BERGAMOTE22--170114674.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "e751dbee71d5c316b798f6a326c5fd08ccf36edc31872cd5940517acce738822",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-another-13-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-another-13-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA13100__PRODUCT_01--IMG_1200--ANOTHER13--122019503.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "e282689b65bf274982f9e5c09588695081a57ff2fa563e90513fae953629440b",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-eucalyptus-20-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-eucalyptus-20-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J3F801R000__PRODUCT_01--IMG_1200--EUCALYPTUS20-849950879.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "959911277d0e2d47ade4ab55af759f53546fb6f8fbfd5dd8b20ad89c12713d74",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-fleur-d-oranger-27-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-fleur-d-oranger-27-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PF27100__PRODUCT_01--IMG_1200--FLEURDORANGER27--2078864684.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c190dbe5d193eb496d6d1a72f4113af3b5a176f3f574f454f3985caa7303da85",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-jasmin-17-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-jasmin-17-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PJ17100__PRODUCT_01--IMG_1200--JASMIN17--544510800.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "50eabfbd604769b8daafca0968ab7a3cfa81469ad33e621f1319cb39e2e2371e",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-lavande-31-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-lavande-31-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J3LM01R000__PRODUCT_01--IMG_1200--LAVANDE31-1097843625.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "04d512367e8c7c935db403bd080e2ebe49602903e177abfb7b34009ea3fe1b8e",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-patchouli-24-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-patchouli-24-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "bf253403888cfa0f2f2711132e88cef1bbe559e0e2eac8e0835f5e006ac081fd",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-lys-41-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-lys-41-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL41100__PRODUCT_01--IMG_1200--LYS41-1175163581.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "dbc0d20808518b048436ce7985fc1ad208f678c19ec442abe1fc3e75afaaa11e",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-neroli-36-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-neroli-36-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PN36100__PRODUCT_01--IMG_1200--NEROLI36-1208041132.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "53952e28c6e11e70da011062fc6c1fd7a17f52fcc608e19121a26e368064a37b",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-the-matcha-26-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-the-matcha-26-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J34301R000__PRODUCT_01--IMG_1200--THMATCHA26--234238863.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "0db1575b5e399573b1de29ae7d93b7cc364aea097cef2fb64394b3f670bf1348",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-rose-31-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-rose-31-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PR31100__PRODUCT_01--IMG_1200--ROSE31-421446428.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "271ee5a0cd8cfb4402dc1e1211a73e72eeb9d8421eacaa6da5d37e5d70fdb9f7",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-violette-30-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-violette-30-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J1BR01R000__PRODUCT_01--IMG_1200--VIOLETTE30--1691444113.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "3d3ade28f0ab48e505c2db14f3f4f8dfc513ce448bf5dc5c51b58840634885d4",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-vetiver-46-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-vetiver-46-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PV46100__PRODUCT_01--IMG_1200--VETIVER46-2026942855.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "962d385db8528f37f45139cf9661bd231e8315e9865ba664d3f708bc9fe4240d",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-the-noir-29-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-the-noir-29-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PT29100__PRODUCT_01--IMG_1200--THNOIR29-478037310.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c382551ff213cf282142dc856cea59edaba6843a9aea9a7140fd659eb3b5fa4c",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-tonka-25-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-tonka-25-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PT25100__PRODUCT_01--IMG_1200--TONKA25--2090234159.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "e1306d51009b89619970b2fdd4768d233ab9ca62249fa3f6bef663e042e2f30d",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-untitled": {
+    "path": "/images/perfumes/maison-margiela-untitled.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw18559c89/images/products/MM046/MM046_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "aabfe685d78497e0ab86bd6c1dda3fee8e1f3bedb268d2931a6078b245fa15a8",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-untitled-l-eau": {
+    "path": "/images/perfumes/maison-margiela-untitled-l-eau.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw40c93aa2/images/products/MM047/MM047_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "a965414c13ad019eb23eaab4d934d96f6a7fb76c700ea647897b240f9aa71282",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-ylang-49-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-ylang-49-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PY49100__PRODUCT_01--IMG_1200--YLANG49--259684974.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "2f1de62752606464e42acffb22540c1246385ee14250bf8ab1325b40028b3324",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-delight-in-despair": {
+    "path": "/images/perfumes/maison-margiela-delight-in-despair.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw82a8db3f/images/products/MM189/mm_dmi_scentsorium_Packshot-Emotion_Delight-In-Despair.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "1d18797112852b269fd95a9e6ae32b5d075c8ac2ff6acdd95c9257197ab3bef2",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-anguish-awe": {
+    "path": "/images/perfumes/maison-margiela-anguish-awe.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwe54a06ae/images/products/MM187/mm_dmi_scentsorium_Packshot-Emotion_Anguish-And-Awe.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "6f51ddfee1c77a9d84931237c197fdeb3eafc4d33a06bd6fcfa4904c7b4c97da",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-mutiny": {
+    "path": "/images/perfumes/maison-margiela-mutiny.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw8abea238/images/products/MM048/MM048_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ad8a5ac2a4f358908ca43ba17c36a5d003c93f08fff03b1ca92e7a7e20f46a0b",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-afternoon-delight": {
+    "path": "/images/perfumes/maison-margiela-replica-afternoon-delight.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw2e3608cf/images/products/MM150/MaisonMargiela-REPLICA-EDT-3614274226454-10ML-ProductPage_2000x2000_01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "eb5d4875143c2e6f378f0db47ed0e3b62aa808e74420a1dd5e0c39e847b8d94f",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-at-the-barber-s": {
+    "path": "/images/perfumes/maison-margiela-replica-at-the-barber-s.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwdaaaf686/images/products/MM001/MM001_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "37459a24d121930091e2cb95766802f426086ba266403da82b241b3a1ec52f52",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-fit-of-folly": {
+    "path": "/images/perfumes/maison-margiela-fit-of-folly.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwd9665cb4/images/products/MM190/mm_dmi_scentsorium_Packshot-Emotion_Fit-Of-Folly.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "a3de53ece8f93e8885a78b25d90e65a8a091436833105279821a0219fc02056a",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-autumn-vibes": {
+    "path": "/images/perfumes/maison-margiela-replica-autumn-vibes.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwe3b093a0/images/products/MM002/new/MM_dmi_e-retail_pdp_replica-edt-autumn-vibes_alwayson_fullpage_3614273074186-ATF-2-1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5d89111d38ad961761f1590e97035ec9d4b84eef2c0bc02de64980b369925ebf",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-beach-walk": {
+    "path": "/images/perfumes/maison-margiela-replica-beach-walk.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw7e202427/images/products/MM003/1MM_dmi_e-retail_pdp_replica-edt-beach-walk_alwayson_fullpage_3605521651587-ATF-2%20(1).jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "8f35c940b98067bbaaf8dac9107dc66cb7c134cebe5f14b8167969753cc3a9de",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-bubble-bath": {
+    "path": "/images/perfumes/maison-margiela-replica-bubble-bath.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwdf13ae9b/images/products/MM004/new/MM_dmi_e-retail_pdp_replica-edt-bubble-bath_alwayson_fullpage_3614272943384-ATF-2-1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5a6ca4d9d3b937ec38d14592c6e537b4b0d2eac611f3930058919eca99ba9b49",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-blaze-of-stillness": {
+    "path": "/images/perfumes/maison-margiela-blaze-of-stillness.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwdae5cbe4/images/products/MM185/mm_dmi_scentsorium_Packshot-Emotion_Blaze-Of-Stillness.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "1e7ef96111be13c8cce00254f48620ebc283d70d3539a404798e95020f8f66ad",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-chasing-sunsets": {
+    "path": "/images/perfumes/maison-margiela-replica-chasing-sunsets.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwaf03be3c/images/products/MM183/D2C_PDP_CS_ATF1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c3df06e4e71491e57c6bd3a5a22d611b7a9242c4c586c81c350ec92f402455b1",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-by-the-fireplace": {
+    "path": "/images/perfumes/maison-margiela-replica-by-the-fireplace.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw90b3ccd2/images/products/MM005/MM005_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "767f7bfa911ff34cda453fe11466f3e08c73e3c2acdc01ca24de944427d7ba8c",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-coffee-break": {
+    "path": "/images/perfumes/maison-margiela-replica-coffee-break.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw733784e8/images/products/MM006/MM006_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "890cf40dca1484ca5892bbf43174b703323b839b7fc176eaa9ed7dc2c4461976",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-dancing-on-the-moon": {
+    "path": "/images/perfumes/maison-margiela-replica-dancing-on-the-moon.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwb2bea881/images/products/MM153/1_2000x2000.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "de1bc58aa7726d9668e45f474db7329b1b69032c9050879e66839c4ba0e47135",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-flower-market": {
+    "path": "/images/perfumes/maison-margiela-replica-flower-market.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw8379230a/images/products/MM007/1MM_dmi_e-retail_pdp_replica-edt-flower-market_alwayson_fullpage_3605521651167-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ba10a34da17223b5ac74e07ab485904013fbe3744be1777029ed3a62be8c6784",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-flying": {
+    "path": "/images/perfumes/maison-margiela-replica-flying.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw11f71d86/images/products/MM152/MaisonMargiela-REPLICA-EDT-3614271563408-ProductPage_Desktop_01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "dc5130cf3976d8d842057d982620b756ae7ad17bd93f1655b0d6ad02ed0b23ad",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-from-the-garden": {
+    "path": "/images/perfumes/maison-margiela-replica-from-the-garden.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwe3565918/images/products/MM135/1MM_dmi_e-retail_pdp_replica-edt-from-the-garden_alwayson_fullpage_3614273939973-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ce5da81fe43600a389198b2a0e6f3322b64ddb04eec1e698827754ae4471d4ac",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-lazy-sunday-morning": {
+    "path": "/images/perfumes/maison-margiela-replica-lazy-sunday-morning.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwaef817ae/images/products/MM009/1MM_dmi_e-retail_pdp_replica-edt-lazy-sunday-morning_alwayson_fullpage_3605521932464-ATF-2%20(1).jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "a4145ca433b1efc8ee93115964e8a1a02ecdac447d27566a866c145423db8014",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-matcha-meditation": {
+    "path": "/images/perfumes/maison-margiela-replica-matcha-meditation.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw8d27f252/images/products/MM010/1MM_dmi_e-retail_pdp_replica-edt-matcha-meditation_alwayson_fullpage_3614273312370-ATF-2%20(1).jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "016bec6175ca83167aaacadddd586793a6d85bef42eb67d2d603c37dd700b0e1",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-on-a-date": {
+    "path": "/images/perfumes/maison-margiela-replica-on-a-date.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwfade8eab/images/products/MM086/1MM_dmi_e-retail_pdp_replica-edt-on-a-date_alwayson_fullpage_3614273711784-ATF-2%20(1).jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "02844f2d4e942fdea4557fe983cb75457aaa38c33c8a6f7460078ef135f2a8cc",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-sailing-day": {
+    "path": "/images/perfumes/maison-margiela-replica-sailing-day.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw283cbcf5/images/products/MM011/1MM_dmi_e-retail_pdp_replica-edt-sailing-day_alwayson_fullpage_3614272404786-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "aa02e32949866810bcfa5b0e92c7b3de01bbf58a5d51bb52c384dc79a4887f7b",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-celestial-whispers-eau-de-parfum": {
+    "path": "/images/perfumes/maison-margiela-replica-celestial-whispers-eau-de-parfum.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwd2e20e6a/images/products/MM165/MoodVisual_Packshot_CelestialWispers_EDP.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "27c7d0289537d6557416361debf393217fb4374c692ff89c30eddd29a3f7daf0",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-soul-of-the-forest": {
+    "path": "/images/perfumes/maison-margiela-replica-soul-of-the-forest.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw41b27bc8/images/products/MM151/MaisonMargiela-REPLICA-EDT-3614271429902-ProductPage_Desktop_01.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "30c9bbf7c5bd61e66f538ace74fb37ea15dff330ed0771cab6ee430ecc969453",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-springtime-in-a-park": {
+    "path": "/images/perfumes/maison-margiela-replica-springtime-in-a-park.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw46c0196c/images/products/MM012/1MM_dmi_e-retail_pdp_replica-edt-springtime-in-a-park_alwayson_fullpage_3614272661264-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "3e2e30645521b9a390a0bd66816a3e8eb765ad38c39c380b625c2c560c5670ad",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-under-the-stars": {
+    "path": "/images/perfumes/maison-margiela-replica-under-the-stars.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwb497af4a/images/products/MM117/1MM_dmi_e-retail_pdp_replica-edt-under-the-stars_alwayson_fullpage_3614274017069-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "12e90b58bb8cbea6a6511c9e8cbf8a69732080e0534c66c027e440f7e5fbdac0",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-under-the-lemon-trees": {
+    "path": "/images/perfumes/maison-margiela-replica-under-the-lemon-trees.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw6d02bcba/images/products/MM013/1MM_dmi_e-retail_pdp_replica-edt-under-the-lemon-trees_alwayson_fullpage_3614272404670-ATF-2.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "9c528abaa5d68118d3625d8b55a308d8c77d9daad29271b5560e547303cfc1a7",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-eau-rose": {
+    "path": "/images/perfumes/diptyque-eau-rose.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eauroseeaudetoilette-ROSE100V2-front.webp?v=1764594823",
+    "width": 540,
+    "height": 720,
+    "sha256": "7d188d7e61fa5c04c21fd2cee1e4f801d85a5e6913432273440b8de5a3ddcab7",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-white-suede": {
+    "path": "/images/perfumes/tom-ford-white-suede.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T77901_2000x2000_0.png?v=1796600691",
+    "width": 720,
+    "height": 720,
+    "sha256": "034588d102e2fef74330cb6311ab25eaf03e27597a819dfddfaf19f7894f91c2",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-peony": {
+    "path": "/images/perfumes/jo-malone-peony.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L3AF01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "c5d654d3698385f304ccef954064a9518c65e3c80718fba4e33e7149adb24d56",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-mirto": {
+    "path": "/images/perfumes/acqua-mirto.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw43968b94/images/hi-res-1/ADPADP082910-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "92feec80458262009ff009a7ee291cb4339924d67d0d70f9d1adbba9ac10a89e",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-154-cologne": {
+    "path": "/images/perfumes/jo-malone-154-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0GC01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d2f0d9ad7be9d98e4ac8f63423a5342e7c23f6ee97dd4875b2b5db39f673a8b6",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-amber-labdanum-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-amber-labdanum-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2CD01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "3f4f0e5bb1a2e25a391564daa6166ad36215f9b799801baed9bd7e3288d19779",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-basil-neroli-cologne": {
+    "path": "/images/perfumes/jo-malone-basil-neroli-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L5NH01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "70835f015e8a716a7c9f6c4097b3699fd727745b3303f0fac05b52bdc27c955e",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-bronze-wood-leather-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-bronze-wood-leather-cologne-intense.webp",
+    "sourceUrl": "https://images.bloomingdalesassets.com/is/image/BLM/products/2/optimized/10157602_fpx.tif?fmt=jpeg&wid=800",
+    "width": 576,
+    "height": 720,
+    "sha256": "2cef5b2b1cd83f1d50d7830e1e2ef91230bd5f52699811d899df9377243b778e",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-beach-blossom-cologne": {
+    "path": "/images/perfumes/jo-malone-beach-blossom-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0JZ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "3ce8abfc11697ea7567b3d33935b9eab9c6120cc98e7b41039329fb34eda8a5f",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-blackberry-bay-cologne": {
+    "path": "/images/perfumes/jo-malone-blackberry-bay-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L32R01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "cf6a657a3ca4f602a39ca022ff42d0a3d1435790cae865d178f68fe41a8c6d06",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-blue-agava-cacao-cologne": {
+    "path": "/images/perfumes/jo-malone-blue-agava-cacao-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L8WP01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "8a854976cbe01d84d1f3d45476249b699f233ce559a911c55c36b0e35c6fb4c4",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-carrot-blossom-cologne": {
+    "path": "/images/perfumes/jo-malone-carrot-blossom-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L4BC01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "9e4470a054f76fd9ca363cdd603cf60645375d731fddf99636e686f586cdeb73",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-dark-amber-ginger-lily-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-dark-amber-ginger-lily-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX601_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "36683e81dd879e1ff300c05ef74a7abc54524952955db7d5bc948c3de5b31af9",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-cypress-grapevine-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-cypress-grapevine-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7MB01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "7fdd5f30bd28a33e88d751cb5e5d7efc252bf8d8d946e980c233413651c83dc8",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-earl-grey-cucumber-cologne": {
+    "path": "/images/perfumes/jo-malone-earl-grey-cucumber-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L38L01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "3a4d39d0a88ce38e4eacfae547c5835d961580fa9355dc4aada10e72cc410630",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-english-oak-hazelnut-cologne": {
+    "path": "/images/perfumes/jo-malone-english-oak-hazelnut-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L6TF01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "e45005036ab952e27af1a4234279256f004da4a8a47276f28fa51054446134e2",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-english-pear-freesia-cologne": {
+    "path": "/images/perfumes/jo-malone-english-pear-freesia-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L26L01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d6818cae665160bbdc62d5e0dec4affab20028387ca79d1d2c625e7c08696696",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-gardenia-oud-absolu": {
+    "path": "/images/perfumes/jo-malone-gardenia-oud-absolu.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L6NP01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "135883f9b9dd0fd706a38a48645a4013b2628b5694a12b2bfdaea76a6cfc3566",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-ginger-biscuit-cologne": {
+    "path": "/images/perfumes/jo-malone-ginger-biscuit-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7RQ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "46de0817334e931d7664b3df65da0753fb0169be17b14b67ba2556de94cadc69",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-english-pear-sweet-pea-cologne": {
+    "path": "/images/perfumes/jo-malone-english-pear-sweet-pea-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKKJ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "6be83372ee6f72aa4737dd1f57df0ba3dfc56d8dd1b6e08f6ce5afbfed7f134c",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-grapefruit-cologne": {
+    "path": "/images/perfumes/jo-malone-grapefruit-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L00C01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "c0417361a9b96a53a7fc919e8880bcc5756328bfa59ba50222acd27488c3b72d",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-hinoki-cedarwood-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-hinoki-cedarwood-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKMJ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d4cf98561f15ac9dc883c5dbc407e32b54e8b30241a88a20c198c266432204ce",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-honeysuckle-davana-cologne": {
+    "path": "/images/perfumes/jo-malone-honeysuckle-davana-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7JL01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "3e0150b421291f6fc5613db66648d3bf5b9481cfa0cba76bc7967c9a229bcff5",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-jasmine-sambac-marigold-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-jasmine-sambac-marigold-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX101_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "cc451257043cf0c276ba6075dc3e26fb15c0d0729f5f5fe2a46a89ea74f70962",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-myrrh-tonka-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-myrrh-tonka-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX201_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "bbdc1209350dc9be5f40c4195f91d95b825938ad83ab4fb14b5a0d187505dbed",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-lime-basil-mandarin-cologne": {
+    "path": "/images/perfumes/jo-malone-lime-basil-mandarin-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L00401_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "c2d4a2d28ab4ffe38b3bcb3c9c57ba90c7995a28781b67bd3be268c441418fbf",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-moonlit-camomile-cologne": {
+    "path": "/images/perfumes/jo-malone-moonlit-camomile-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGK701_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "e85413255357f40048fbfe730723c4e02c7b97a54fbee74830a53a09b12588f3",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-mimosa-cardamom-cologne": {
+    "path": "/images/perfumes/jo-malone-mimosa-cardamom-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L51C01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "363bf439e59f09940a172da02997f6494d59456336f76963aca36859d8e0b56e",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-orange-blossom-cologne": {
+    "path": "/images/perfumes/jo-malone-orange-blossom-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0JJ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "2410198a37782789c70303314a9866a15b4a376961ab9cd3773e88e23a3f052c",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-nutmeg-ginger-cologne": {
+    "path": "/images/perfumes/jo-malone-nutmeg-ginger-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L00M01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "f846831b2e99a3e87cbcb7f4e625b2ac7a2211e5dfe1a2ac83fa84bf07d13599",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-nectarine-blossom-honey-cologne": {
+    "path": "/images/perfumes/jo-malone-nectarine-blossom-honey-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0Y501_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "6e3b3fd45bdb74c902dbf5e01fb09addec43b7e357b6c10034ae257894172cb5",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-orange-bitters-cologne": {
+    "path": "/images/perfumes/jo-malone-orange-bitters-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L76S01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "c82b71eb51e8c1ddf330185811ecb7b3084353297378af57205fe51f8c0b83c5",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-oud-bergamot-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-oud-bergamot-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX301_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "32056231bb3493e9cc5a3ec97d2cc0aab229e21241d0c1121e7290782348c126",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-pomegranate-noir-cologne": {
+    "path": "/images/perfumes/jo-malone-pomegranate-noir-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L10G01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "868c399c4ced0d50b12f4b31775bde09f4642e3e5ccb8e774a8221a220938d87",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-orange-marmalade-cologne": {
+    "path": "/images/perfumes/jo-malone-orange-marmalade-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7GZ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "313b2d8cb0cf97aad0a7be0743abb38f65a2d09ac437aa57d3d730da8f4e1a50",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-poppy-barley-cologne": {
+    "path": "/images/perfumes/jo-malone-poppy-barley-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "2f6cd90b64f6de88b482c4d4d52f91f17f3d38d2c013a72c185825f90c1c8322",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-red-hibiscus-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-red-hibiscus-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LJKF01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "6d95cf661f677f173abdc9bc1619401c21e9ae6980dbb429e396e4b28db8777a",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-rose-white-musk-absolu": {
+    "path": "/images/perfumes/jo-malone-rose-white-musk-absolu.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L6NM01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "324fce15e59277b0d68231ecb3a022eb0d54a791561875407c1f00782a06f951",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-raspberry-ripple-cologne": {
+    "path": "/images/perfumes/jo-malone-raspberry-ripple-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L3Z601_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "99e2df1b2bda86bf26f27fb8db03c3eae2dedb39521489630e035318dfc5da45",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-red-roses-cologne": {
+    "path": "/images/perfumes/jo-malone-red-roses-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L08E01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "cd0a2f9f0b53ec630d0be69ab17ec271e7baa1efbabd62398a8f6497877f75c8",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-sea-salt-bergamot-cologne": {
+    "path": "/images/perfumes/jo-malone-sea-salt-bergamot-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L5SA01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "8ad8431cecaeae3c70d6345d43373f70726853eb4ce973a51d0cccd53e8d9cdd",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-scarlet-beetroot-cologne": {
+    "path": "/images/perfumes/jo-malone-scarlet-beetroot-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L4BD01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "dc5377df1ba0361f92df7d00c65b533a29c853515ddb0b1e055ea31d22fa8e56",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-scarlet-poppy-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-scarlet-poppy-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2D301_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "dcb5ac664fd26c0afc24cbbf540ace5e475af8b79b95ee215990ecd73f83121f",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-silver-birch-lavender-cologne": {
+    "path": "/images/perfumes/jo-malone-silver-birch-lavender-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "5915c2ea29b4d2aea1373d23133295a8a98074cbe9ee168f1d11b68b94acb2bd",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-taif-rose-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-taif-rose-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L5QQ01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "01f0651fd1372a2cea62b156f6e5b7114532f4b07642a003b237e09c0c8b67c2",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-tuberose-angelica-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-tuberose-angelica-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX401_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d102b1b506e7292abc0201efa300293fe43f1f92621d33e8162c7029f7b4e209",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-vanilla-anise-cologne": {
+    "path": "/images/perfumes/jo-malone-vanilla-anise-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L1TW01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "310ada2cc414250e1a5721e47bc9136aa5e833b1a3cec598b74d84b2da0ec084",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-tangerine-honey-cologne": {
+    "path": "/images/perfumes/jo-malone-tangerine-honey-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L76B01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "c8fd8a3d732c9fe511d9d55c131a195f28ad84d916f11e57dca0fc08da655de3",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-vanilla-scotch-cologne": {
+    "path": "/images/perfumes/jo-malone-vanilla-scotch-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L78Z01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "2b95c8a601e90c8b63d151ca5f596ef68fff9b4ce7f7c3c47c29dbb8b8e3e185",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-velvety-butternut-cologne": {
+    "path": "/images/perfumes/jo-malone-velvety-butternut-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L4BE01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d97383b4b0aa326193d409383df717cb61a879aae4845f78a2c6e00854b95e03",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-violet-amber-absolu": {
+    "path": "/images/perfumes/jo-malone-violet-amber-absolu.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L6NN01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "94fc55ba86d77e0b406f4dc49f7cac585f5d269eedcec76031764aa2791eb2f3",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-waterlily-cologne": {
+    "path": "/images/perfumes/jo-malone-waterlily-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LALY01_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "99a9263126c6fbb9c21a85615754a57745502d618f8195f99a95f4de2f74d153",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-velvet-rose-oud-cologne-intense": {
+    "path": "/images/perfumes/jo-malone-velvet-rose-oud-cologne-intense.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX501_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "1c7d5e4bd7b1680aabe496c5c545d3930a215ef19dfbc71285613690ce1286c2",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-bitter-peach-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-bitter-peach-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T94101_2000x2000_0_a042fba3-9f22-444e-b56c-9bca24471ed4.png?v=1796608966",
+    "width": 720,
+    "height": 720,
+    "sha256": "fdfe62496e1924cdbf671467d06686c1973bb3eaab4846d46d768d2f75f61cda",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-black-orchid-reserve-parfum": {
+    "path": "/images/perfumes/tom-ford-black-orchid-reserve-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T1Z101_3000x3000_0.png?v=1796594525",
+    "width": 720,
+    "height": 720,
+    "sha256": "7803a1094e0d03168f1aee15e72a8fd66a9b0a75be54c91e343ded433f0d8e04",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-cafe-rose-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-cafe-rose-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TCY401_2000x2000_0.png?v=1796621370",
+    "width": 720,
+    "height": 720,
+    "sha256": "ca150a719fac62b8ae28803d82677edc35d7bce4a78607d89058bbe703fa7c47",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-costa-azzurra-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-costa-azzurra-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T9AT01_2000x2000_0.png?v=1796578685",
+    "width": 720,
+    "height": 720,
+    "sha256": "bfe0ea7c608dc1a7d4bf3381722bd7d065f2e0afe96d80d74a913e477824e758",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-wild-bluebell-cologne": {
+    "path": "/images/perfumes/jo-malone-wild-bluebell-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "d19d2da586271a2b6b90a550104ee8b491710d7a0fc690715c94986e3c208497",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-eau-d-ombre-leather-eau-de-toilette": {
+    "path": "/images/perfumes/tom-ford-eau-d-ombre-leather-eau-de-toilette.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEF601_3000x3000_0.png?v=1796621372",
+    "width": 720,
+    "height": 720,
+    "sha256": "0633140cb8bac6df8eac60c02f4436a5724c3522db21b49d2cfd3edd6807677f",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-eau-de-grey-vetiver-eau-de-toilette": {
+    "path": "/images/perfumes/tom-ford-eau-de-grey-vetiver-eau-de-toilette.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T3S301_3000x3000_0.png?v=1796580506",
+    "width": 720,
+    "height": 720,
+    "sha256": "a8ac0365e9fe010a548eaef0445e9ace094cbb2df782582109e6964b35290678",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-wood-sage-sea-salt-cologne": {
+    "path": "/images/perfumes/jo-malone-wood-sage-sea-salt-cologne.webp",
+    "sourceUrl": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L41501_1000x1000_0.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "e853a0098b45a9ab188a6ffc9907c0dade4e3b19e3b070f6bc0664ddca3c739e",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-jasmin-rouge-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-jasmin-rouge-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0WT01_2000x2000_0.png?v=1796594521",
+    "width": 720,
+    "height": 720,
+    "sha256": "ce1e233bec10457c9de0d8300ea9df9a777dcf167d1ee6d087dfd2a903f49e76",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-mandarino-di-amalfi-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-mandarino-di-amalfi-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T1Y501_2000x2000_0.png?v=1796578710",
+    "width": 720,
+    "height": 720,
+    "sha256": "9a9334ae1ab5f2e3429a02677ac69bf023d66959d5d18048e902fd3b1ab014ab",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-myrrhe-mystere-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-myrrhe-mystere-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TE9P01_2000x2000_0.png?v=1796578687",
+    "width": 720,
+    "height": 720,
+    "sha256": "1ab00502f4afeb06142b2ed70defb494331b87ae6a2eacb5d12df4949a75f581",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-noir-extreme-parfum": {
+    "path": "/images/perfumes/tom-ford-noir-extreme-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TC7A01_2000x2000_0.png?v=1796613852",
+    "width": 720,
+    "height": 720,
+    "sha256": "bdea8a273044724dc6ac147f85962ce0d1e79e488e3e48b779b1731b160213ef",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-eau-de-soleil-blanc-eau-de-toilette": {
+    "path": "/images/perfumes/tom-ford-eau-de-soleil-blanc-eau-de-toilette.webp",
+    "sourceUrl": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T06D01_3000x3000_0_b0d7a412-0546-44a5-ad19-1a526bcffc63.png?v=1796252445&width=1200",
+    "width": 720,
+    "height": 720,
+    "sha256": "8f893126528c7db88f30f7369a2e9810d0418c09b21f28d2ff9fc2df210b78f2",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-soleil-blanc-parfum": {
+    "path": "/images/perfumes/tom-ford-soleil-blanc-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TE9101_3000x3000_0.png?v=1796594521",
+    "width": 720,
+    "height": 720,
+    "sha256": "f17adee289ae3f153425a87e29b853e4a7d212ea76189887e77db2172e820535",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-taormina-orange-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-taormina-orange-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T3Z501_3000x3000_0_15707519-adee-4bb9-a01f-62f00a7e8a86.png?v=1796613925",
+    "width": 720,
+    "height": 720,
+    "sha256": "1c735406d10549c1709cfe2012e13a57049da6de266ac4b73f1778b2dcbcfe36",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-tobacco-chocolat-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-tobacco-chocolat-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T4Q901_3000x3000_0.png?v=1796578701",
+    "width": 720,
+    "height": 720,
+    "sha256": "d6b79d3c0f3c7025f0190a9061b7abe0663f7e0dbcff4bb43755f566a47f011e",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-tobacco-vanille-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-tobacco-vanille-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T01K01_2000x2000_0.png?v=1796601608",
+    "width": 720,
+    "height": 720,
+    "sha256": "78e8f7c34ef16bfa183ffc6a5e07182976d61037fbbd0b378d57a3f933ea5c79",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-tuscan-leather-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-tuscan-leather-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T00H01_2000x2000_0.png?v=1796601606",
+    "width": 720,
+    "height": 720,
+    "sha256": "b9a58cbf835600c0b4ac31423dc90622c5e838f0c3e66f768bb6df732963867c",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-tobacco-vanille-parfum": {
+    "path": "/images/perfumes/tom-ford-tobacco-vanille-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T54S01_3000x3000_0.png?v=1796578713",
+    "width": 720,
+    "height": 720,
+    "sha256": "d17b47b26b48beaf8f237ef35fbceef737ab2957fb98555c3405816eca92cd26",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-mister-marvelous-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-mister-marvelous-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/mob_mistermarvelous_edp-100_d.jpg",
+    "width": 643,
+    "height": 720,
+    "sha256": "30a251eec8b3df6100f8cac383ef634bf0fbaa3f0ac15c2f8bcc3a735fbf12b7",
+    "verifiedAt": "2026-12-07"
+  },
+  "byredo-super-cedar-eau-de-parfum": {
+    "path": "/images/perfumes/byredo-super-cedar-eau-de-parfum.webp",
+    "sourceUrl": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_25_fragrance_edp_100ml_super_cedar__front.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "d285ee39bf4bb651c88b72c93625d971a7e4f1f1608a6bc10c2acc1a3ab0c723",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-do-son-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-do-son-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1756926261",
+    "width": 540,
+    "height": 720,
+    "sha256": "713aca572b8068d02adbdfacb35d3351b9823dba26eaf99926118f8afa474c8e",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-eau-des-sens-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-eau-des-sens-eau-de-toilette.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-des-sens-eau-de-toilette-50ml-sens50v1-1_4fa3b7ef-2d42-48b5-b8af-83415c81e889.jpg?v=1756925454",
+    "width": 540,
+    "height": 720,
+    "sha256": "c818a090d67792e94b01a19f4d58d0ee07f7b3282962130000d44397c242cf29",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-eau-rihla-eau-de-parfum-intense": {
+    "path": "/images/perfumes/diptyque-eau-rihla-eau-de-parfum-intense.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-rihla-eau-de-parfum-MEASTP75C_front.webp?v=1759147564",
+    "width": 540,
+    "height": 720,
+    "sha256": "7341eb618e076b69e343fd85cdc132e5747e71337da89c9dadf8fe7c474ca2e8",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-eau-rose-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-eau-rose-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-rose-eau-de-parfum-75ml-rosep75c-1.jpg?v=1756924626",
+    "width": 540,
+    "height": 720,
+    "sha256": "91285262072f9401f7dcecbbb1604bc3749ce475bd492e4caa0acfd6aee05dbd",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-fleur-de-peau-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-fleur-de-peau-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1759144672",
+    "width": 540,
+    "height": 720,
+    "sha256": "776138385d3c42ae6365d14faa9b5c099385a41b26381ac42b596faf579522c8",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-l-eau-papier-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-l-eau-papier-eau-de-toilette.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-l-eau-papier-eau-de-toilette-PAPIER100_front.webp?v=1759145917",
+    "width": 540,
+    "height": 720,
+    "sha256": "d2297cc3e1348b37d12a6eb250a79a1acb5324bd5637d60b60d47970489178ef",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-lazulio-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-lazulio-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-lazulio-essence-PREM06100_front.webp?v=1759146396",
+    "width": 540,
+    "height": 720,
+    "sha256": "d8470bc438691e03277ca959552add4c7b5cbc326be92f0e3d4f4dabe980f9d5",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-orpheon-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-orpheon-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-orpheon-eau-de-parfum-75ml-orphp75c-1.jpg?v=1756923236",
+    "width": 540,
+    "height": 720,
+    "sha256": "2ef2d5e96da7d3bedecee4b83b607921c51110eced75917fbec3d927d83fc7e1",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-philosykos-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-philosykos-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-philosykos-eau-de-parfum-PHILOP75CV1_front.webp?v=1759145433",
+    "width": 540,
+    "height": 720,
+    "sha256": "91ecc652655af2b5fd3558e48ac4e6d78d87640944dc7a75409743cab733c193",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-philosykos-eau-de-toilette": {
+    "path": "/images/perfumes/diptyque-philosykos-eau-de-toilette.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-philosykos-eau-de-toilette-100ml-philo100-1_0831aeef-f2a4-4617-a6a1-6ea9bb724a47.jpg?v=1756925907",
+    "width": 540,
+    "height": 720,
+    "sha256": "1727c5bcf41488104ea4c4bed4098d8a1956012b5bcc7947e30f2923cf622d9f",
+    "verifiedAt": "2026-12-07"
+  },
+  "diptyque-tam-dao-eau-de-parfum": {
+    "path": "/images/perfumes/diptyque-tam-dao-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-tam-dao-eau-de-parfum-TAMDAOP75CV1_front.webp?v=1759145231",
+    "width": 540,
+    "height": 720,
+    "sha256": "726a5df9dc87b39fe936782b9cf0f8d796e76fac55754544682d2cbaf89d3a9c",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-ambrette-9-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-ambrette-9-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b2a7c720a68c475f01a9728ef3e09408f71511d6cbdb3cb69e0f1733dd15ddc6",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-baie-19-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-baie-19-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J2JX01R000__PRODUCT_01--IMG_1200--BAIE19-875228404.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "76a114e00db05c61ebf0124395ee83de07c8991d4a02ad2d1506cc88d2ceeef1",
+    "verifiedAt": "2026-12-07"
+  },
+  "le-labo-labdanum-18-eau-de-parfum": {
+    "path": "/images/perfumes/le-labo-labdanum-18-eau-de-parfum.webp",
+    "sourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL18100__PRODUCT_01--IMG_1200--LABDANUM18-1222174597.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "1525116db382a2550a86ce86aafae419709f1fbf7fc36e5d0adf3eab7b45c928",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-arancia-di-capri-eau-de-toilette": {
+    "path": "/images/perfumes/acqua-di-parma-arancia-di-capri-eau-de-toilette.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw466f66b5/images/hi-res-1/ADPADP082904-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "fa034688bc4b1ee904c0520fb07ef58df49a30252d0bdcf2ca350abd21ce3f95",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-arancia-di-capri-la-riserva-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-arancia-di-capri-la-riserva-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwcafe9973/images/hi-res-1/ADPADP082585-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c469f57d7fba493f89f8b68e6d644f762d2b2e5648d6e9f45ae18bfc1aab2ab2",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-bergamotto-la-spugnatura-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-bergamotto-la-spugnatura-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw288c27f5/images/hi-res-1/ADPADP083372-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "655ece1c9ac173c8a51b71940d85246860ab30e8b5c2b8477a829b55b44965ea",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-bergamotto-di-calabria-eau-de-toilette": {
+    "path": "/images/perfumes/acqua-di-parma-bergamotto-di-calabria-eau-de-toilette.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw95bbca7a/images/hi-res-1/ADPADP082913-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "72d12a79509061a52ce7642b3e9bd5f6cd2f975064463f3587c28befa63a7708",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-buonanotte-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-buonanotte-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwa1653356/images/hi-res-1/ADPADP083144-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "50c8a226aa4c50f86d233020e7d25e783414990189202bb2d03be056c2c5ac35",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-dolce-far-niente-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-dolce-far-niente-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw4fbd0472/images/hi-res-1/ADPADP083148-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "04d5161d0885c6559b6732e8479e42c9418910d99e635c983c806f2ec0dc7f0d",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwa7ce96ec/images/hi-res-1/ADP082484.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "0949fd415c090cfcf5f0e33c20e6e7bfa06b657a860dcccc35e9276240e656f8",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-amore-mio-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-amore-mio-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw26877133/images/hi-res-1/ADPADP083327-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c103bec6bab4d855856d6afef99ae4ed54f314ee09727e0ee755f824f88399e8",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-al-bacio-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-al-bacio-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw320e2ec7/images/hi-res-1/ADPADP083409-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "8f1eb895b93afb3e8274b392872b74ccdcb891094154baa52ac3fd1b02b1e379",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-cedro-virtuoso-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-cedro-virtuoso-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw2ddda218/images/hi-res-1/ADPADP083495-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "c51b5ef5a5fef6a8c51519df20f87eb4640085038d517d3b66df079ccc056fe2",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-c-l-u-b-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-c-l-u-b-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw698ff5cb/images/hi-res-1/ADPADP082821-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "a768e7377265346928859d36612d6c4f8899ccf21f7fb6b4cbe22bdc4f7d8537",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw10b9a185/images/hi-res-1/ADPADP082806-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "a9c2b5496db94b6d757b30a264d235e61983de9fbe25ab0baa21ca3a5b019669",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-buongiorno-gioco-del-destino-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-buongiorno-gioco-del-destino-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwe5fceaaf/images/hi-res-1/ADPADP083152-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "6a8e3d2d7bcb1cc0e593c0d8d800a9ac74783408e5769e8fd35bb60769d34f67",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-il-profumo-millesimato-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-il-profumo-millesimato-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwfcda64af/images/hi-res-1/ADPADP083140-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "3f8d5d7da77bcb023e73e7790dd863beb6084cca6814fe4a5b7819f67952d532",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-intensa-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-intensa-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw3d842bc1/images/hi-res-1/ADPADP082810-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "f7d18f28dea026a9d406373f6379d24b0f450432a99aded17a30839a0ce3e83d",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-il-profumo-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-il-profumo-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw793fda32/images/hi-res-1/ADPADP082498-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "76abd686451d777290563798db085b8edcd02b023b7722305ffd5ffa0b6df8d1",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-essenza-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-essenza-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw9de65385/images/hi-res-1/ADPADP082817-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "2b04cb0bfe4c864395e46f22082cfaf286b7f4aa6261979d55d484da261f8442",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-crystal-incense-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-crystal-incense-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwce13df09/images/hi-res-1/ADPADP082777-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "391dcaf44137b0f70e99081990cc2353115e8a765816a7388045b197e78a516d",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-colonia-pura-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-colonia-pura-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw15dbf585/images/hi-res-1/ADPADP082813-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "848d879cf56c5d0ec29db385642f750eec0618d491682d5b380763f94c0720bb",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-gelsomino-a-freddo-ambrosia-extrait-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-gelsomino-a-freddo-ambrosia-extrait-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwc2122806/images/hi-res-1/ADPADP082755-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "23de7d5993390378bd39a00029b971071b1feee748ddcfe7dd4618f4aba97c70",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-fico-di-amalfi-eau-de-toilette": {
+    "path": "/images/perfumes/acqua-di-parma-fico-di-amalfi-eau-de-toilette.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw0d58fb0b/images/hi-res-1/ADPADP082907-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "60f2986f6e00b2e3ac8c21bcbd01233c6715d3b6c652dfcaacd36ac347c77305",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-gelsomino-a-freddo-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-gelsomino-a-freddo-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwe2fdec5a/images/hi-res-1/ADPADP082744-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "f38b47369232798b8d3a673f2e77641fba8888c0c3c3d5c9536756fa8b12654b",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-fico-di-amalfi-la-riserva-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-fico-di-amalfi-la-riserva-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwb924f691/images/hi-res-1/ADPADP082588-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "768391cd37c1d5abb84f0da03a1436d091ecdcc282e3900d9bca7966782816fd",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-luce-di-rosa-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-luce-di-rosa-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwe4ae1325/images/hi-res-1/ADPADP083016-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5e3e1624330e8f3311c66c2b0dd985c2393d9789f1d677194d0b5eccc25c34fc",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-mandarino-di-sicilia-eau-de-toilette": {
+    "path": "/images/perfumes/acqua-di-parma-mandarino-di-sicilia-eau-de-toilette.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw38063275/images/hi-res-1/ADPADP082916-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "f7daf198db24d5420e7c0b8a62e7debcc4315744b54467d21636c54735defcfa",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-magnolia-infinita-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-magnolia-infinita-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw595a53f8/images/hi-res-1/ADPADP083052-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5c41a88a27b9f6daa7d9e82144cdbf51ab4d9fd920505d6e98132f9a9fd40cb0",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-magnolia-nobile-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-magnolia-nobile-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwcaf9ca2e/images/hi-res-1/ADP47001-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "cc7ba140ba5e00404064e01f3ea3a2ff15bf9fc319e017277c78d037cdda0455",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-mandorlo-di-sicilia-eau-de-toilette": {
+    "path": "/images/perfumes/acqua-di-parma-mandorlo-di-sicilia-eau-de-toilette.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwbbe50948/images/hi-res-1/ADPADP082919-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "eb63b841d2825c1339ccc3ee770110d3d6bd586eeb435e428fa9592d9f626d2f",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-osmanthus-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-osmanthus-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw827f0e62/images/hi-res-1/ADPADP082995-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "5507436d31ec479a15c64ed3e6da28b86268e5a704eafef385b50cda544083fc",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-note-di-colonia-i-eau-de-cologne": {
+    "path": "/images/perfumes/acqua-di-parma-note-di-colonia-i-eau-de-cologne.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw239779cc/images/hi-res-1/ADP29001-150ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "69654e75437ed030b893268682314ed7e989f9967f1752576fb40552903a59d3",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-mirto-di-panarea-la-riserva-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-mirto-di-panarea-la-riserva-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwf413043b/images/hi-res-1/ADPADP082591-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ab9e591e614d5ae4c510818304a11f8065411bc20c99dd9f4a1cdca56bba40cc",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-oud-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-oud-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwcd0cfbfd/images/hi-res-1/ADPADP082999-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "870c7cc069f7a4ab713216c6eb63cf4c7cde508570574b48f91c69cba453fdb7",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-oud-ambrosia-extrait-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-oud-ambrosia-extrait-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwdfa6a37d/images/hi-res-1/ADPADP083516-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "bfbae65b629bed2fbecfc37b007d3a0559809bc9609d89afaed97a1e035227ac",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-oud-spice-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-oud-spice-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dweb26d4b6/images/hi-res-1/ADPADP083009-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "7bfddb45eae49383a3bb3550b7a6424206c17a061fd4b60d586d8c5bdfaf152c",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-rosa-nobile-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-rosa-nobile-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwf6fe99b2/images/hi-res-1/ADP49001-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "b14e8fdadba439844ea064c478680bf52ef36c9981e4601ac7f7827061c88a18",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-peonia-nobile-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-peonia-nobile-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw2ca4cec9/images/hi-res-1/ADP40001-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "1c016bdb4c5dab3fd15f808b17d6e835a5fb46ee62c06d0d6a2ee87414f246af",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-quercia-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-quercia-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw08b9e060/images/hi-res-1/ADPADP083005-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "969acbc0419b985e04d268871f42fadf67bf3f56e3e2381ddf926b01c2808eef",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-zafferano-ambrosia-extrait-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-zafferano-ambrosia-extrait-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw3cd17b9b/images/hi-res-1/ADPADP082757-50ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "ecf423ea435117b553bc6f6dc4986ba92eaab4748f600affbede8192006750a8",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-zafferano-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-zafferano-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw67fad105/images/hi-res-1/ADPADP083013-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "6ed37830e785ff638cb955e2cf49183fb873c3bd295442b0d8b89a1086e4991e",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-ideal-one": {
+    "path": "/images/perfumes/maison-margiela-replica-ideal-one.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwa708fad4/images/products/MM164/2.webp?q=70&sfrm=jpg&sh=800&sm=cut&sw=800",
+    "width": 720,
+    "height": 720,
+    "sha256": "fafeeed21701a848390602cc484b12dff30bd8355e15351d797237eaeaf1b51c",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-sandalo-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-sandalo-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dw41e0b992/images/hi-res-1/ADPADP083007-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "e69c164c9a39ca1c4e11c2174cd882c3c7dfc1bde95a99625b23d09436a82fb3",
+    "verifiedAt": "2026-12-07"
+  },
+  "acqua-di-parma-yuzu-eau-de-parfum": {
+    "path": "/images/perfumes/acqua-di-parma-yuzu-eau-de-parfum.webp",
+    "sourceUrl": "https://www.acquadiparma.com/on/demandware.static/-/Sites-adp-master-catalog/default/dwc62127b9/images/hi-res-1/ADPADP082997-100ML.master.1.H1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "cc67af462499efc1ecfa20c4f9f31a5e1e26d4374fd04a44fe14870096670f5d",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-up-at-dawn": {
+    "path": "/images/perfumes/maison-margiela-replica-up-at-dawn.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwa613f890/images/products/MM184/D2C_PDP_CS_ATF1.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "3eb02be658cb22a4aec71771823cea5f572d1243533453031cca6d6280299a62",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-lost-eden-eau-de-parfum": {
+    "path": "/images/perfumes/maison-margiela-replica-lost-eden-eau-de-parfum.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde024a29/images/products/MM192/mm_frag_replica_fantasies-26_Lost-Eden_KV.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "e7fd110f08a009b3ef7086f1c0a8a7f524e922b78948c2fbdf0d65314db18b7a",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-when-the-rain-stops": {
+    "path": "/images/perfumes/maison-margiela-replica-when-the-rain-stops.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw6426ada4/images/products/MM014/MM014_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "dd0b6bba4e22e5dda8673a136800018ce19949a8e6b62915e25de3f8c85efa22",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-never-ending-summer": {
+    "path": "/images/perfumes/maison-margiela-replica-never-ending-summer.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwc36168c5/images/products/MM163/MoodVisual_Packshot_NeverEndingSummer_EDT.png",
+    "width": 720,
+    "height": 720,
+    "sha256": "438791ac5170ec136425ebfa28c5f3ceb3340dd46369f45145d47d44d93bcab8",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-silent-fury": {
+    "path": "/images/perfumes/maison-margiela-silent-fury.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwfb06ed22/images/products/MM186/mm_dmi_scentsorium_Packshot-Emotion_Silent-Fury.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "dc5129070a11ba9380799abb1227ef6459b25228c5fda0d36a02fddb7a126b6c",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-replica-whispers-in-the-library": {
+    "path": "/images/perfumes/maison-margiela-replica-whispers-in-the-library.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwbf3526b6/images/products/MM015/MM015_MAIN.jpg",
+    "width": 720,
+    "height": 720,
+    "sha256": "558a5467db2ca1d0e0e1ef74da89ed127caeb2002328f12d397944eeca55bf26",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-a-kiss-of-bliss-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-a-kiss-of-bliss-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Potions_A%20_Kiss_of_Bliss_Product_Web_PLP_WL?$Transparent-png$&version=6d3a4fab54fe711d2a6aaeee1f5f8d5c9cd0106b",
+    "width": 549,
+    "height": 720,
+    "sha256": "8f5f3c4f69e0c880a4d1fea3411972267d5054cfe392cd22c9c160e458961d90",
+    "verifiedAt": "2026-12-07"
+  },
+  "maison-margiela-tender-defiance": {
+    "path": "/images/perfumes/maison-margiela-tender-defiance.webp",
+    "sourceUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw99bc8bca/images/products/MM188/mm_dmi_scentsorium_Packshot-Emotion_Tender-Defiance.png",
+    "width": 715,
+    "height": 720,
+    "sha256": "b881e9d8e0eff49b2a0d7d89ae3d37ba8daf29d6403eec8b656400bcb8832861",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-babylon-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-babylon-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/BABYLON_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=21f14039eb3b11820d5c2766988cc72e3b3bc79e",
+    "width": 549,
+    "height": 720,
+    "sha256": "d7de19eec4e29ee7d1d78247a150eaba433d51638bc9b00edeaa17d1bdc9c4bc",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-a-london-dandy-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-a-london-dandy-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/A_London_Dandy_100ml_Product_Web_PLP?$Transparent-png$&version=db6b4040a38212bea336c2cc4f1cabb6d4d311d1",
+    "width": 549,
+    "height": 720,
+    "sha256": "f384e243eb6a2dc76503c8bb680deeb61c0d7bd552bb3144615ff5987f9c3d65",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-artemisia-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-artemisia-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/ARTEMISIA_EDP_100ML_Product_Web_PLP1?$Transparent-png$&version=98c6be15b08ec3936b85dbe3cfccf7a1ddc803c4",
+    "width": 549,
+    "height": 720,
+    "sha256": "c8d9951dd126acf46773a09d5e602cb5a8e6147a96a8586581778a629b08910f",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-blenheim-bouquet-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-blenheim-bouquet-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/BLENHEIM_BOUQUET_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=0bab223dc4b481315574b525e865c484bb1b36ec",
+    "width": 549,
+    "height": 720,
+    "sha256": "53175fbe2d1076f2ed565d96ba0e4cb6746a11e3052d0191d7e567af19025b45",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-cairo-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-cairo-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/CAIRO_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=a7151630e609614281710045a9a26d8fd29f2a67",
+    "width": 549,
+    "height": 720,
+    "sha256": "f22c0421fe8d4aac3d4f9eff4560e81fce2246228931a2ff47fe3201f37b6ea0",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-bold-blend-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-bold-blend-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Bold_Blend_100ml_Product_Web_PLP?$Transparent-png$&version=f0547637cff77d2274108efe9c00da23538954a4",
+    "width": 549,
+    "height": 720,
+    "sha256": "765612616ef6458c80a1956c5f9df3f953efae8cfa4cd9f996576a75a3b98f4d",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-bluebell-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-bluebell-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/BLUEBELL_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=ff718e29fb6c82dabe9ee39a75d74600fb8ad543",
+    "width": 549,
+    "height": 720,
+    "sha256": "46b6715f211885f04c7c08d65ac40ea9417fd607c18292f0813f22443a688355",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-castile-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-castile-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com//is/image/puig/CASTILE%20100ML%20HERITAGE%20RPK_Product_Web_PLP_WL1?$Transparent-png$&version=0f46491d3080d0c66e81969cccd48cdd98983849",
+    "width": 549,
+    "height": 720,
+    "sha256": "98b506cb0dcb74a0d10c8a76aed86340db33d31f97dc8b194da388bb62a5b71a",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-changing-constance-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-changing-constance-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/CHANGING%20CONSTANCE%2075ML%20EDP_Product_Web_PLP_WL?$Transparent-png$&version=5532962d40b4698603f43587d007eb92331fb498",
+    "width": 549,
+    "height": 720,
+    "sha256": "4e975ad5f290b88e272c5d8fee2414a38a6c064f14f76bf2e24baa75ff9c3548",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-changing-constance-intense-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-changing-constance-intense-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Portraits_Intense_Constance_Product_Web_PLP?$Transparent-png$&version=316dee394a77f36d40853d206cd4961695f0b3c5",
+    "width": 549,
+    "height": 720,
+    "sha256": "0a49993b801da37a3af3e42a428fd5ac6fcc282128489cd4db5dedfc90a0716c",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-daphne-bouquet-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-daphne-bouquet-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Daphne_Bouquet_100ml_bottle_Web_PLP?$Transparent-png$&version=4f9429cdc8132ad0a88ed4e2de3ab639190d5051",
+    "width": 549,
+    "height": 720,
+    "sha256": "7d30922a590cc37444c6781f1bc580d94647f49ac9cc2cd2e1f66e50ef5d1d86",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-eau-the-audacity-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-eau-the-audacity-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Potions_Eau_The_Audacity_Product_Web_PLP_WL?$Transparent-png$&version=d463402a518b9017ae5f96b302f4aec4bdd314fc",
+    "width": 549,
+    "height": 720,
+    "sha256": "3e4b7b2bddb8603581e07bf2dd3db8dd14d04002a4fc4c4f917847bc69133900",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-elisabethan-rose-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-elisabethan-rose-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/ELISABETHAN_ROSE_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=9f9b7a3dd22db5d1399af419fee9b85d80e4f679",
+    "width": 549,
+    "height": 720,
+    "sha256": "22489d7bac1dee6c2f13c8e4f86f62c07bd532e1f1e8e1d6bf4126c74366a5c5",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-empressa-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-empressa-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Empressa_100ml_Repromote_Product_Web_PLP?$Transparent-png$&version=324381d9a1aee1ef520022aaa080504e08a0518e",
+    "width": 549,
+    "height": 720,
+    "sha256": "204eb7817c74d418595e62e7f8d887b7ff8c984c57341587516a3486ee32b395",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-fortuitous-finley-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-fortuitous-finley-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Finley%2075ml_Product_Web_PLP?$Transparent-png$&version=c29c01d5fa17d34cace97162cd6f357d7cc709de",
+    "width": 549,
+    "height": 720,
+    "sha256": "9b7ff5d9f56fd6abf7f1ea2a2c3d7fa57f2426981be72851eb4e83923f78bbf4",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-endymion-concentre-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-endymion-concentre-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/ENDYMIONCONCENTRE_EDP_100ML_Product_Web_PLP1?$Transparent-png$&version=cf49b5bdcead9f9bb5c37728bef9729655c8696d",
+    "width": 549,
+    "height": 720,
+    "sha256": "7b06443228b0aba5ab701159a8e8caa2c07541ac99be17948ea891c77ff7fe80",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-halfeti-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-halfeti-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Halfeti_100ml_Repromote_Product_Web_PLP?$Transparent-png$&version=44afed805e0f3e18b7a438c0edb79744232d5fc7",
+    "width": 549,
+    "height": 720,
+    "sha256": "23d04f1cfa5e9c2fa9455ffbffaef7bcf38f01ff069c5e935ed2b82c13e59795",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-halfeti-leather-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-halfeti-leather-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Halfeti_Leather_100ml_Repromote_Product_Web_PLP?$Transparent-png$&version=16fc4fe6c7a0a73ef363501e24ab3b863daadafd",
+    "width": 549,
+    "height": 720,
+    "sha256": "89f06b119a78ec82417b7c07f16601eb9d3b0f78148b3c5e85a8e73d3d5b2ae8",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-hammam-bouquet-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-hammam-bouquet-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/HAMMAM%20BOUQUET%20100ML%20HERITAGE%20RPK_Product_Web_PLP_WL?$Transparent-png$&version=441feb23da463242bc7d570f2965d01e0420a11f",
+    "width": 549,
+    "height": 720,
+    "sha256": "f62d42f9296eda5810503f9f22d06956ea20e4f517ffe30af726d1ddd4e7d458",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-highgrove-bouquet-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-highgrove-bouquet-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Highgrove_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=05b21d9f784099e2bd0f5f14776a2fe2f69cbbb4",
+    "width": 549,
+    "height": 720,
+    "sha256": "3e12969734f0823fadcba86d3ed3067fc8b524454f0e0a3893156e2a52c30a80",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-juniper-sling-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-juniper-sling-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/JUNIPER_SLING_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=f50945c2cffc7692ca07df23c8f47fb4e7001524",
+    "width": 549,
+    "height": 720,
+    "sha256": "fc29ffdd87e17b084d5ec857d6ef32f452fb4a51db4477d098160f2b37d8a90c",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-lily-of-the-valley-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-lily-of-the-valley-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/LILY_OF_THE_VALLEY_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=d8f8a467e9f7c6d7592edc5cbed14e6d2dc6b870",
+    "width": 549,
+    "height": 720,
+    "sha256": "4eb8a149b6ef63fa154db841dbfe7c3ed25d60cd13187493a08ebf81f53a2051",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-luna-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-luna-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/LUNA_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=e429f522dddb14bec1bf9b9c94ea6ae6ec41ab22",
+    "width": 549,
+    "height": 720,
+    "sha256": "9f52b442bf2d277165779eae40af5e88f854c5b5a617fa5e28d8fb0ddd3b8c85",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-liquid-love-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-liquid-love-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Potions_Liquid_Love_Product_Web_PLP_WL?$Transparent-png$&version=3f565bbc58fd9c723df7537341a6ec1bda6d478e",
+    "width": 549,
+    "height": 720,
+    "sha256": "f361cdc18ea0a6057b77e077043f14dcff42a84ae2927adb1031fca5701bc6d0",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-much-ado-about-the-duke-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-much-ado-about-the-duke-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20THE%20DUKE%20EDP%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=bb899227677470b16875becf9c6c532fa0956bf0",
+    "width": 549,
+    "height": 720,
+    "sha256": "2cb90cc292adee3d9e6f03f7e5677a3b19cc49124efa96fdaf74902366930644",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-opus-1870-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-opus-1870-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/OPUS_EDT_100ML_Product_Web_PLP?$Transparent-png$&version=e01eb4aba6ca327814427b93299a7bfb85c56f8b",
+    "width": 549,
+    "height": 720,
+    "sha256": "2714b3684249cadff6028eb474476be9e1a136742b3663a5d0f85d85a1e21aeb",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-sports-car-club-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-sports-car-club-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Sports_Car_Club_100ml_65210830_Product_Web_PLP?$Transparent-png$&version=7fc4dbd5fb4ceb534b8fc5f72015f040f2a1ec07",
+    "width": 549,
+    "height": 720,
+    "sha256": "264247104f27b80be4568fcca46719e5fcc47a8bbb2de77602a78c2b2a82b065",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-penhaligon-s-alula-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-penhaligon-s-alula-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/AIUIa_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=3bae5e327d0087e6ea0cc67b61547d49946bddc1",
+    "width": 549,
+    "height": 720,
+    "sha256": "f5a84e3ef13ec17bd8ed9e33a49c3f4ee2243ada1557593eab66ff048032149b",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-solaris-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-solaris-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/SOLARIS_EDP_100ML_Product_Web_PLP?$Transparent-png$&version=639e713f62a3e197a553ffd86ae1f79f939164cf",
+    "width": 549,
+    "height": 720,
+    "sha256": "9215e3c64b3bb7c66e015e7bdeae42b82015ebbfe28745210e99e7b97c0099eb",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-sartorial-eau-de-toilette": {
+    "path": "/images/perfumes/penhaligon-s-sartorial-eau-de-toilette.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/SARTORIAL_100ML_Product_Web_PLP?$Transparent-png$&version=83bbb04f62db31ff8976f0008656b37282f66674",
+    "width": 549,
+    "height": 720,
+    "sha256": "3f28f5cf636653deb6a1990ceb277ebea214cccf2ba5cc3599041f0257304c00",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-terrible-teddy-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-terrible-teddy-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/TERRIBLE%20TEDDY%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=5eedb619aa9ff6292dcb9b3b1b1a1705fa4818e7",
+    "width": 549,
+    "height": 720,
+    "sha256": "dc82f3ff806216a901940755e543550c8fde78ef89c6662f2c93087b2b1419b6",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-bewitching-yasmine-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-bewitching-yasmine-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20YASMINE%20EDP%2075%20ML_Product_Web_PLP_WL?$Transparent-png$&version=9e3e234f4af5ed8d9b5cba3d3aa53372cfa7ad38",
+    "width": 549,
+    "height": 720,
+    "sha256": "0b050a2087c66f51f3e762ce80726e178cab39f9008dea82aa265d8f7d9765a6",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-coveted-duchess-rose-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-coveted-duchess-rose-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20DUCHESS%20ROSE%20EDP%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=63545ac8492c49b0c0ff1d6841a68092bb97e4c0",
+    "width": 549,
+    "height": 720,
+    "sha256": "1c287bb211b0c2305c94bb9028c7f28993f1d905d50b720c9641ed9429001ac8",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-blazing-mister-sam-intense-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-blazing-mister-sam-intense-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Portraits_Intense_MR_SAM_Product_Web_PLP?$Transparent-png$&version=9b8d2de02aef1c7a937b91e35cd858aa87e24be5",
+    "width": 549,
+    "height": 720,
+    "sha256": "eba3d85fa3dd4634caac62132183d9eb35a3dd36d54aff5f695fb70ecee96227",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-blazing-mister-sam-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-blazing-mister-sam-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/THE%20BLAZING%20MR%20SAM%2075ML%20EDP_Product_Web_PLP_WL?$Transparent-png$&version=5d9bda973e852282d2ae2e68aed512d52d9dec2d",
+    "width": 549,
+    "height": 720,
+    "sha256": "fbd6941495e131bfda9b119d0ab5fce4bcb097501ea00159892042b5f5239c86",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-coveted-duchess-rose-intense-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-coveted-duchess-rose-intense-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Portraits_Intense_Duchess_Rose_Product_Web_PLP?$Transparent-png$&version=3dd1ccb6c5ce97fca69b212a4305d5830e00616b",
+    "width": 549,
+    "height": 720,
+    "sha256": "a376aecbb6a9ffaf69133e3022e1cd517250656fdda72cb925cd67b8667f8979",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-cut-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-cut-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/The_Cut_100ml_Product_Web_PLP?$Transparent-png$&version=e66d5865343f3e58897e766251e38aab97fe8c0f",
+    "width": 549,
+    "height": 720,
+    "sha256": "026362d18d823629aeefdf7c888273fb8fb6744bb2b436ee4a3f12d7478f63bb",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-manoeuvres-of-the-baroness-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-manoeuvres-of-the-baroness-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS_THE_BARONESS_75ML_EDP_Product_Web_PLP?$Transparent-png$&version=de625185f56900f4257acecdccce71faa862650e",
+    "width": 549,
+    "height": 720,
+    "sha256": "a59da4c57c8db37a37f3d351bdc337ac5db94cd95ef7a72b548b7a680fe048db",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-inimitable-william-penhaligon-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-inimitable-william-penhaligon-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/WILLIAM%20PENHALIGON%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=40196d1c3743b55600fe8231fcce070ae9e2a845",
+    "width": 549,
+    "height": 720,
+    "sha256": "1bf42ae9e4a48b1e93fa4cc10f967c19a42525ed910e94f606a5884c98929202",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-favourite-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-favourite-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/THE%20FAVOURITE%20EDP%20100ML_Product_Web_PLP_WL?$Transparent-png$&version=e6f9ed14b4c6097cd2cfed5903727efeebb7847a",
+    "width": 549,
+    "height": 720,
+    "sha256": "5333324fdbe834bf8106695321b1f925ef2d07e322654f566a1bb39e66f14000",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-omniscient-mister-thompson-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-omniscient-mister-thompson-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Portraits_Mr_Thompson_Product_Web_PLP_WL?$Transparent-png$&version=8d41e07683ed59f237a76b422b21da1afd6d93f2",
+    "width": 549,
+    "height": 720,
+    "sha256": "c863e699d4c04d65a76c944ef8a79bf958943cedab8b2c1757705243b987cf12",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-world-according-to-arthur-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-world-according-to-arthur-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20ARTHUR%2075ML%20EDP_Product_Web_PLP_WL?$Transparent-png$&version=e9c005a6b036c93a1f3615da60803966b1e35f2f",
+    "width": 549,
+    "height": 720,
+    "sha256": "a738164fa8beeb45d7ce359a937fbb2ceede72fe118170c30c5c2570a0800b91",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-revenge-of-lady-blanche-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-revenge-of-lady-blanche-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20LADY%20BLANCHE%20EDP%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=96a64ef06062c7f085e262ea9485ff5d52d30fd0",
+    "width": 549,
+    "height": 720,
+    "sha256": "4e59a4a8d0958d80cb098d7063392fe1492c858a69eb53448a7d65db444794ab",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-tragedy-of-lord-george-intense-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-tragedy-of-lord-george-intense-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Portraits_Intense_Lord_George_Product_Web_PLP?$Transparent-png$&version=96bde3d747305f7c5ec6ee2b2e71b2ee780ec368",
+    "width": 549,
+    "height": 720,
+    "sha256": "5dae23d495b8efc711d130a23fec5a126fb7e8bb348102fc89e360562042a943",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-the-tragedy-of-lord-george-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-the-tragedy-of-lord-george-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/PORTRAITS%20LORD%20GEORGE%20EDP%2075ML_Product_Web_PLP_WL?$Transparent-png$&version=b76f9ca05bc384e66ad2079a6d926d0e18c91b39",
+    "width": 549,
+    "height": 720,
+    "sha256": "0822794873e063c9c10d01d89774f18ba1ad630cde8b6462041ebd9c34eb9ec4",
+    "verifiedAt": "2026-12-07"
+  },
+  "penhaligon-s-vra-vra-vroom-eau-de-parfum": {
+    "path": "/images/perfumes/penhaligon-s-vra-vra-vroom-eau-de-parfum.webp",
+    "sourceUrl": "https://dynamic-assets.penhaligons.com/is/image/puig/Potions_Vra_Vra_Vroom_Product_Web_PLP_WL?$Transparent-png$&version=35e61dfd75db1f3dc29d5bef3e01f0a8097064d1",
+    "width": 549,
+    "height": 720,
+    "sha256": "90f5664c44a1c5da943c07b1b2e6490e048dd2d66a1cdca0f2afd778adb82c69",
+    "verifiedAt": "2026-12-07"
+  },
+  "jo-malone-sakura-cherry-blossom-cologne": {
+    "path": "/images/perfumes/jo-malone-sakura-cherry-blossom-cologne.webp",
+    "sourceUrl": "https://media.johnlewiscontent.com/i/JohnLewis/237496217?$background-off-white$=&$rsp-pdp-port-640$=&fmt=jpeg",
+    "width": 540,
+    "height": 720,
+    "sha256": "2acda198563861ad8c99f00744f0118c5c2dffef42d31fa6ab314d9a0964fd72",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-black-orchid-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-black-orchid-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tfb_sku_T00501_2000x2000_0.png?v=1796613844&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "ecd2dc16111bd911e46f1115857c9c58837412a055159e9d5f7a3d05075f773b",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-fucking-fabulous-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-fucking-fabulous-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tfb_sku_T61501_2000x2000_0.png?v=1796621371&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "4439ee7b481db1249d86675dcfba8ab9972dfda2dcc50871ac010adea644a52d",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-neroli-portofino-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-neroli-portofino-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0M901_2000x2000_0.png?v=1796621371&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "653981736dacd8f4be845b9c9474acb85c776e340ebc6d83751564348c83ae86",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-ombre-leather-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-ombre-leather-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5Y201_2000x2000_0.png?v=1796621369&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "8b7ff6f07d5db3db6f15348c9c4595412b181616e47ccb2d44e98d41e473052a",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-rose-prick-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-rose-prick-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T8M101_2000x2000_0.png?v=1796621374&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "7f174b5f92d275ea2cd7636ba836311d09e5e81607e90c0b9361618f54f0589a",
+    "verifiedAt": "2026-12-07"
+  },
+  "tom-ford-vanilla-sex-eau-de-parfum": {
+    "path": "/images/perfumes/tom-ford-vanilla-sex-eau-de-parfum.webp",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TCFC01_2000x2000_0S.png?v=1796621374&width=1000",
+    "width": 720,
+    "height": 720,
+    "sha256": "1b189f5477c6c57281f51195d2ae0069c2edc8d4d507ba0c65939084e0848e82",
+    "verifiedAt": "2026-12-07"
+  }
+}

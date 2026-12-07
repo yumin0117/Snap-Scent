@@ -34,8 +34,6 @@ async function sameSecret(left, right) {
   for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
   return diff === 0;
 }
-
-// 메모리에서 짧은 시간의 요청 횟수만 제한합니다. 사진·글·키는 기록하지 않습니다.
 function rateLimit(request) {
   const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
   const now = Date.now();
@@ -60,7 +58,6 @@ export default {
       if (env.CLASS_ACCESS_CODE && !await sameSecret(request.headers.get('X-Class-Code') || '', env.CLASS_ACCESS_CODE)) throw new AppError(401, 'CLASS_ACCESS_REQUIRED', '수업 접속 비밀번호가 올바르지 않아요. 공유받은 비밀번호를 확인해 주세요.');
       if (!request.headers.get('Content-Type')?.startsWith('multipart/form-data')) throw new AppError(400, 'INVALID_INPUT', '사진과 글을 올바른 형식으로 보내 주세요.');
       if (Number(request.headers.get('Content-Length')) > MAX_REQUEST) throw new AppError(413, 'REQUEST_TOO_LARGE', '사진은 5MB 이하로 선택해 주세요.');
-      // Content-Length가 없어도 읽을 수 있는 실제 본문 크기를 제한합니다.
       const reader = request.body?.getReader();
       if (!reader) throw new AppError(400, 'EMPTY_INPUT', '사진이나 원하는 느낌을 하나 이상 입력해 주세요.');
       const chunks = []; let size = 0;

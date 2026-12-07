@@ -1,13 +1,17 @@
 import { localizePerfume } from '../data/localizePerfume.js';
 import FavoriteButton from './FavoriteButton.jsx';
+import ProductImage from './ProductImage.jsx';
+import ScentNotes from './ScentNotes.jsx';
 
 export default function PerfumeDetail({ perfume: original, onFavorite, favorited }) {
   const perfume = localizePerfume(original);
   return <div className="perfume-detail">
     <p className="eyebrow">{perfume.brand}</p><div className="detail-title"><h3>{perfume.name}</h3>{onFavorite && <FavoriteButton perfume={original} onFavorite={onFavorite} favorited={favorited} />}</div>
+    <ProductImage perfume={perfume} className="detail-photo" eager />
     <section className="detail-notes" aria-labelledby="detail-notes-title"><h4 id="detail-notes-title">주요 향</h4>
-      {perfume.notes ? <ul className="detail-note-list">{[...new Set(perfume.notes.split(/,\s*/))].map(note => <li key={note}>{note}</li>)}</ul> : <p>아직 확인된 주요 향 정보가 없어요. 아래 브랜드 사이트에서 확인해 주세요.</p>}
+      <ScentNotes notes={perfume.noteDetails} />
       {perfume.usesLegacyNotes && <p className="fine-print">기존 사이트에 정리된 향 정보입니다.</p>}
+      {perfume.notesSourceKind==='secondary' && <p className="fine-print">향 정보 참고: <a href={perfume.notesSourceUrl} target="_blank" rel="noopener noreferrer">제품 상세 자료</a></p>}
     </section>
     <section className="detail-intro" aria-labelledby="detail-intro-title"><h4 id="detail-intro-title">향수 소개</h4><p>{perfume.description}</p></section>
     {perfume.reason && <div className="reason-box"><h4>나에게 추천한 이유</h4><p>{perfume.reason}</p></div>}

@@ -1,6 +1,4 @@
 import { apiUrl } from './apiConfig.js';
-
-// 수업 오리엔테이션의 fetch 비동기 통신. API 요청을 화면 컴포넌트와 분리합니다.
 export async function requestRecommendations({ imageFile, moodText, family, previousIds = [], accessCode, signal }) {
   const body = new FormData();
   if (imageFile) body.append('image', imageFile);

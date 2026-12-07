@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tom-ford-black-orchid-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-black-orchid-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tfb_sku_T00501_2000x2000_0.png?v=1796613844&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Black Orchid Eau de Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "tom-ford-fucking-fabulous-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-fucking-fabulous-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tfb_sku_T61501_2000x2000_0.png?v=1796621371&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Fucking Fabulous Eau de Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "tom-ford-neroli-portofino-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-neroli-portofino-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0M901_2000x2000_0.png?v=1796621371&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Neroli Portofino Eau de Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "tom-ford-ombre-leather-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-ombre-leather-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5Y201_2000x2000_0.png?v=1796621369&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Ombré Leather Eau De Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "tom-ford-rose-prick-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-rose-prick-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T8M101_2000x2000_0.png?v=1796621374&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Rose Prick Eau de Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "tom-ford-vanilla-sex-eau-de-parfum",
+    "imagePath": "/images/perfumes/tom-ford-vanilla-sex-eau-de-parfum.webp",
+    "imageAssetUrl": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TCFC01_2000x2000_0S.png?v=1796621374&width=1000",
+    "imageSourceUrl": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum",
+    "sourceKind": "primary",
+    "imageAlt": "Vanilla Sex Eau de Parfum, 50.0 ml, Product Shot",
+    "verifiedAt": "2026-12-07"
+  }
+]

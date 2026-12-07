@@ -12,8 +12,6 @@ export function parsePreviousIds(value) {
   if (!Array.isArray(ids) || ids.length > MAX_HISTORY || ids.some(id => typeof id !== 'string' || !/^[a-z0-9][a-z0-9-]{0,139}$/.test(id))) throw new Error('INVALID_HISTORY');
   return [...new Set(ids)];
 }
-
-// 재추천에서 이미 보여준 제품을 서버 후보 단계부터 제외합니다.
 export function selectCandidates(catalog, previousIds = []) {
   const previous = new Set(previousIds);
   const previousGroups = new Set(catalog.filter(p => previous.has(p.id)).map(fragranceGroup));

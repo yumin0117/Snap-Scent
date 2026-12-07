@@ -13,6 +13,8 @@
     "build": "vite build",
     "build:worker": "node scripts/build-worker.mjs",
     "catalog:build": "node scripts/build-catalog.mjs",
+    "catalog:explain": "node scripts/build-note-descriptions.mjs",
+    "catalog:photos": "node scripts/cache-product-images.mjs",
     "start": "node server/index.js",
     "preview": "vite preview --host 127.0.0.1",
     "test": "vitest run",

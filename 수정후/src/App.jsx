@@ -21,7 +21,6 @@ function readPage() {
 export default function App() {
   const [page, setPage] = useState(readPage);
   const [modal, setModal] = useState(null);
-  // 12장 State 끌어올리기: 다른 페이지의 카드도 공통 부모의 비교 목록을 함께 사용합니다.
   const [compared, setCompared] = useState([]);
   const [notice, setNotice] = useState('');
   const { favoriteIds, toggleFavorite, storageError } = useFavorites();

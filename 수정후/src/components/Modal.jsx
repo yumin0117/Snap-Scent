@@ -1,6 +1,4 @@
 import { useEffect, useRef } from 'react';
-
-// 7장 useRef/useEffect + 13장 합성: 창의 내용은 children으로 받습니다.
 export default function Modal({ title, onClose, children, wide = false }) {
   const dialogRef = useRef(null);
   useEffect(() => {

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "diptyque-eau-rose",
+    "notes": "Damascena rose, Centifolia rose, Litchi accord, Ambroxan",
+    "notesKo": "다마스크 장미, 센티폴리아 장미, 리치 어코드, 암브록산",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-toilette-eau-rose-rose100v2",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eauroseeaudetoilette-ROSE100V2-front.webp?v=1764594823",
+    "evidence": "공식 Eau Rose EDT 제품 페이지가 두 장미와 리치 어코드, 암브록산을 주요 향조로 명시한다. 기존 레코드 detailUrl도 EDT를 가리킨다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-eau-rose.webp"
+  },
+  {
+    "id": "diptyque-do-son-eau-de-parfum",
+    "notes": "Tuberose, Orange blossom, Jasmine, Amberwood",
+    "notesKo": "튜베로즈, 오렌지 블로섬, 재스민, 앰버우드",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-do-son-dosonp75cv1",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1756926261",
+    "evidence": "공식 EDP 제품 페이지의 주요 향조 네 가지를 사용했다. EDT의 마린 어코드와 구별한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-do-son-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-eau-des-sens-eau-de-toilette",
+    "notes": "Orange blossom, Angelica root, Patchouli, Juniper berry",
+    "notesKo": "오렌지 블로섬, 안젤리카 뿌리, 파촐리, 주니퍼 베리",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-des-sens-eau-de-toilette-sens50v2",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-des-sens-eau-de-toilette-50ml-sens50v1-1_4fa3b7ef-2d42-48b5-b8af-83415c81e889.jpg?v=1756925454",
+    "evidence": "공식 EDT 제품 페이지는 오렌지 블로섬, 안젤리카 뿌리, 파촐리, 주니퍼 베리를 열거한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-eau-des-sens-eau-de-toilette.webp"
+  },
+  {
+    "id": "diptyque-eau-rihla-eau-de-parfum-intense",
+    "notes": "Leather, Iris, Cedar heartwood, Raspberry",
+    "notesKo": "레더, 아이리스, 시더 심재, 라즈베리",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-eau-rihla-meastp75c",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-rihla-eau-de-parfum-MEASTP75C_front.webp?v=1759147564",
+    "evidence": "공식 Eau de parfum intense 페이지에 Leather, Iris, Cedar core, Raspberry가 주요 향조로 제시된다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-eau-rihla-eau-de-parfum-intense.webp"
+  },
+  {
+    "id": "diptyque-eau-rose-eau-de-parfum",
+    "notes": "Damascena rose, Centifolia rose, Chamomile, Litchi, Artichoke",
+    "notesKo": "다마스크 장미, 센티폴리아 장미, 캐모마일, 리치, 아티초크",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-eau-rose-rosep75c",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-eau-rose-eau-de-parfum-75ml-rosep75c-1.jpg?v=1756924626",
+    "evidence": "공식 EDP 제품 페이지는 다마스크·센티폴리아 장미와 캐모마일, 리치, 아티초크를 명시한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-eau-rose-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-fleur-de-peau-eau-de-parfum",
+    "notes": "Musk, Iris, Ambrette, Pink peppercorn",
+    "notesKo": "머스크, 아이리스, 암브레트, 핑크 페퍼",
+    "notesSourceUrl": "https://diptyqueparis.com/fr-fr/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1759144672",
+    "evidence": "공식 프랑스어 EDP 페이지의 Musc, Iris, Ambrette, Baies Roses를 번역했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-fleur-de-peau-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-l-eau-papier-eau-de-toilette",
+    "notes": "White musks, Mimosa, Blonde woods accord, Rice steam accord",
+    "notesKo": "화이트 머스크, 미모사, 블론드 우드 어코드, 쌀 증기 어코드",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-toilette-eau-papier-papier100",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-l-eau-papier-eau-de-toilette-PAPIER100_front.webp?v=1759145917",
+    "evidence": "공식 EDT 제품 페이지는 화이트 머스크, 미모사, 블론드 우드 및 쌀 증기 어코드를 명시한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-l-eau-papier-eau-de-toilette.webp"
+  },
+  {
+    "id": "diptyque-lazulio-eau-de-parfum",
+    "notes": "Rhubarb, Benzoin, Vetiver, Rose",
+    "notesKo": "루바브, 벤조인, 베티버, 장미",
+    "notesSourceUrl": "https://diptyqueparis.com/fr-fr/products/eau-de-parfum-lazulio-prem06100",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-lazulio-essence-PREM06100_front.webp?v=1759146396",
+    "evidence": "공식 프랑스어 EDP 페이지는 Rhubarbe, Benjoin, Vetiver, Rose를 주요 향조로 열거한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-lazulio-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-orpheon-eau-de-parfum",
+    "notes": "Juniper berry, Cedar, Tonka bean, Jasmine",
+    "notesKo": "주니퍼 베리, 시더, 통카빈, 재스민",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-orpheon-orphp75c",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-orpheon-eau-de-parfum-75ml-orphp75c-1.jpg?v=1756923236",
+    "evidence": "공식 EDP 제품 페이지의 주요 향조는 주니퍼 베리, 시더, 통카빈, 재스민이다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-orpheon-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-philosykos-eau-de-parfum",
+    "notes": "Fig leaves, Fig tree sap, Fig tree wood, Black pepper, White cedar",
+    "notesKo": "무화과 잎, 무화과나무 수액, 무화과나무 우드, 블랙 페퍼, 화이트 시더",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-philosykos-philop75cv1",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-philosykos-eau-de-parfum-PHILOP75CV1_front.webp?v=1759145433",
+    "evidence": "공식 EDP 주요 향조 네 가지에 제품 설명에서 강조하는 화이트 시더를 포함했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-philosykos-eau-de-parfum.webp"
+  },
+  {
+    "id": "diptyque-philosykos-eau-de-toilette",
+    "notes": "Fig leaves, Fig tree sap, Fig tree wood, Black pepper",
+    "notesKo": "무화과 잎, 무화과나무 수액, 무화과나무 우드, 블랙 페퍼",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-toilette-philosykos-philo100v2",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-philosykos-eau-de-toilette-100ml-philo100-1_0831aeef-f2a4-4617-a6a1-6ea9bb724a47.jpg?v=1756925907",
+    "evidence": "공식 EDT 제품 페이지의 주요 향조 네 가지를 사용했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-philosykos-eau-de-toilette.webp"
+  },
+  {
+    "id": "diptyque-tam-dao-eau-de-parfum",
+    "notes": "Sandalwood, Cedar, Cypress, Coriander",
+    "notesKo": "샌들우드, 시더, 사이프러스, 코리앤더",
+    "notesSourceUrl": "https://diptyqueparis.com/en-eu/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+    "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0932/6392/1500/files/diptyque-tam-dao-eau-de-parfum-TAMDAOP75CV1_front.webp?v=1759145231",
+    "evidence": "공식 EDP 제품 페이지는 샌들우드, 시더, 사이프러스, 코리앤더를 명시한다. EDT의 머틀과 구별한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/diptyque-tam-dao-eau-de-parfum.webp"
+  },
+  {
+    "id": "byredo-super-cedar-eau-de-parfum",
+    "notes": "Rose petals, Virginian cedarwood, Haitian vetiver, Silk musk",
+    "notesKo": "장미 꽃잎, 버지니아 시더우드, 아이티 베티버, 실크 머스크",
+    "notesSourceUrl": "https://www.byredo.com/eu_en/p/super-cedar-eau-de-parfum?sku=0065205627",
+    "imageSourceUrl": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_25_fragrance_edp_100ml_super_cedar__front.jpg",
+    "evidence": "공식 EDP Notes & Accords의 탑·하트·베이스 노트를 사용했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/byredo-super-cedar-eau-de-parfum.webp"
+  },
+  {
+    "id": "byredo-mister-marvelous-eau-de-parfum",
+    "notes": "Mandarin leaves, Neroli flower, Bamboo, Green lavender, Black amber, White cedarwood",
+    "notesKo": "만다린 잎, 네롤리 꽃, 대나무, 그린 라벤더, 블랙 앰버, 화이트 시더우드",
+    "notesSourceUrl": "https://www.byredo.com/us_en/p/mister-marvelous-eau-de-parfum?sku=807325",
+    "imageSourceUrl": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/mob_mistermarvelous_edp-100_d.jpg",
+    "evidence": "공식 EDP 설명에서 오프닝, 하트, 마무리로 명시한 여섯 향조를 사용했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/byredo-mister-marvelous-eau-de-parfum.webp"
+  },
+  {
+    "id": "le-labo-ambrette-9-eau-de-parfum",
+    "notes": "Ambrette seed, Citrus, Fruit",
+    "notesKo": "암브레트 씨앗, 시트러스, 과일",
+    "notesSourceUrl": "https://www.lelabofragrances.com/ambrette-9-129.html",
+    "imageSourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg",
+    "evidence": "공식 EDP 설명은 암브레트 씨앗을 중심으로 시트러스와 과일의 조합이라고 명시한다. 개별 과일은 공개하지 않아 추가하지 않았다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/le-labo-ambrette-9-eau-de-parfum.webp"
+  },
+  {
+    "id": "le-labo-baie-19-eau-de-parfum",
+    "notes": "Dry juniper berry, Patchouli, Green leaves",
+    "notesKo": "드라이 주니퍼 베리, 파촐리, 그린 리프",
+    "notesSourceUrl": "https://www.lelabofragrances.com/baie-19-618.html",
+    "imageSourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/J2JX01R000__PRODUCT_01--IMG_1200--BAIE19-875228404.jpg",
+    "evidence": "공식 EDP 설명은 비에 젖은 드라이 주니퍼 베리, 파촐리, 푸른 잎을 명시한다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "imagePath": "/images/perfumes/le-labo-baie-19-eau-de-parfum.webp"
+  },
+  {
+    "id": "le-labo-labdanum-18-eau-de-parfum",
+    "notes": "Labdanum, Tonka bean, Vanilla, Castoreum, Patchouli, Musk",
+    "notesKo": "라브다넘, 통카빈, 바닐라, 카스토리움, 파촐리, 머스크",
+    "notesSourceUrl": "https://www.luckyscent.com/products/labdanum-18-by-le-labo",
+    "imageSourceUrl": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL18100__PRODUCT_01--IMG_1200--LABDANUM18-1222174597.jpg",
+    "evidence": "Luckyscent의 EDP Fragrance Notes에 다섯 원료가 명시되어 있고 Main Note에 머스크가 제시된다. 공식 Le Labo 페이지는 앰버·머스크 계열만 공개하므로 상세 향조는 판매점 근거로 구분했다.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "secondary",
+    "imagePath": "/images/perfumes/le-labo-labdanum-18-eau-de-parfum.webp"
+  }
+]

@@ -183,9 +183,10 @@ describe('페이지 간 공통 비교 목록', () => {
     await user.click(screen.getAllByRole('button', { name: '상세보기' })[0]);
     const dialog = within(screen.getByRole('dialog'));
     const notes = within(dialog.getByRole('region', { name: '주요 향' }));
-    expect(notes.getAllByRole('listitem')).toHaveLength(3);
-    expect(notes.getByText('기존 사이트에 정리된 향 정보입니다.')).toBeInTheDocument();
-    expect(dialog.getByRole('region', { name: '향수 소개' })).toHaveTextContent('장미 정원');
+    expect(notes.getAllByRole('listitem')).toHaveLength(4);
+    expect(notes.getAllByText(/장미 꽃잎처럼/)).toHaveLength(2);
+    expect(dialog.getByRole('img',{name:'Diptyque Eau Rose 향수'})).toHaveAttribute('src','/images/perfumes/diptyque-eau-rose.webp');
+    expect(dialog.getByRole('region', { name: '향수 소개' })).toHaveTextContent('장미');
   });
   it('여러 계절에서 6개를 담아 한 표로 비교하고 일곱 번째 선택은 안내한다', async () => {
     window.location.hash = '#season';

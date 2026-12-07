@@ -1,8 +1,3 @@
-/** Reproducible official-source perfume import. Run: node scripts/catalog-import/italy.mjs
- * Catalog boundaries: Acqua di Parma US sitemap + fragrance pages; Maison Margiela EU
- * sitemap and current perfume collections; Penhaligon's UK public sitemap and product API.
- * Only complete perfume compositions are retained, not sizes, refills, packaging, body/home.
- */
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,11 +22,8 @@ async function mapLimit(xs,fn){let n=0;await Promise.all(Array.from({length:4},a
 const records=[],evidence=[];
 function add(r,raw){if(!r.name||!r.detailUrl)return;records.push({...r,notes:shortNotes(r.notes),description:r.description.slice(0,200),verifiedAt:'2026-12-03'});evidence.push({id:r.id,url:r.sourceUrl,rawName:raw.name,rawDescription:clean(raw.description??''),notesEvidence:raw.notes??'',retrievedAt:'2026-12-03'});}
 const excluded=/candle|diffuser|gift|discovery|selection.set|travel.case|holder|deodorant|body|shower|wash|soap|cream|lotion|balm|refill|limited|holiday|summeredt|splash|masterpiece|collectionset|trunk|hatbox|portami/i;
-
-// Acqua di Parma: official master product sitemap includes all product groups.
 const adpSitemap='https://www.acquadiparma.com/en/int/sitemap_0-product.xml';
 const adpUrls=locs(await get(adpSitemap)).filter(u=>u.includes('/en/us/')&&!excluded.test(u)&&/ED[PTC]|AMBROSIA\.html|NDC[IV]+EDC|COLONIAMILLESIMATO|\/CEDROEDP/i.test(u));
-// Current launch linked on the official fragrance page but not yet present in sitemap.
 for(const u of links(await get('https://www.acquadiparma.com/en/us/fragrances/'),'https://www.acquadiparma.com'))if(/\/CEDROEDP\.html/.test(u)&&!adpUrls.includes(u))adpUrls.push(u);
 console.log('ADP candidates',adpUrls.length);
 await mapLimit(adpUrls,async url=>{
@@ -47,14 +39,11 @@ await mapLimit(adpUrls,async url=>{
  const image=Array.isArray(p.image)?p.image[0]:p.image;
  add({id:'acqua-di-parma-'+slug(component+' '+concentration),name,brand:'Acqua di Parma',notes,description:notes?`${name}: ${notes.split('; ')[0]}에서 시작하는 향수.`:`Acqua di Parma의 ${name} 향수.`,imageUrl:typeof image==='string'?image:image?.url??image?.contentUrl??'',detailUrl:url,sourceUrl:url,...(family?{family:[family]}:{})},{name:p.name,description:desc,notes});
 });
-
-// Maison Margiela EU: current categories add launches absent from its legacy sitemap.
 const mmBase='https://www.maisonmargiela-fragrances.eu';
 const mmIndex=mmBase+'/sitemap_0.xml';
 const mmCategories=['/en_GB/fragrances/','/en_GB/fragrances/by-collection/replica-memories-eau-de-toilette/','/en_GB/fragrances/by-collection/replica-fantasies-eau-de-parfum/','/en_GB/scentsorium-parfum/'];
 let mmSet=new Set(locs(await get(mmIndex)).filter(x=>/\/fragrances\/by-collection\/.*\/MM\d+\.html$/.test(x)));
 for(const p of mmCategories){const url=mmBase+p+'?sz=100';for(const u of links(await get(url),url))if(/\/MM\d+\.html$/.test(u)&&!excluded.test(u)&&!/(?:home-scenting|bath-body|gifts-sets|candle)/i.test(u))mmSet.add(u);}
-// Collapse URLs for the same official master id, preferring current category URLs.
 const mmUrls=[...new Map([...mmSet].filter(u=>!excluded.test(u)).map(u=>[u.match(/MM\d+\.html/)[0],u])).values()];
 console.log('MM candidates',mmUrls.length);
 await mapLimit(mmUrls,async url=>{
@@ -68,12 +57,9 @@ await mapLimit(mmUrls,async url=>{
    const blocks=[...notePanel.matchAll(/<span[^>]+class="h-text-bold"[^>]*>(?:TOP|HEART|MIDDLE|BASE) NOTES?:?<\/span>([\s\S]*?)(?:<\/p>|<\/div>)/gi)];
    notes=[...new Set(blocks.flatMap(x=>x[1].split(/<br\s*\/?\s*>/i).map(clean).map(x=>x.replace(/^-\s*/,''))).filter(Boolean))].slice(0,12).join(', ');
  }
- // Only the labeled note panel is interpreted; missing note fields remain empty.
  const name=clean(p.name).replace(/\bREPLICA\b/g,'Replica').replace(/\s+\d+(?:\.\d+)?\s?ml\b/gi,'');
  add({id:'maison-margiela-'+slug(name),name,brand:'Maison Margiela',notes,description:notes?`${name}: ${notes.split(', ').slice(0,3).join(', ')} 노트의 향수.`:`Maison Margiela의 ${name} 향수.`,imageUrl:typeof image==='string'?image:image?.url??image?.contentUrl??'',detailUrl:url,sourceUrl:url},{name:p.name,description:description||decode(meta),notes});
 });
-
-// Penhaligon's: official public commerce API identifies fragrance type and concentration.
 const penSitemap='https://api.penhaligons.com/puigcommercewebservices/v2/basesites/penhaligonsUkSpSite/sitemap/product.xml';
 const penUrls=locs(await get(penSitemap)).filter(u=>!excluded.test(u)&&/(?:eau-de-(?:parfum|toilette)|extrait|parfum)/i.test(u));
 console.log('Penhaligons candidates',penUrls.length);
@@ -88,8 +74,6 @@ await mapLimit(penUrls,async url=>{
  const image=p.images?.find(x=>x.imageType==='PRIMARY')?.url??p.images?.[0]?.url??'';
  add({id:'penhaligons-'+slug(name),name,brand:"Penhaligon's",notes,description:notes?`${name}: ${notes} 노트의 향수.`:`Penhaligon's의 ${name} 향수.`,imageUrl:decode(image),detailUrl:url,sourceUrl:api},{name:p.name,description:p.description,notes});
 });
-
-// Prefer a note-rich standard bottle over a smaller-size listing when both exist.
 const quality=r=>(r.notes?10:0)+(/100ml/i.test(r.detailUrl)?3:/75ml/i.test(r.detailUrl)?2:/30ml/i.test(r.detailUrl)?1:0);
 const byId=new Map();for(const r of records){if(!byId.has(r.id)||quality(r)>quality(byId.get(r.id)))byId.set(r.id,r)}
 const unique=[...byId.values()].sort((a,b)=>a.brand.localeCompare(b.brand)||a.name.localeCompare(b.name));

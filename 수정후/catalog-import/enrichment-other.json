@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jo-malone-bronze-wood-leather-cologne-intense",
+    "notes": "Grapefruit, Bronze Wood, Leather (molecule)",
+    "notesKo": "자몽, 브론즈 우드, 가죽(분자 향료)",
+    "notesSourceUrl": "https://www.jomalone.com/product/25946/62823/colognes/bronze-wood-leather-cologne-intense",
+    "imageSourceUrl": "https://www.bloomingdales.com/shop/product/jo-malone-london-bronze-wood-leather-cologne-intense?ID=3224903",
+    "imageAssetUrl": "https://images.bloomingdalesassets.com/is/image/BLM/products/2/optimized/10157602_fpx.tif?fmt=jpeg&wid=800",
+    "imagePath": "/images/perfumes/jo-malone-bronze-wood-leather-cologne-intense.webp",
+    "evidence": "The brand's Tasting Notes names Grapefruit, Bronze Wood and Leather (molecule). Its descriptive copy also mentions juniper and vetiver, but these are not substituted for the named tasting notes. The downloaded photograph is Bloomingdale's image for product 3224903; the bottle label visibly identifies Bronze Wood & Leather Cologne Intense. Official Jo Malone CDN returned HTTP 403, so the retailer image was used without retrying the blocked source.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "notesSourceKind": "primary",
+    "imageSourceKind": "secondary"
+  },
+  {
+    "id": "maison-margiela-replica-ideal-one",
+    "notes": "Elemi Essence, Orange Essence, Calabrian Bergamot, Orange Blossom Accord, Lavender Heart, Oud Accord, Guaiac Wood Essence, Styrax, Musks",
+    "notesKo": "엘레미 에센스, 오렌지 에센스, 칼라브리아 베르가모트, 오렌지 블로섬 어코드, 라벤더 하트, 우드(오우드) 어코드, 과이악 우드 에센스, 스티락스, 머스크",
+    "notesSourceUrl": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-ideal-one/MM164.html",
+    "imageSourceUrl": "https://www.maisonmargiela-fragrances.eu/en_GB/fragrances/discover/replica-memories/replica-ideal-one/MM164.html",
+    "imageAssetUrl": "https://www.maisonmargiela-fragrances.eu/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwa708fad4/images/products/MM164/2.webp?q=70&sfrm=jpg&sh=800&sm=cut&sw=800",
+    "imagePath": "/images/perfumes/maison-margiela-replica-ideal-one.webp",
+    "evidence": "The official Notes tab lists three top notes (elemi, orange and Calabrian bergamot), two heart notes (orange blossom and lavender), and four base notes (oud accord, guaiac wood, styrax and musks). The oud accord is further described as cypriol, ambery woods and vanilla infusion. The official product gallery photograph shows the black Ideal One bottle with its matching carton; the label visibly identifies Ideal One.",
+    "verifiedAt": "2026-12-07",
+    "sourceKind": "primary",
+    "notesSourceKind": "primary",
+    "imageSourceKind": "primary"
+  }
+]

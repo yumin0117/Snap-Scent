@@ -1,9 +1,3 @@
-/* Rebuild verified Tom Ford / Jo Malone catalogue from official public sitemaps and JSON-LD.
-   Run: node scripts/catalog-import/elc.cjs (no credentials or dependencies required).
-   Then: node scripts/catalog-import/elc.cjs --resume --enrich-jm
-   Optional safe Tom Ford detail refresh: --resume --enrich-tf; stops immediately on HTTP429.
-   --offline-tf reads an optional external snapshot directory set by ELC_CATALOG_CACHE_DIR.
-   By default, fetch fresh official network sources; raw pages are never required in the repository. */
 const fs = require('fs');
 const path = require('path');
 const out = path.resolve(__dirname, '../../catalog-import');
@@ -33,7 +27,6 @@ function validName(name){return /(?:cologne|parfum|toilette|absolu)/i.test(name)
 function pickProduct(t){return ld(t).find(v=>['ProductGroup','Product'].includes(v['@type']))}
 function notesFromTF(t){let m=t.match(/>Key Notes<\/span>\s*<span\b[^>]*>([\s\S]*?)<\/span>/);return m?clean(m[1]):''}
 function notesFromJM(t){
- // Exact ingredient terms from the official Product Details paragraph (not the name, recommendations, or ingredient allergens).
  const section=t.match(/class=["'][^"']*elc-product-overview[^"']*["'][^>]*>([\s\S]*?)<div class="elc-skeleton-feature--fragrance/i)?.[1] || t.match(/class="elc-label-slide-content">([\s\S]*?)<\/div>/)?.[1] || '';
  const details=clean(section.replace(/^[\s\S]*?Product Details<\/h2>[\s\S]*?class="elc-label-slide-content">/,''));
  const source=details.toLowerCase();
@@ -43,7 +36,6 @@ function notesFromJM(t){
 }
 function describe(brand,name,notes,p){
  if(notes)return `${brand}의 ${name}. 공식 향 노트: ${notes}.`;
- // Ground the brief Korean text in official product description with conservative scent terms.
  const d=clean(p.description||'').toLowerCase();const terms=[['citrus','시트러스'],['woody','우디'],['floral','플로럴'],['rose','장미'],['fresh','산뜻한'],['amber','앰버'],['vanilla','바닐라'],['spicy','스파이시'],['leather','가죽'],['fruity','프루티'],['musk','머스크']].filter(([en])=>d.includes(en)).map(([,ko])=>ko).slice(0,3);
  return terms.length?`${brand}의 ${name}. 공식 소개에서 ${terms.join('·')} 향의 특징을 설명합니다.`:`${brand} 공식 카탈로그에 소개된 ${name} 향수입니다.`;
 }
@@ -91,7 +83,6 @@ async function pool(items,fn,concurrency=3){let i=0;await Promise.all(Array.from
  console.log('Candidates',tfUrls.length,jmUrls.size);
  const records=[...prior];const missing=[];
  const seenUrls=new Set(prior.map(r=>r.sourceUrl));
- // The official sitemap supplies exact product titles and product imagery even when PDP rate limits prevent enrichment.
  for(const block of tfMap.matchAll(/<url>([\s\S]*?)<\/url>/g)){
    const url=block[1].match(/<loc>([^<]+)<\/loc>/)?.[1];
    const name=decode(block[1].match(/<image:title>([\s\S]*?)<\/image:title>/)?.[1]||'');

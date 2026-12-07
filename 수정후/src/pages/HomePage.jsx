@@ -3,7 +3,6 @@ import campaigns from '../data/campaigns.json';
 
 export default function HomePage({ onCampaign, paused }) {
   const [slide, setSlide] = useState(0);
-  // 7장 useEffect: 모달이 열리면 자동 재생을 멈추고, 종료 시 타이머를 정리합니다.
   useEffect(() => {
     if (paused) return;
     const timer = setInterval(() => setSlide((prev) => (prev + 1) % campaigns.length), 4000);

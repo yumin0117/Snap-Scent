@@ -1,8 +1,3 @@
-/* Official public catalog importer. Run from project root: node scripts/catalog-import/niche.cjs
- * No credentials, inferred perfume names, or size-only variants are used.
- * Aesop is a hand-transcribed 2026-12-03 official-page snapshot because direct
- * HTTP requests receive Cloudflare 403. Each row retains the exact official PDP.
- */
 const fs = require('node:fs');
 const path = require('node:path');
 const ROOT = path.resolve(__dirname, '../..');
@@ -55,7 +50,6 @@ async function diptyque() {
     for(const {item:r} of d.itemListElement) {
       if(/set|large format|holiday/i.test(r.name))continue;
       const intro=clean(r.description).split(/[.!?]/)[0];
-      // Keep only concise ingredient-like introductions, never guess from a name.
       const notes=intro.length<=60 && !/\b(like|the|a |an |and |with|its|this|scent|fragrance|tribute|collection|journey|perfume|invitation|discover|inspired)\b/i.test(intro)?intro:'';
       add('Diptyque',r.name,notes,r.image,r.url,url,notes?`공식 소개의 중심 향조는 ${notes}입니다.`:'딥티크 공식 향수 컬렉션의 제품입니다.');
     }
@@ -84,7 +78,6 @@ async function lelabo() {
   }}
   await Promise.all([worker(),worker(),worker()]);
 }
-// Each record was verified on this exact official Aesop PDP via web retrieval.
 const aesopRows=[
  ['Entirely Aurner','entirely-aurner-eau-de-parfum','FR38','Roman Chamomile, Magnolia Leaf, Sandalwood','c168727f','Entirely_Aurner','50'],
  ['Silently, Hwyl','silently--hwyl-eau-de-parfum','FR43','Cypress, Frankincense, Vetiver','997aeef2','Silently_Hwyl','50'],
@@ -106,8 +99,6 @@ function aesop() {
     sources.push({brand:'Aesop',url,method:'2026-12-03 hand-verified official PDP snapshot (direct HTTP Cloudflare 403); official category and PDP key notes + official image link',verifiedAt:DATE});
   }
 }
-// Verified official collection links / PDP snapshots retained when Diptyque's
-// live collection endpoint returns 429. Blank notes/images mean unavailable.
 const diptyqueRows=[
  ['Do Son - Eau de parfum','do-son-eau-de-parfum-dosonp75cv1'],
  ['Fleur de Peau - Eau de parfum','fleur-de-peau-eau-de-parfum-fleurp75cv1'],
@@ -139,7 +130,6 @@ function diptyqueSnapshot() {
   }
 }
 async function bdk() {
-  // Ten distinct compositions, one concentration each; no size-only records.
   const handles=['gris-charnel','pas-ce-soir','rouge-smoking','bouquet-de-hongrie','312-saint-honore','nuit-de-sable','silver-ceremony','velvet-tonka','tubereuse-imperiale','creme-de-cuir'];
   for(const handle of handles) {
     const url='https://bdkparfums.com/en/products/'+handle;

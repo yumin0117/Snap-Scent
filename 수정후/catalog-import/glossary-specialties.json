@@ -1,0 +1,58 @@
+{
+  "lorenox": {
+    "nameKo": "로레녹스",
+    "description": "따뜻한 나무를 떠올리게 하는 깊이 있는 향입니다.",
+    "sourceUrl": "https://dercksenconsulting.co.za/sitepad-data/uploads/2021/04/AMWAY_PRODUCT-BROCHURE_APRIL_2021.pdf#page=106",
+    "sourceKind": "secondary",
+    "sourceNote": "Amway 공식 작성 제품 안내서의 외부 미러; Lorenox를 warm woody로 설명."
+  },
+  "sylkolide": {
+    "nameKo": "실콜라이드",
+    "description": "부드러운 살결 같은 머스크에 라즈베리의 달콤한 느낌이 살짝 섞인 향입니다.",
+    "sourceUrl": "https://thefragrancefoundationukawards.org.uk/best-niche-fragrance-2026/",
+    "sourceKind": "secondary",
+    "sourceNote": "향수 협회 시상식에 게시된 27 87 Hakuna Matata 제품 소개; skin-like musk와 velvety raspberry를 설명."
+  },
+  "orcanox": {
+    "nameKo": "오르카녹스",
+    "description": "나무 향에 파우더처럼 보송한 느낌과 푸릇한 기운이 더해진 향입니다.",
+    "sourceUrl": "https://compendium.mane.com/mu.html",
+    "sourceKind": "primary",
+    "sourceNote": "MANE Compendium의 Orcanox 제품 설명: Woody, Powdery, Green."
+  },
+  "safraleine": {
+    "nameKo": "사프랄레인",
+    "description": "사프란 같은 따뜻한 향신료에 가죽과 담배 잎의 느낌이 더해진 향입니다.",
+    "sourceUrl": "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/safraleinetm",
+    "sourceKind": "primary",
+    "sourceNote": "Givaudan의 Safraleine 공식 향 설명."
+  },
+  "evernyl": {
+    "nameKo": "에버닐",
+    "description": "나무와 이끼, 흙을 함께 떠올리게 하는 숲속 느낌의 향입니다.",
+    "sourceUrl": "https://ies-ingredients.com/en/produit/evernyl/",
+    "sourceKind": "secondary",
+    "sourceNote": "원료 유통사 IES Ingredients의 향 설명: Woody, Moss, Earthy, Mushroom-like."
+  },
+  "transluzone": {
+    "nameKo": "트랜슬루존",
+    "description": "맑은 바닷바람처럼 시원하고 산뜻한 향입니다.",
+    "sourceUrl": "https://patents.google.com/patent/WO2018163800A1/en",
+    "sourceKind": "primary",
+    "sourceNote": "향료 제조사 Takasago International의 연구 특허; Transluzone을 marine note로 명시하고 원문 Table 1에서 marine, ozone으로 평가."
+  },
+  "longoza": {
+    "nameKo": "롱고자",
+    "description": "후추와 카다멈을 떠올리게 하는 알싸한 향신료 향입니다.",
+    "sourceUrl": "https://www.uermi.com/wp-content/uploads/2023/10/Press-Release-THE-SOLARO-COLLECTION.pdf#page=10",
+    "sourceKind": "primary",
+    "sourceNote": "UERMI 공식 브랜드 보도자료에서 조향사가 Longoza oil을 pepper와 cardamom의 느낌으로 설명."
+  },
+  "ban timmur": {
+    "nameKo": "반 티무르",
+    "description": "후추처럼 톡 쏘는 느낌에 감귤류의 상큼함이 섞인 향입니다.",
+    "sourceUrl": "https://www.byredo.com/eu_en/p/eleventh-hour-hair-perfume-75ml",
+    "sourceKind": "primary",
+    "sourceNote": "BYREDO 공식 제품 설명에서 Ban Timmur를 peppery and citrus로 설명."
+  }
+}
