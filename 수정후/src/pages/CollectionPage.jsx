@@ -26,7 +26,7 @@ export default function CollectionPage({ onDetail, onCompare, comparedIds, onFav
   function clear() { setQuery(''); setBrand(''); setFamily(''); setPage(1); }
 
   return <main className="page-shell collection-page">
-    <div className="page-heading"><p className="eyebrow">EXPLORE THE SCENT LIBRARY</p><h1>취향을 넓히는 <em>향수 도감</em></h1><p>{brands.length}개 브랜드 · {perfumes.length}개 향수<br />브랜드와 주요 향을 살펴보고, 마음에 드는 향수를 비교해 보세요.</p></div>
+    <div className="page-heading"><p className="eyebrow">EXPLORE THE SCENT LIBRARY</p><h1>취향을 넓히는 <em>향수 도감</em></h1><p>브랜드와 주요 향을 살펴보고, 마음에 드는 향수를 비교해 보세요.</p></div>
     <div className="collection-filters">
       <div><label htmlFor="perfume-search">향수·브랜드·주요 향 검색</label><input id="perfume-search" type="search" value={query} onChange={e => changeFilter(setQuery, e.target.value)} placeholder="예: 복숭아, 로즈, Diptyque" /></div>
       <div><label htmlFor="brand-filter">브랜드</label><select id="brand-filter" value={brand} onChange={e => changeFilter(setBrand, e.target.value)}><option value="">모든 브랜드</option>{brands.map(b => <option key={b} value={b}>{b}</option>)}</select></div>
