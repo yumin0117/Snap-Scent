@@ -1,6 +1,6 @@
 const names = {
-  'maison-margiela-untitled': '언타이틀드',
-  'maison-margiela-untitled-l-eau': '언타이틀드 로',
+  'maison-margiela-untitled': 'Untitled',
+  'maison-margiela-untitled-l-eau': 'Untitled L’Eau',
 };
 
 export const productDisplayName = perfume => names[perfume.id] || perfume.name;

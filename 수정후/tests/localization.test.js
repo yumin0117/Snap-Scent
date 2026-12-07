@@ -6,10 +6,10 @@ import translations from '../src/data/noteTranslations.ko.json';
 import { koreanNotes, localizePerfume, normalizeNote, readableNotes } from '../src/data/localizePerfume.js';
 
 describe('주요 향·소개 한국어 표시', () => {
-  it('실제 제품명 untitled를 한국어로 표시하고 공식 이름은 보존한다',()=>{
+  it('제품명은 영어로 표시하고 공식 이름은 보존한다',()=>{
     const perfume=catalog.find(item=>item.id==='maison-margiela-untitled');
-    expect(localizePerfume(perfume)).toMatchObject({name:'언타이틀드',officialName:'(untitled)'});
-    expect(localizePerfume(catalog.find(item=>item.id==='maison-margiela-untitled-l-eau')).name).toBe('언타이틀드 로');
+    expect(localizePerfume(perfume)).toMatchObject({name:'Untitled',officialName:'(untitled)'});
+    expect(localizePerfume(catalog.find(item=>item.id==='maison-margiela-untitled-l-eau')).name).toBe('Untitled L’Eau');
     expect(perfume.name).toBe('(untitled)');
   });
   it('전체 도감과 계절별 원문의 모든 향을 빠짐없이 한국어로 옮긴다', () => {
