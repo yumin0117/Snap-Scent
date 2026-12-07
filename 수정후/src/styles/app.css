@@ -147,6 +147,7 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
 .perfume-img>.favorite-toggle { position:absolute;top:14px;right:14px;z-index:2; }
 .detail-title { display:flex;align-items:flex-start;justify-content:space-between;gap:20px; }
 .detail-title h3 { overflow-wrap:anywhere; }
+.perfume-detail>.official-product-name { margin-top:-15px;font-size:14px;color:var(--muted-light); }
 .favorites-count { display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:25px;color:var(--gold-light); }
 .favorites-empty-heart { display:block;font-size:64px;line-height:1;margin-bottom:22px;color:var(--gold-light); }
 .fine-print { color:#b2a58e;font-size:13px;line-height:1.8;margin-top:23px; }

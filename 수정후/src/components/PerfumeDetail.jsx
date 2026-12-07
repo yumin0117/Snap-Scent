@@ -7,6 +7,7 @@ export default function PerfumeDetail({ perfume: original, onFavorite, favorited
   const perfume = localizePerfume(original);
   return <div className="perfume-detail">
     <p className="eyebrow">{perfume.brand}</p><div className="detail-title"><h3>{perfume.name}</h3>{onFavorite && <FavoriteButton perfume={original} onFavorite={onFavorite} favorited={favorited} />}</div>
+    {perfume.officialName && <p className="official-product-name">공식 제품명: {perfume.officialName}</p>}
     <ProductImage perfume={perfume} className="detail-photo" eager />
     <section className="detail-notes" aria-labelledby="detail-notes-title"><h4 id="detail-notes-title">주요 향</h4>
       <ScentNotes notes={perfume.noteDetails} />

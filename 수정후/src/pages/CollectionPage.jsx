@@ -17,7 +17,8 @@ export default function CollectionPage({ onDetail, onCompare, comparedIds, onFav
   const search = query.trim().toLowerCase();
   const terms = [search, ...noteAliases.filter(([ko]) => search.includes(ko)).flatMap(([, en]) => en.split(' '))];
   const filtered = perfumes.filter(p => {
-    const text = [p.name, p.brand, aliases[p.brand], p.notes, localizePerfume(p).easyNotes, ...p.tags].join(' ').toLowerCase();
+    const localized=localizePerfume(p);
+    const text = [p.name, localized.name, p.brand, aliases[p.brand], p.notes, localized.easyNotes, ...p.tags].join(' ').toLowerCase();
     return (!brand || p.brand === brand) && (!family || p.family.includes(family)) && (!search || terms.some(term => text.includes(term)));
   });
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
