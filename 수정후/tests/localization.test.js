@@ -23,4 +23,11 @@ describe('주요 향·소개 한국어 표시', () => {
     expect(koreanNotes('장미, white musk')).toBe('장미, 화이트 머스크');
     expect(localizePerfume({id:'unknown',family:[],notes:'',description:'Official fragrance.'}).description).toContain('주요 향은 브랜드의 제품 안내에서 확인');
   });
+  it('도감의 향 정보가 비었을 때 기존 사이트에 있는 향만 보완한다', () => {
+    const rose = catalog.find(p=>p.id==='diptyque-eau-rose');
+    const displayed = localizePerfume(rose);
+    expect(displayed.notes).toBe(koreanNotes(seasonal.find(p=>p.id===rose.id).notes));
+    expect(displayed.usesLegacyNotes).toBe(true);
+    expect(localizePerfume({id:'unknown',notes:'',family:[]}).notes).toBe('');
+  });
 });

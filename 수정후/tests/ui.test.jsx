@@ -175,6 +175,18 @@ describe('추천 입력과 결과', () => {
 });
 
 describe('페이지 간 공통 비교 목록', () => {
+  it('향수 도감 상세 창에서 주요 향 목록과 한국어 소개를 확인한다', async () => {
+    window.location.hash = '#collection';
+    const user = userEvent.setup();
+    render(<App />);
+    await screen.findByRole('heading', { name: '취향을 넓히는 향수 도감' });
+    await user.click(screen.getAllByRole('button', { name: '상세보기' })[0]);
+    const dialog = within(screen.getByRole('dialog'));
+    const notes = within(dialog.getByRole('region', { name: '주요 향' }));
+    expect(notes.getAllByRole('listitem')).toHaveLength(3);
+    expect(notes.getByText('기존 사이트에 정리된 향 정보입니다.')).toBeInTheDocument();
+    expect(dialog.getByRole('region', { name: '향수 소개' })).toHaveTextContent('장미 정원');
+  });
   it('여러 계절에서 6개를 담아 한 표로 비교하고 일곱 번째 선택은 안내한다', async () => {
     window.location.hash = '#season';
     const user = userEvent.setup();

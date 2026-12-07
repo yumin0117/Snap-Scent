@@ -180,6 +180,11 @@ select { display:block;width:100%;padding:12px 42px 12px 14px;appearance:none;ba
 .modal-close { position:absolute;right:17px;top:10px;font-size:30px;color:var(--gold-light);background:none;border:0;min-width:40px;min-height:40px; }
 .perfume-detail h3 { font:400 36px var(--ff-display);margin-bottom:25px; }.perfume-detail .eyebrow { margin-bottom:9px; }
 .perfume-detail>p { color:#d1c3ad;margin-bottom:22px; }.reason-box { padding:18px;border-left:2px solid var(--gold);margin:25px 0;background:#1a161266; }.reason-box h4 { color:var(--gold-light);margin-bottom:8px;font-weight:500; }
+.detail-notes { padding:20px;margin-bottom:24px;border:1px solid #b89b6a55;background:#1a161266;color:#d1c3ad; }
+.detail-notes h4,.detail-intro h4 { color:var(--gold-light);font-size:16px;font-weight:500;margin-bottom:13px; }
+.detail-note-list { display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0; }
+.detail-note-list li { padding:7px 12px;border:1px solid #b89b6a55;color:var(--ivory);font-size:15px;line-height:1.6; }
+.detail-intro { margin-bottom:25px;color:#d1c3ad;line-height:1.9; }
 .campaign-detail p { line-height:1.9;margin-bottom:30px;color:#d1c3ad; }
 .comparison-scroll { overflow-x:auto; }.comparison-table { width:100%;border-collapse:collapse;font-size:15px; }.comparison-table caption { text-align:left;color:#b7ac9b;font-size:13px;margin-bottom:20px; }
 .comparison-table tr>th:first-child { position:sticky;left:0;background:var(--charcoal);z-index:1; }
