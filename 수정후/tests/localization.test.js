@@ -1,0 +1,26 @@
+// @vitest-environment node
+import { describe, expect, it } from 'vitest';
+import catalog from '../src/data/perfumeCatalog.json';
+import seasonal from '../src/data/perfumes.json';
+import translations from '../src/data/noteTranslations.ko.json';
+import { koreanNotes, localizePerfume, normalizeNote } from '../src/data/localizePerfume.js';
+
+describe('주요 향·소개 한국어 표시', () => {
+  it('전체 도감과 계절별 원문의 모든 향을 빠짐없이 한국어로 옮긴다', () => {
+    for (const perfume of [...catalog,...seasonal]) {
+      for (const note of (perfume.notes || '').split(/,\s*/).filter(Boolean)) expect(translations[normalizeNote(note)],note).toMatch(/[가-힣]/u);
+      const displayed = localizePerfume(perfume);
+      expect(displayed.notes + displayed.description + displayed.label).not.toMatch(/[a-z]/iu);
+      expect(displayed.notes).not.toContain('확인 중');
+    }
+  });
+  it('공식 원문을 바꾸지 않고 한국어 안내를 공통으로 제공한다', () => {
+    const perfume = catalog.find(p=>p.id==='jo-malone-peony');
+    const original = structuredClone(perfume);
+    expect(localizePerfume(perfume).notes).toContain('붉은 사과');
+    expect(localizePerfume(perfume).description).toContain('작약');
+    expect(perfume).toEqual(original);
+    expect(koreanNotes('장미, white musk')).toBe('장미, 화이트 머스크');
+    expect(localizePerfume({id:'unknown',family:[],notes:'',description:'Official fragrance.'}).description).toContain('주요 향은 브랜드의 제품 안내에서 확인');
+  });
+});

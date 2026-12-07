@@ -1,6 +1,10 @@
-export default function PerfumeDetail({ perfume }) {
+import { localizePerfume } from '../data/localizePerfume.js';
+import FavoriteButton from './FavoriteButton.jsx';
+
+export default function PerfumeDetail({ perfume: original, onFavorite, favorited }) {
+  const perfume = localizePerfume(original);
   return <div className="perfume-detail">
-    <p className="eyebrow">{perfume.brand}</p><h3>{perfume.name}</h3>
+    <p className="eyebrow">{perfume.brand}</p><div className="detail-title"><h3>{perfume.name}</h3>{onFavorite && <FavoriteButton perfume={original} onFavorite={onFavorite} favorited={favorited} />}</div>
     <p className="detail-notes"><strong>주요 향</strong><br />{perfume.notes || '공식 제품 페이지에서 확인해 주세요.'}</p>
     <p>{perfume.description}</p>
     {perfume.reason && <div className="reason-box"><h4>나에게 추천한 이유</h4><p>{perfume.reason}</p></div>}

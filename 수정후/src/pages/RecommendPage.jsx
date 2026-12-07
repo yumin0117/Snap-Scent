@@ -7,7 +7,7 @@ import { fragranceFamilies as kinds } from '../data/fragranceFamilies.js';
 const examples = ['포근한 우디향, 너무 달지 않게', '깨끗한 흰 셔츠와 어울리는 비누향', '여름 바다처럼 시원한 향'];
 const statusLabels = { idle: '대기', loading: '요청 중', success: '성공', error: '오류' };
 
-export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
+export default function RecommendPage({ onDetail, onCompare, comparedIds, onFavorite, favoriteIds = [] }) {
   // 6~7장: 함수 컴포넌트의 State. 11장: value/onChange를 사용하는 제어 폼.
   const [moodText, setMoodText] = useState('');
   const [imageFile, setImageFile] = useState(null);
@@ -113,10 +113,10 @@ export default function RecommendPage({ onDetail, onCompare, comparedIds }) {
     {status === 'loading' && <div className="loading-state" role="status"><span className="loading-orbit" aria-hidden="true" /><h2>당신의 분위기와 어울리는 향을 찾고 있어요</h2><p>사진과 글을 함께 살피고, 등록된 향수에서 후보를 고르고 있습니다.</p></div>}
     {status === 'success' && result && <section className="result-section" ref={resultRef} tabIndex={-1} aria-labelledby="result-title">
       <div className="analysis-panel"><p className="eyebrow">분위기와 향</p><h2 id="result-title">이런 분위기를 찾고 계시는군요</h2><p>{result.analysis.summary}</p><div className="keyword-list">{result.analysis.keywords.map((k, i) => <span key={`${k}-${i}`}>{k}</span>)}</div></div>
-      <div className="selection-note"><h3>향수 선택 안내</h3><p>{result.analysis.selectionNote}</p><span>{result.catalogSize ?? result.candidateCount}개 향수에서 입력을 함께 반영한 {result.candidateCount}개 후보를 살펴봤어요. 개수를 채우기 위한 추천은 하지 않습니다.</span>{result.noveltyNote && <p className="novelty-note">{result.noveltyNote}</p>}</div>
+      <div className="selection-note"><h3>향수 선택 안내</h3><p>{result.analysis.selectionNote}</p></div>
       {result.recommendations.length > 0 ? <>
         <div className="result-heading"><div><p className="eyebrow">추천 향수</p><h2>분위기에 가까운 {result.recommendations.length}가지 향</h2></div><p>주요 향과 추천 이유를 비교하고<br />마음에 드는 향수를 골라보세요.</p></div>
-        <div className="perfume-grid recommendation-grid">{result.recommendations.map((p) => <PerfumeCard key={p.id} perfume={p} onDetail={onDetail} onCompare={onCompare} compared={comparedIds.includes(p.id)} />)}</div>
+        <div className="perfume-grid recommendation-grid">{result.recommendations.map((p) => <PerfumeCard key={p.id} perfume={p} onDetail={onDetail} onCompare={onCompare} compared={comparedIds.includes(p.id)} onFavorite={onFavorite} favorited={favoriteIds.includes(p.id)} />)}</div>
       </> : <div className="empty-recommendations"><h2>분위기는 분석했지만, 맞는 향수 후보가 없어요</h2><p>현재 등록된 향수에 어울리는 제품이 없어 추천을 비워 두었어요.</p><a className="button button-outline" href="#season">등록된 향수 둘러보기</a></div>}
       <p className="fine-print">입력한 분위기를 바탕으로 고른 향수입니다. 실제 향은 피부와 환경에 따라 다를 수 있어요.</p>
       <div className="recommend-again"><div><h3>다른 추천도 받아볼까요?</h3><p>사진·글·향 종류는 유지하고, 이미 추천한 제품을 피해 다른 향수를 찾아요.</p></div><button className="button button-gold" type="button" onClick={() => submit(undefined, true)}>다시 추천받기</button></div>

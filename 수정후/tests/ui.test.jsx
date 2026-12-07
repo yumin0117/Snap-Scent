@@ -11,6 +11,21 @@ const json = (data, ok = true) => ({ ok, json: async () => data });
 function mockFetch(post, health = { keyConfigured: true }) { const fn = vi.fn((url, options) => url === '/api/health' ? Promise.resolve(json(health)) : post(options)); vi.stubGlobal('fetch', fn); return fn; }
 
 describe('추천 입력과 결과', () => {
+  it('선택 안내 아래 후보 개수·이전 추천 문구를 숨기고 하트 동작을 연결한다', async () => {
+    const noveltyNote = '이전에 추천한 향수와 같은 향의 농도 변형까지 제외했어요.';
+    mockFetch(async () => json({ ...result, catalogSize: 334, noveltyNote }));
+    const onFavorite = vi.fn();
+    const user = userEvent.setup();
+    render(<RecommendPage {...props} onFavorite={onFavorite} favoriteIds={[]} />);
+    await user.type(screen.getByLabelText('어떤 향을 찾고 있나요?'),'부드러운 나무 향');
+    await user.click(screen.getByRole('button', { name: '내 분위기에 맞는 향수 추천받기' }));
+    await screen.findByText(result.analysis.summary);
+    expect(screen.getByText(result.analysis.selectionNote)).toBeInTheDocument();
+    expect(screen.queryByText(/개 향수에서 입력을 함께 반영한/)).not.toBeInTheDocument();
+    expect(screen.queryByText(noveltyNote)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: `${result.recommendations[0].name} 관심 향수에 담기` }));
+    expect(onFavorite).toHaveBeenCalledWith(result.recommendations[0]);
+  });
   it('서버가 수업 접속 비밀번호를 요구하면 API 키 대신 별도 비밀번호를 보낸다', async () => {
     const fetch = mockFetch(async () => json(result), { keyConfigured: true, accessCodeRequired: true });
     const user = userEvent.setup();
